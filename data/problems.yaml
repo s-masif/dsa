@@ -1,0 +1,2527 @@
+# One entry per (problem, lesson). Titles, numbers and difficulty are checked by `python tools/problems.py verify`.
+# summary = what the problem asks, in our own words. teaches = why it is on this ladder.
+
+# 0.2 How to solve a problem you have never seen
+- id: 121
+  slug: best-time-to-buy-and-sell-stock
+  title: Best Time to Buy and Sell Stock
+  difficulty: Easy
+  lesson: "0.2"
+  rung: foundation
+  summary: Given daily prices, find the largest profit from one buy followed later by one sell.
+  teaches: The worked example of this lesson; replace a repeated minimum search with a running minimum.
+
+
+# 4.1 Arrays and dynamic arrays
+- id: 1929
+  slug: concatenation-of-array
+  title: "Concatenation of Array"
+  difficulty: Easy
+  lesson: "4.1"
+  rung: foundation
+  summary: "Build an array of length 2n that is the input followed by a copy of itself."
+  teaches: "Index arithmetic on a new array; position i and i + n."
+- id: 66
+  slug: plus-one
+  title: "Plus One"
+  difficulty: Easy
+  lesson: "4.1"
+  rung: practice
+  summary: "Add one to a large number stored as a list of digits."
+  teaches: "Walking an array backwards with a carry; growing the array at the front once."
+- id: 189
+  slug: rotate-array
+  title: "Rotate Array"
+  difficulty: Medium
+  lesson: "4.1"
+  rung: variation
+  summary: "Shift every item k places to the right, with items wrapping around to the front."
+  teaches: "Wrap-around indexing with modulo; k larger than n."
+- id: 54
+  slug: spiral-matrix
+  title: "Spiral Matrix"
+  difficulty: Medium
+  lesson: "4.1"
+  rung: stretch
+  summary: "List the cells of a grid in clockwise spiral order from the top-left."
+  teaches: "Careful boundary bookkeeping in a 2D grid."
+- id: 48
+  slug: rotate-image
+  title: "Rotate Image"
+  difficulty: Medium
+  lesson: "4.1"
+  rung: interview
+  summary: "Turn a square grid 90 degrees clockwise without making a second grid."
+  teaches: "Seeing a rotation as a transpose followed by reversing each row."
+
+# 4.2 Strings in Python
+- id: 58
+  slug: length-of-last-word
+  title: "Length of Last Word"
+  difficulty: Easy
+  lesson: "4.2"
+  rung: foundation
+  summary: "Report how many letters the final word of a sentence has."
+  teaches: "split() versus scanning from the end; trailing spaces."
+- id: 344
+  slug: reverse-string
+  title: "Reverse String"
+  difficulty: Easy
+  lesson: "4.2"
+  rung: practice
+  summary: "Reverse a list of characters in place."
+  teaches: "Working on a mutable list of characters instead of an immutable string."
+- id: 14
+  slug: longest-common-prefix
+  title: "Longest Common Prefix"
+  difficulty: Easy
+  lesson: "4.2"
+  rung: variation
+  summary: "Find the longest starting text shared by every string in a list."
+  teaches: "Comparing strings position by position and stopping early."
+- id: 151
+  slug: reverse-words-in-a-string
+  title: "Reverse Words in a String"
+  difficulty: Medium
+  lesson: "4.2"
+  rung: combine
+  summary: "Reverse the order of words in a sentence and normalise the spaces."
+  teaches: "split() with no argument, then join; avoiding += in a loop."
+- id: 43
+  slug: multiply-strings
+  title: "Multiply Strings"
+  difficulty: Medium
+  lesson: "4.2"
+  rung: stretch
+  summary: "Multiply two numbers given as decimal strings without converting them to integers."
+  teaches: "Digit arithmetic with ord, carries and positions (lesson 3.5)."
+
+# 5.1 Hash maps and sets
+- id: 217
+  slug: contains-duplicate
+  title: "Contains Duplicate"
+  difficulty: Easy
+  lesson: "5.1"
+  rung: foundation
+  summary: "Say whether any value appears at least twice in a list."
+  teaches: "A set answers \"have I seen this?\" in O(1) on average."
+- id: 1
+  slug: two-sum
+  title: "Two Sum"
+  difficulty: Easy
+  lesson: "5.1"
+  rung: practice
+  summary: "Return the positions of two different items that add up to a target."
+  teaches: "Replacing an inner search with a dict lookup of the complement."
+- id: 205
+  slug: isomorphic-strings
+  title: "Isomorphic Strings"
+  difficulty: Easy
+  lesson: "5.1"
+  rung: variation
+  summary: "Decide whether letters of one string can be consistently renamed to give the other."
+  teaches: "Two dicts to enforce a one-to-one mapping."
+- id: 36
+  slug: valid-sudoku
+  title: "Valid Sudoku"
+  difficulty: Medium
+  lesson: "5.1"
+  rung: combine
+  summary: "Check that a partly filled 9 by 9 board has no repeated digit in any row, column or box."
+  teaches: "Sets keyed by row, column and box index; computing the box from r // 3 and c // 3."
+- id: 128
+  slug: longest-consecutive-sequence
+  title: "Longest Consecutive Sequence"
+  difficulty: Medium
+  lesson: "5.1"
+  rung: interview
+  summary: "Find the length of the longest run of consecutive integers among unsorted values, in linear time."
+  teaches: "Starting a count only at values whose predecessor is absent, so each value is visited O(1) times."
+
+# 5.2 Counting with hash maps
+- id: 383
+  slug: ransom-note
+  title: "Ransom Note"
+  difficulty: Easy
+  lesson: "5.2"
+  rung: foundation
+  summary: "Decide whether one string's letters can be cut out of another string's letters."
+  teaches: "Counting letters and checking every needed count is available."
+- id: 242
+  slug: valid-anagram
+  title: "Valid Anagram"
+  difficulty: Easy
+  lesson: "5.2"
+  rung: practice
+  summary: "Decide whether two strings use exactly the same letters the same number of times."
+  teaches: "Comparing Counters or 26-slot arrays instead of sorting."
+- id: 49
+  slug: group-anagrams
+  title: "Group Anagrams"
+  difficulty: Medium
+  lesson: "5.2"
+  rung: variation
+  summary: "Put words that are rearrangements of each other into the same group."
+  teaches: "Choosing a signature to use as a dict key."
+- id: 347
+  slug: top-k-frequent-elements
+  title: "Top K Frequent Elements"
+  difficulty: Medium
+  lesson: "5.2"
+  rung: interview
+  summary: "Return the k values that occur most often."
+  teaches: "Bucketing by count to beat sorting; a heap also works (lesson 19.2)."
+
+# 6.1 Two pointers from both ends
+- id: 125
+  slug: valid-palindrome
+  title: "Valid Palindrome"
+  difficulty: Easy
+  lesson: "6.1"
+  rung: foundation
+  summary: "Decide whether a phrase reads the same both ways once case and punctuation are ignored."
+  teaches: "Moving inward from both ends while skipping characters that do not count."
+- id: 167
+  slug: two-sum-ii-input-array-is-sorted
+  title: "Two Sum II - Input Array Is Sorted"
+  difficulty: Medium
+  lesson: "6.1"
+  rung: practice
+  summary: "In a sorted array find two values that add up to a target, using constant extra space."
+  teaches: "The core pair-sum argument of this lesson."
+- id: 680
+  slug: valid-palindrome-ii
+  title: "Valid Palindrome II"
+  difficulty: Easy
+  lesson: "6.1"
+  rung: variation
+  summary: "Decide whether a string can become a palindrome by deleting at most one character."
+  teaches: "On the first mismatch, try both possible deletions once."
+- id: 15
+  slug: 3sum
+  title: "3Sum"
+  difficulty: Medium
+  lesson: "6.1"
+  rung: combine
+  summary: "List all distinct triples of values that sum to zero."
+  teaches: "Sorting, fixing one value, a pair search, and skipping duplicates."
+- id: 11
+  slug: container-with-most-water
+  title: "Container With Most Water"
+  difficulty: Medium
+  lesson: "6.1"
+  rung: interview
+  summary: "Pick two vertical lines that together with the x-axis hold the most water."
+  teaches: "Justifying why the shorter side can be discarded."
+- id: 42
+  slug: trapping-rain-water
+  title: "Trapping Rain Water"
+  difficulty: Hard
+  lesson: "6.1"
+  rung: stretch
+  summary: "Compute how much rain collects between bars of different heights."
+  teaches: "Two pointers that each carry a running maximum; revisit after prefix maximums (8.1)."
+
+# 6.2 Two pointers in the same direction
+- id: 26
+  slug: remove-duplicates-from-sorted-array
+  title: "Remove Duplicates from Sorted Array"
+  difficulty: Easy
+  lesson: "6.2"
+  rung: foundation
+  summary: "Keep one copy of each value at the front of a sorted array, in place, and return how many."
+  teaches: "The read/write pointer skeleton."
+- id: 27
+  slug: remove-element
+  title: "Remove Element"
+  difficulty: Easy
+  lesson: "6.2"
+  rung: practice
+  summary: "Remove every copy of a given value in place and return how many items remain."
+  teaches: "The same skeleton with a different keep rule."
+- id: 283
+  slug: move-zeroes
+  title: "Move Zeroes"
+  difficulty: Easy
+  lesson: "6.2"
+  rung: practice
+  summary: "Move all zeros to the end while keeping the other values in order."
+  teaches: "Swapping instead of copying so no value is lost."
+- id: 392
+  slug: is-subsequence
+  title: "Is Subsequence"
+  difficulty: Easy
+  lesson: "6.2"
+  rung: variation
+  summary: "Decide whether one string's characters appear in another string in the same order."
+  teaches: "One pointer per sequence, each only moving forward."
+- id: 80
+  slug: remove-duplicates-from-sorted-array-ii
+  title: "Remove Duplicates from Sorted Array II"
+  difficulty: Medium
+  lesson: "6.2"
+  rung: combine
+  summary: "Keep each value at most twice in a sorted array, in place."
+  teaches: "Comparing with the item two places behind the write pointer."
+- id: 75
+  slug: sort-colors
+  title: "Sort Colors"
+  difficulty: Medium
+  lesson: "6.2"
+  rung: stretch
+  summary: "Sort an array of 0s, 1s and 2s in one pass and in place."
+  teaches: "Three pointers marking three regions (the Dutch national flag idea)."
+
+# 7.1 Fixed-size sliding window
+- id: 643
+  slug: maximum-average-subarray-i
+  title: "Maximum Average Subarray I"
+  difficulty: Easy
+  lesson: "7.1"
+  rung: foundation
+  summary: "Find the best average over all blocks of exactly k consecutive numbers."
+  teaches: "The add-one, remove-one window sum."
+- id: 1456
+  slug: maximum-number-of-vowels-in-a-substring-of-given-length
+  title: "Maximum Number of Vowels in a Substring of Given Length"
+  difficulty: Medium
+  lesson: "7.1"
+  rung: practice
+  summary: "Find the most vowels any block of k consecutive characters contains."
+  teaches: "A window that keeps a count instead of a sum."
+- id: 1343
+  slug: number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold
+  title: "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold"
+  difficulty: Medium
+  lesson: "7.1"
+  rung: practice
+  summary: "Count how many blocks of k consecutive numbers have an average at least some threshold."
+  teaches: "Counting windows; comparing sums instead of averages to avoid division."
+- id: 567
+  slug: permutation-in-string
+  title: "Permutation in String"
+  difficulty: Medium
+  lesson: "7.1"
+  rung: combine
+  summary: "Decide whether some block of one string is a rearrangement of another string."
+  teaches: "A window of letter counts compared with a target count."
+- id: 438
+  slug: find-all-anagrams-in-a-string
+  title: "Find All Anagrams in a String"
+  difficulty: Medium
+  lesson: "7.1"
+  rung: interview
+  summary: "Return every start position where a block of one string is a rearrangement of another."
+  teaches: "The same count window, collecting all matches."
+
+# 7.2 Variable-size sliding window
+- id: 3
+  slug: longest-substring-without-repeating-characters
+  title: "Longest Substring Without Repeating Characters"
+  difficulty: Medium
+  lesson: "7.2"
+  rung: foundation
+  summary: "Find the length of the longest block of a string with no character repeated."
+  teaches: "Grow right, shrink left; why it is O(n)."
+- id: 209
+  slug: minimum-size-subarray-sum
+  title: "Minimum Size Subarray Sum"
+  difficulty: Medium
+  lesson: "7.2"
+  rung: practice
+  summary: "Find the shortest block of positive numbers whose sum reaches a target."
+  teaches: "The \"shortest\" form, shrinking while valid."
+- id: 1004
+  slug: max-consecutive-ones-iii
+  title: "Max Consecutive Ones III"
+  difficulty: Medium
+  lesson: "7.2"
+  rung: variation
+  summary: "Find the longest run of 1s possible if you may flip at most k zeros."
+  teaches: "A window valid while it contains at most k zeros."
+- id: 424
+  slug: longest-repeating-character-replacement
+  title: "Longest Repeating Character Replacement"
+  difficulty: Medium
+  lesson: "7.2"
+  rung: combine
+  summary: "Find the longest block that can be made one repeated letter by changing at most k characters."
+  teaches: "Window length minus the most common count, combined with letter counts."
+- id: 76
+  slug: minimum-window-substring
+  title: "Minimum Window Substring"
+  difficulty: Hard
+  lesson: "7.2"
+  rung: interview
+  summary: "Find the shortest block of one string that contains every character of another, counting repeats."
+  teaches: "Tracking how many required characters are still missing."
+
+# 8.1 Prefix sums
+- id: 1480
+  slug: running-sum-of-1d-array
+  title: Running Sum of 1d Array
+  difficulty: Easy
+  lesson: '8.1'
+  rung: foundation
+  summary: Replace each value with the total of itself and everything before it.
+  teaches: Building a prefix array in one pass.
+- id: 303
+  slug: range-sum-query-immutable
+  title: Range Sum Query - Immutable
+  difficulty: Easy
+  lesson: '8.1'
+  rung: practice
+  summary: Answer many requests for the sum between two positions of a fixed array.
+  teaches: Precompute once, answer each query with one subtraction.
+- id: 724
+  slug: find-pivot-index
+  title: Find Pivot Index
+  difficulty: Easy
+  lesson: '8.1'
+  rung: practice
+  summary: Find the first position where the total on its left equals the total on its right.
+  teaches: Left sum from a running total, right sum as total minus left minus the item.
+- id: 238
+  slug: product-of-array-except-self
+  title: Product of Array Except Self
+  difficulty: Medium
+  lesson: '8.1'
+  rung: variation
+  summary: For each position, return the product of all other values without using division.
+  teaches: Prefix and suffix products in two passes.
+- id: 304
+  slug: range-sum-query-2d-immutable
+  title: Range Sum Query 2D - Immutable
+  difficulty: Medium
+  lesson: '8.1'
+  rung: stretch
+  summary: Answer many rectangle-sum requests on a fixed grid.
+  teaches: 2D prefix sums and inclusion-exclusion.
+
+# 8.2 Prefix sums with a hash map
+- id: 560
+  slug: subarray-sum-equals-k
+  title: Subarray Sum Equals K
+  difficulty: Medium
+  lesson: '8.2'
+  rung: foundation
+  summary: Count the contiguous blocks whose values add up to k; values may be negative.
+  teaches: Counting earlier prefix sums equal to current minus k.
+- id: 525
+  slug: contiguous-array
+  title: Contiguous Array
+  difficulty: Medium
+  lesson: '8.2'
+  rung: variation
+  summary: Find the longest block of a 0/1 array with equally many 0s and 1s.
+  teaches: Recode 0 as -1, then store the first index of each prefix sum.
+- id: 974
+  slug: subarray-sums-divisible-by-k
+  title: Subarray Sums Divisible by K
+  difficulty: Medium
+  lesson: '8.2'
+  rung: combine
+  summary: Count the contiguous blocks whose sum is a multiple of k.
+  teaches: Equal prefix remainders; Python's % keeps remainders non-negative.
+
+# 8.3 Difference arrays
+- id: 1109
+  slug: corporate-flight-bookings
+  title: Corporate Flight Bookings
+  difficulty: Medium
+  lesson: '8.3'
+  rung: foundation
+  summary: Apply many seat bookings, each covering a range of flights, and report the seats per flight.
+  teaches: Two marks per range update, then one running total.
+- id: 1094
+  slug: car-pooling
+  title: Car Pooling
+  difficulty: Medium
+  lesson: '8.3'
+  rung: practice
+  summary: Decide whether a car of fixed capacity can serve trips that each occupy a stretch of the road.
+  teaches: A difference array over positions, checking the running total against capacity.
+
+# 9.1 Kadane's algorithm
+- id: 53
+  slug: maximum-subarray
+  title: Maximum Subarray
+  difficulty: Medium
+  lesson: '9.1'
+  rung: foundation
+  summary: Find the largest total of any non-empty contiguous block.
+  teaches: 'The best sum ending here: extend or restart.'
+- id: 152
+  slug: maximum-product-subarray
+  title: Maximum Product Subarray
+  difficulty: Medium
+  lesson: '9.1'
+  rung: variation
+  summary: Find the largest product of any non-empty contiguous block.
+  teaches: Tracking both the largest and the smallest value ending here.
+- id: 918
+  slug: maximum-sum-circular-subarray
+  title: Maximum Sum Circular Subarray
+  difficulty: Medium
+  lesson: '9.1'
+  rung: stretch
+  summary: Find the largest block sum when the array wraps around in a circle.
+  teaches: A wrapped block is the total minus a minimum-sum block; the all-negative special case.
+
+# 10.1 Stacks
+- id: 20
+  slug: valid-parentheses
+  title: Valid Parentheses
+  difficulty: Easy
+  lesson: '10.1'
+  rung: foundation
+  summary: Decide whether every bracket in a string is closed by the right kind in the right order.
+  teaches: Push openers, match closers against the top.
+- id: 155
+  slug: min-stack
+  title: Min Stack
+  difficulty: Medium
+  lesson: '10.1'
+  rung: practice
+  summary: Design a stack that can also report its smallest value in constant time.
+  teaches: Storing the running minimum with every item.
+- id: 150
+  slug: evaluate-reverse-polish-notation
+  title: Evaluate Reverse Polish Notation
+  difficulty: Medium
+  lesson: '10.1'
+  rung: practice
+  summary: Compute the value of an arithmetic expression written with operators after their operands.
+  teaches: Operand order and truncating division.
+- id: 71
+  slug: simplify-path
+  title: Simplify Path
+  difficulty: Medium
+  lesson: '10.1'
+  rung: variation
+  summary: Turn a Unix-style file path with . and .. parts into its simplest form.
+  teaches: A stack of directory names; .. pops.
+- id: 394
+  slug: decode-string
+  title: Decode String
+  difficulty: Medium
+  lesson: '10.1'
+  rung: stretch
+  summary: Expand strings like 3[a2[c]] into their full text.
+  teaches: Nested structure with a stack of partial results and counts.
+
+# 10.2 Queues and deques
+- id: 933
+  slug: number-of-recent-calls
+  title: Number of Recent Calls
+  difficulty: Easy
+  lesson: '10.2'
+  rung: foundation
+  summary: Count how many requests happened within the last 3000 milliseconds of each new request.
+  teaches: A deque that drops old items from the front.
+- id: 232
+  slug: implement-queue-using-stacks
+  title: Implement Queue using Stacks
+  difficulty: Easy
+  lesson: '10.2'
+  rung: practice
+  summary: Build a first-in-first-out queue using only stack operations.
+  teaches: Inbox and outbox stacks with amortized O(1) operations.
+- id: 225
+  slug: implement-stack-using-queues
+  title: Implement Stack using Queues
+  difficulty: Easy
+  lesson: '10.2'
+  rung: variation
+  summary: Build a last-in-first-out stack using only queue operations.
+  teaches: Rotating a queue after each push; the reverse trade-off.
+
+# 10.3 Monotonic stack
+- id: 496
+  slug: next-greater-element-i
+  title: Next Greater Element I
+  difficulty: Easy
+  lesson: '10.3'
+  rung: foundation
+  summary: For values of one array, find the next larger value to their right in a second array.
+  teaches: The basic monotonic stack plus a dict of answers.
+- id: 739
+  slug: daily-temperatures
+  title: Daily Temperatures
+  difficulty: Medium
+  lesson: '10.3'
+  rung: practice
+  summary: For each day, count the days until a warmer temperature.
+  teaches: Storing indices to compute distances.
+- id: 503
+  slug: next-greater-element-ii
+  title: Next Greater Element II
+  difficulty: Medium
+  lesson: '10.3'
+  rung: variation
+  summary: Find the next larger value for each item when the array wraps around.
+  teaches: Scanning the array twice with indices taken mod n.
+- id: 901
+  slug: online-stock-span
+  title: Online Stock Span
+  difficulty: Medium
+  lesson: '10.3'
+  rung: combine
+  summary: As prices arrive, report how many consecutive days up to today had a price no higher than today's.
+  teaches: A monotonic stack that stores accumulated spans.
+- id: 84
+  slug: largest-rectangle-in-histogram
+  title: Largest Rectangle in Histogram
+  difficulty: Hard
+  lesson: '10.3'
+  rung: interview
+  summary: Find the largest rectangle that fits under a row of bars.
+  teaches: Previous and next smaller bars from one increasing stack.
+
+# 10.4 Monotonic deque
+- id: 239
+  slug: sliding-window-maximum
+  title: Sliding Window Maximum
+  difficulty: Hard
+  lesson: '10.4'
+  rung: foundation
+  summary: Report the largest value in every window of k consecutive items.
+  teaches: A decreasing deque of indices.
+- id: 1438
+  slug: longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
+  title: Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
+  difficulty: Medium
+  lesson: '10.4'
+  rung: combine
+  summary: Find the longest block whose largest and smallest values differ by at most a limit.
+  teaches: Two deques (max and min) inside a variable-size window.
+
+# 11.1 Linked lists
+- id: 203
+  slug: remove-linked-list-elements
+  title: Remove Linked List Elements
+  difficulty: Easy
+  lesson: '11.1'
+  rung: foundation
+  summary: Delete every node holding a given value from a linked list.
+  teaches: The dummy node and not advancing after a deletion.
+- id: 83
+  slug: remove-duplicates-from-sorted-list
+  title: Remove Duplicates from Sorted List
+  difficulty: Easy
+  lesson: '11.1'
+  rung: practice
+  summary: Keep one node per value in a sorted linked list.
+  teaches: Unlinking the next node while it repeats the current value.
+- id: 707
+  slug: design-linked-list
+  title: Design Linked List
+  difficulty: Medium
+  lesson: '11.1'
+  rung: stretch
+  summary: Implement a linked list with get, add at head, tail or index, and delete at index.
+  teaches: Every pointer edge case in one place.
+
+# 11.2 Linked-list techniques
+- id: 206
+  slug: reverse-linked-list
+  title: Reverse Linked List
+  difficulty: Easy
+  lesson: '11.2'
+  rung: foundation
+  summary: Reverse the order of a linked list.
+  teaches: prev, current and the saved next reference.
+- id: 21
+  slug: merge-two-sorted-lists
+  title: Merge Two Sorted Lists
+  difficulty: Easy
+  lesson: '11.2'
+  rung: practice
+  summary: Combine two sorted linked lists into one sorted list.
+  teaches: Dummy node and attaching the leftover list.
+- id: 876
+  slug: middle-of-the-linked-list
+  title: Middle of the Linked List
+  difficulty: Easy
+  lesson: '11.2'
+  rung: practice
+  summary: Return the middle node, or the second middle one for even lengths.
+  teaches: Fast and slow pointers.
+- id: 141
+  slug: linked-list-cycle
+  title: Linked List Cycle
+  difficulty: Easy
+  lesson: '11.2'
+  rung: practice
+  summary: Decide whether following next references ever loops back.
+  teaches: Floyd's cycle detection.
+- id: 19
+  slug: remove-nth-node-from-end-of-list
+  title: Remove Nth Node From End of List
+  difficulty: Medium
+  lesson: '11.2'
+  rung: variation
+  summary: Delete the node that is n places from the end, in one pass.
+  teaches: Two pointers with a fixed gap, starting at a dummy.
+- id: 142
+  slug: linked-list-cycle-ii
+  title: Linked List Cycle II
+  difficulty: Medium
+  lesson: '11.2'
+  rung: combine
+  summary: Return the node where a cycle begins, or nothing if there is none.
+  teaches: The distance argument for restarting one pointer at the head.
+- id: 234
+  slug: palindrome-linked-list
+  title: Palindrome Linked List
+  difficulty: Easy
+  lesson: '11.2'
+  rung: combine
+  summary: Decide whether a linked list reads the same forwards and backwards using O(1) extra space.
+  teaches: Find the middle, reverse the second half, compare.
+- id: 143
+  slug: reorder-list
+  title: Reorder List
+  difficulty: Medium
+  lesson: '11.2'
+  rung: interview
+  summary: Rearrange a list as first, last, second, second-to-last and so on, in place.
+  teaches: Middle, reverse and merge combined.
+- id: 287
+  slug: find-the-duplicate-number
+  title: Find the Duplicate Number
+  difficulty: Medium
+  lesson: '11.2'
+  rung: stretch
+  summary: Find the repeated value among n + 1 numbers from 1 to n without changing the array and in O(1) space.
+  teaches: Treating values as next pointers and finding the cycle start.
+
+# 12.1 Binary search
+- id: 704
+  slug: binary-search
+  title: Binary Search
+  difficulty: Easy
+  lesson: '12.1'
+  rung: foundation
+  summary: Return the position of a target in a sorted array, or -1.
+  teaches: The inclusive-range loop and its invariant.
+- id: 374
+  slug: guess-number-higher-or-lower
+  title: Guess Number Higher or Lower
+  difficulty: Easy
+  lesson: '12.1'
+  rung: practice
+  summary: Find a hidden number using an oracle that says higher, lower or correct.
+  teaches: Binary search over a range of numbers, not an array.
+- id: 35
+  slug: search-insert-position
+  title: Search Insert Position
+  difficulty: Easy
+  lesson: '12.1'
+  rung: variation
+  summary: Return where a target is, or where it would be inserted to keep the array sorted.
+  teaches: What lo means when the loop ends without a match.
+- id: 74
+  slug: search-a-2d-matrix
+  title: Search a 2D Matrix
+  difficulty: Medium
+  lesson: '12.1'
+  rung: combine
+  summary: Search a grid whose rows are sorted and each row starts after the previous row ends.
+  teaches: Treating the grid as one sorted array with divmod indexing.
+
+# 12.2 Lower and upper bounds
+- id: 34
+  slug: find-first-and-last-position-of-element-in-sorted-array
+  title: Find First and Last Position of Element in Sorted Array
+  difficulty: Medium
+  lesson: '12.2'
+  rung: foundation
+  summary: Return the first and last index of a target in a sorted array.
+  teaches: lower_bound and upper_bound minus one.
+- id: 278
+  slug: first-bad-version
+  title: First Bad Version
+  difficulty: Easy
+  lesson: '12.2'
+  rung: practice
+  summary: Find the first failing version when every version after a bad one is also bad.
+  teaches: The first-true boundary search.
+- id: 162
+  slug: find-peak-element
+  title: Find Peak Element
+  difficulty: Medium
+  lesson: '12.2'
+  rung: variation
+  summary: Find any position whose value is larger than both neighbours, in logarithmic time.
+  teaches: Binary search on a local slope instead of sorted values.
+
+# 12.3 Binary search on the answer
+- id: 875
+  slug: koko-eating-bananas
+  title: Koko Eating Bananas
+  difficulty: Medium
+  lesson: '12.3'
+  rung: foundation
+  summary: Find the slowest eating speed that finishes all piles within h hours.
+  teaches: A monotonic feasibility check plus first-true search.
+- id: 1011
+  slug: capacity-to-ship-packages-within-d-days
+  title: Capacity To Ship Packages Within D Days
+  difficulty: Medium
+  lesson: '12.3'
+  rung: practice
+  summary: Find the smallest ship capacity that delivers packages in order within d days.
+  teaches: 'Choosing the search range: largest package to total weight.'
+- id: 153
+  slug: find-minimum-in-rotated-sorted-array
+  title: Find Minimum in Rotated Sorted Array
+  difficulty: Medium
+  lesson: '12.3'
+  rung: variation
+  summary: Find the smallest value of a rotated sorted array of distinct values.
+  teaches: Comparing the middle with the right end.
+- id: 33
+  slug: search-in-rotated-sorted-array
+  title: Search in Rotated Sorted Array
+  difficulty: Medium
+  lesson: '12.3'
+  rung: combine
+  summary: Find a target in a rotated sorted array of distinct values.
+  teaches: Deciding which half is sorted, then whether the target is in it.
+- id: 410
+  slug: split-array-largest-sum
+  title: Split Array Largest Sum
+  difficulty: Hard
+  lesson: '12.3'
+  rung: stretch
+  summary: Split an array into k contiguous parts so the largest part sum is as small as possible.
+  teaches: Binary search on the answer with a greedy feasibility check.
+
+# 13.1 Sorting as a tool
+- id: 1200
+  slug: minimum-absolute-difference
+  title: Minimum Absolute Difference
+  difficulty: Easy
+  lesson: '13.1'
+  rung: foundation
+  summary: List all pairs of values whose difference is the smallest possible.
+  teaches: After sorting, only neighbours can be closest.
+- id: 1636
+  slug: sort-array-by-increasing-frequency
+  title: Sort Array by Increasing Frequency
+  difficulty: Easy
+  lesson: '13.1'
+  rung: practice
+  summary: Sort values by how often they occur, breaking ties by larger value first.
+  teaches: A tuple key combining a count and a negated value.
+- id: 451
+  slug: sort-characters-by-frequency
+  title: Sort Characters By Frequency
+  difficulty: Medium
+  lesson: '13.1'
+  rung: variation
+  summary: Rearrange a string so the most frequent characters come first.
+  teaches: Counting, then sorting by count.
+
+# 13.2 Intervals
+- id: 56
+  slug: merge-intervals
+  title: Merge Intervals
+  difficulty: Medium
+  lesson: '13.2'
+  rung: foundation
+  summary: Combine all overlapping intervals.
+  teaches: Sort by start; compare with the last merged interval only.
+- id: 57
+  slug: insert-interval
+  title: Insert Interval
+  difficulty: Medium
+  lesson: '13.2'
+  rung: practice
+  summary: Add a new interval to a sorted, non-overlapping list and merge where needed.
+  teaches: 'Three phases: before, overlapping, after.'
+- id: 986
+  slug: interval-list-intersections
+  title: Interval List Intersections
+  difficulty: Medium
+  lesson: '13.2'
+  rung: variation
+  summary: Return the overlaps between two sorted lists of disjoint intervals.
+  teaches: Two pointers; advance the interval that ends first.
+- id: 2406
+  slug: divide-intervals-into-minimum-number-of-groups
+  title: Divide Intervals Into Minimum Number of Groups
+  difficulty: Medium
+  lesson: '13.2'
+  rung: combine
+  summary: Split intervals into as few groups as possible so no two in a group overlap.
+  teaches: The sweep line; here intervals sharing an endpoint do conflict.
+- id: 253
+  slug: meeting-rooms-ii
+  title: Meeting Rooms II
+  difficulty: Medium
+  lesson: '13.2'
+  rung: combine
+  summary: Find the fewest rooms needed to hold all meetings.
+  teaches: The sweep line of this lesson; 2406 above is a free equivalent.
+  premium: true
+
+# II.R Part II review
+- id: 219
+  slug: contains-duplicate-ii
+  title: Contains Duplicate II
+  difficulty: Easy
+  lesson: II.R
+  rung: practice
+  summary: Decide whether two equal values occur within k positions of each other.
+  teaches: A dict of last positions, or a set acting as a window of size k.
+- id: 2
+  slug: add-two-numbers
+  title: Add Two Numbers
+  difficulty: Medium
+  lesson: II.R
+  rung: practice
+  summary: Add two numbers stored as linked lists of digits in reverse order.
+  teaches: Walking two lists with a carry and a dummy node.
+- id: 523
+  slug: continuous-subarray-sum
+  title: Continuous Subarray Sum
+  difficulty: Medium
+  lesson: II.R
+  rung: variation
+  summary: Decide whether some block of at least two values sums to a multiple of k.
+  teaches: Prefix remainders with the first index of each.
+- id: 1658
+  slug: minimum-operations-to-reduce-x-to-zero
+  title: Minimum Operations to Reduce X to Zero
+  difficulty: Medium
+  lesson: II.R
+  rung: variation
+  summary: Remove items from either end so the removed values sum to x, using as few removals as possible.
+  teaches: 'Turning ends into the complement: the longest middle block with sum total minus x.'
+- id: 853
+  slug: car-fleet
+  title: Car Fleet
+  difficulty: Medium
+  lesson: II.R
+  rung: combine
+  summary: Count how many groups of cars arrive at a destination when faster cars cannot pass slower ones.
+  teaches: Sort by position, then compare arrival times with a stack.
+- id: 981
+  slug: time-based-key-value-store
+  title: Time Based Key-Value Store
+  difficulty: Medium
+  lesson: II.R
+  rung: combine
+  summary: Store values with timestamps and return the latest value at or before a given time.
+  teaches: A dict of lists plus bisect_right.
+- id: 42
+  slug: trapping-rain-water
+  title: Trapping Rain Water
+  difficulty: Hard
+  lesson: II.R
+  rung: interview
+  summary: Compute how much rain collects between bars of different heights.
+  teaches: 'Prefix maximums, two pointers or a monotonic stack: compare all three.'
+- id: 4
+  slug: median-of-two-sorted-arrays
+  title: Median of Two Sorted Arrays
+  difficulty: Hard
+  lesson: II.R
+  rung: interview
+  summary: Find the median of two sorted arrays in logarithmic time.
+  teaches: Binary search on the split point of the shorter array.
+
+# 14.1 Recursion and the call stack
+- id: 509
+  slug: fibonacci-number
+  title: Fibonacci Number
+  difficulty: Easy
+  lesson: '14.1'
+  rung: foundation
+  summary: Compute the n-th number of the sequence where each term is the sum of the two before it.
+  teaches: Base cases and the recursive case written straight from a definition.
+- id: 50
+  slug: powx-n
+  title: Pow(x, n)
+  difficulty: Medium
+  lesson: '14.1'
+  rung: practice
+  summary: Raise a number to an integer power, possibly negative, quickly.
+  teaches: Halving recursion; handling negative exponents with 1/x.
+- id: 24
+  slug: swap-nodes-in-pairs
+  title: Swap Nodes in Pairs
+  difficulty: Medium
+  lesson: '14.1'
+  rung: variation
+  summary: Swap every two adjacent nodes of a linked list.
+  teaches: Recursing on the rest of the list and reconnecting the result.
+
+# 14.2 Recursion trees
+- id: 70
+  slug: climbing-stairs
+  title: Climbing Stairs
+  difficulty: Easy
+  lesson: '14.2'
+  rung: foundation
+  summary: Count the ways to climb n steps taking one or two steps at a time.
+  teaches: The Fibonacci recursion tree and memoization.
+- id: 1137
+  slug: n-th-tribonacci-number
+  title: N-th Tribonacci Number
+  difficulty: Easy
+  lesson: '14.2'
+  rung: practice
+  summary: Compute a sequence where each term is the sum of the three before it.
+  teaches: Three recursive calls, one cache.
+
+# 15.1 Merge sort
+- id: 912
+  slug: sort-an-array
+  title: Sort an Array
+  difficulty: Medium
+  lesson: '15.1'
+  rung: foundation
+  summary: Sort an array of integers without using a built-in sort, in O(n log n).
+  teaches: Writing merge sort completely.
+- id: 88
+  slug: merge-sorted-array
+  title: Merge Sorted Array
+  difficulty: Easy
+  lesson: '15.1'
+  rung: practice
+  summary: Merge one sorted array into another that has empty space at its end, in place.
+  teaches: Merging from the back so nothing is overwritten.
+- id: 148
+  slug: sort-list
+  title: Sort List
+  difficulty: Medium
+  lesson: '15.1'
+  rung: variation
+  summary: Sort a linked list in O(n log n) time.
+  teaches: 'Merge sort on a linked list: find the middle, sort halves, merge.'
+- id: 315
+  slug: count-of-smaller-numbers-after-self
+  title: Count of Smaller Numbers After Self
+  difficulty: Hard
+  lesson: '15.1'
+  rung: stretch
+  summary: For each item, count how many smaller items appear to its right.
+  teaches: Counting during the merge step, per item.
+
+# 15.3 Quicksort and quickselect
+- id: 215
+  slug: kth-largest-element-in-an-array
+  title: Kth Largest Element in an Array
+  difficulty: Medium
+  lesson: '15.3'
+  rung: foundation
+  summary: Find the value that would be k-th from the end after sorting.
+  teaches: Quickselect with a random pivot.
+- id: 973
+  slug: k-closest-points-to-origin
+  title: K Closest Points to Origin
+  difficulty: Medium
+  lesson: '15.3'
+  rung: practice
+  summary: Return the k points nearest to the origin.
+  teaches: Quickselect on squared distances; no square roots needed.
+
+# 15.4 Counting sort
+- id: 1122
+  slug: relative-sort-array
+  title: Relative Sort Array
+  difficulty: Easy
+  lesson: '15.4'
+  rung: foundation
+  summary: Sort one array by the order of values given in a second array, leftovers ascending.
+  teaches: Counting values in a small range, then writing them out in the required order.
+- id: 274
+  slug: h-index
+  title: H-Index
+  difficulty: Medium
+  lesson: '15.4'
+  rung: practice
+  summary: Find the largest h such that h papers have at least h citations each.
+  teaches: Counting citations capped at n, then scanning from the top.
+
+# 16.1 Backtracking: subsets and combinations
+- id: 78
+  slug: subsets
+  title: Subsets
+  difficulty: Medium
+  lesson: '16.1'
+  rung: foundation
+  summary: List every subset of a set of distinct numbers.
+  teaches: The include/exclude decision tree.
+- id: 77
+  slug: combinations
+  title: Combinations
+  difficulty: Medium
+  lesson: '16.1'
+  rung: practice
+  summary: List every way to choose k numbers from 1 to n.
+  teaches: The loop form with a start index, plus pruning.
+- id: 17
+  slug: letter-combinations-of-a-phone-number
+  title: Letter Combinations of a Phone Number
+  difficulty: Medium
+  lesson: '16.1'
+  rung: practice
+  summary: List all letter strings a sequence of phone digits could spell.
+  teaches: One level per digit, one branch per letter.
+- id: 39
+  slug: combination-sum
+  title: Combination Sum
+  difficulty: Medium
+  lesson: '16.1'
+  rung: variation
+  summary: List combinations of numbers, reusable, that add up to a target.
+  teaches: Recursing with i to allow reuse; breaking early after sorting.
+- id: 216
+  slug: combination-sum-iii
+  title: Combination Sum III
+  difficulty: Medium
+  lesson: '16.1'
+  rung: variation
+  summary: Find all sets of k distinct digits 1 to 9 that sum to n.
+  teaches: 'Two constraints pruned together: count and sum.'
+- id: 22
+  slug: generate-parentheses
+  title: Generate Parentheses
+  difficulty: Medium
+  lesson: '16.1'
+  rung: combine
+  summary: List every well-formed string of n pairs of parentheses.
+  teaches: Only add a closer when it keeps the string valid (lesson 10.1).
+
+# 16.2 Backtracking: permutations and constraints
+- id: 46
+  slug: permutations
+  title: Permutations
+  difficulty: Medium
+  lesson: '16.2'
+  rung: foundation
+  summary: List every ordering of distinct numbers.
+  teaches: A used array instead of a start index.
+- id: 90
+  slug: subsets-ii
+  title: Subsets II
+  difficulty: Medium
+  lesson: '16.2'
+  rung: practice
+  summary: List every distinct subset when values may repeat.
+  teaches: Sort, then skip equal siblings with i > start.
+- id: 47
+  slug: permutations-ii
+  title: Permutations II
+  difficulty: Medium
+  lesson: '16.2'
+  rung: variation
+  summary: List every distinct ordering when values may repeat.
+  teaches: The duplicate rule for permutations.
+- id: 40
+  slug: combination-sum-ii
+  title: Combination Sum II
+  difficulty: Medium
+  lesson: '16.2'
+  rung: variation
+  summary: List combinations summing to a target where each number is used at most once and values may repeat.
+  teaches: Combining reuse rules with duplicate skipping.
+- id: 79
+  slug: word-search
+  title: Word Search
+  difficulty: Medium
+  lesson: '16.2'
+  rung: combine
+  summary: Decide whether a word can be traced through neighbouring grid cells without reusing a cell.
+  teaches: Marking and restoring cells on a grid.
+- id: 131
+  slug: palindrome-partitioning
+  title: Palindrome Partitioning
+  difficulty: Medium
+  lesson: '16.2'
+  rung: combine
+  summary: List every way to cut a string into pieces that are all palindromes.
+  teaches: Choosing the next cut position; checking pieces with two pointers.
+- id: 51
+  slug: n-queens
+  title: N-Queens
+  difficulty: Hard
+  lesson: '16.2'
+  rung: interview
+  summary: List every placement of n queens on an n by n board with no two attacking.
+  teaches: Column and diagonal sets for O(1) pruning.
+- id: 37
+  slug: sudoku-solver
+  title: Sudoku Solver
+  difficulty: Hard
+  lesson: '16.2'
+  rung: stretch
+  summary: Fill a Sudoku board so every row, column and box has each digit once.
+  teaches: Constraint sets per row, column and box (lesson 5.1) with backtracking.
+
+# III.R Part III review
+- id: 1863
+  slug: sum-of-all-subset-xor-totals
+  title: Sum of All Subset XOR Totals
+  difficulty: Easy
+  lesson: III.R
+  rung: practice
+  summary: Add up, over every subset, the XOR of its values.
+  teaches: Subset enumeration; then a bit-counting shortcut (lesson 3.4).
+- id: 93
+  slug: restore-ip-addresses
+  title: Restore IP Addresses
+  difficulty: Medium
+  lesson: III.R
+  rung: variation
+  summary: List every valid IP address that can be formed by inserting dots into a digit string.
+  teaches: Backtracking over cut positions with validity pruning.
+- id: 241
+  slug: different-ways-to-add-parentheses
+  title: Different Ways to Add Parentheses
+  difficulty: Medium
+  lesson: III.R
+  rung: variation
+  summary: Return every value an expression can take under all ways of bracketing it.
+  teaches: Divide at each operator and combine the results of both sides.
+- id: 698
+  slug: partition-to-k-equal-sum-subsets
+  title: Partition to K Equal Sum Subsets
+  difficulty: Medium
+  lesson: III.R
+  rung: combine
+  summary: Decide whether numbers can be split into k groups with equal sums.
+  teaches: Backtracking with sorting and strong pruning.
+- id: 493
+  slug: reverse-pairs
+  title: Reverse Pairs
+  difficulty: Hard
+  lesson: III.R
+  rung: interview
+  summary: Count pairs i < j where the earlier value is more than twice the later one.
+  teaches: Counting across halves during merge sort.
+
+# 17.1 Binary trees and depth-first traversal
+- id: 144
+  slug: binary-tree-preorder-traversal
+  title: Binary Tree Preorder Traversal
+  difficulty: Easy
+  lesson: '17.1'
+  rung: foundation
+  summary: List a tree's values in node, left, right order.
+  teaches: The recursive template, then the stack version.
+- id: 94
+  slug: binary-tree-inorder-traversal
+  title: Binary Tree Inorder Traversal
+  difficulty: Easy
+  lesson: '17.1'
+  rung: practice
+  summary: List a tree's values in left, node, right order.
+  teaches: The iterative inorder walk with a stack.
+- id: 145
+  slug: binary-tree-postorder-traversal
+  title: Binary Tree Postorder Traversal
+  difficulty: Easy
+  lesson: '17.1'
+  rung: practice
+  summary: List a tree's values in left, right, node order.
+  teaches: Where the node is recorded is the only difference.
+- id: 226
+  slug: invert-binary-tree
+  title: Invert Binary Tree
+  difficulty: Easy
+  lesson: '17.1'
+  rung: practice
+  summary: Mirror a tree by swapping every node's left and right children.
+  teaches: Visiting every node once and changing it.
+- id: 100
+  slug: same-tree
+  title: Same Tree
+  difficulty: Easy
+  lesson: '17.1'
+  rung: variation
+  summary: Decide whether two trees have identical shape and values.
+  teaches: Recursing on two trees at once.
+- id: 297
+  slug: serialize-and-deserialize-binary-tree
+  title: Serialize and Deserialize Binary Tree
+  difficulty: Hard
+  lesson: '17.1'
+  rung: stretch
+  summary: Turn a tree into a string and rebuild the identical tree from it.
+  teaches: Preorder with explicit markers for missing children.
+
+# 17.2 Breadth-first traversal
+- id: 102
+  slug: binary-tree-level-order-traversal
+  title: Binary Tree Level Order Traversal
+  difficulty: Medium
+  lesson: '17.2'
+  rung: foundation
+  summary: Return a tree's values grouped by level, top to bottom.
+  teaches: Processing len(queue) nodes per level.
+- id: 637
+  slug: average-of-levels-in-binary-tree
+  title: Average of Levels in Binary Tree
+  difficulty: Easy
+  lesson: '17.2'
+  rung: practice
+  summary: Return the average value of each level.
+  teaches: Doing something per level.
+- id: 199
+  slug: binary-tree-right-side-view
+  title: Binary Tree Right Side View
+  difficulty: Medium
+  lesson: '17.2'
+  rung: practice
+  summary: Return the values you would see looking at the tree from its right side.
+  teaches: The last node of each level.
+- id: 103
+  slug: binary-tree-zigzag-level-order-traversal
+  title: Binary Tree Zigzag Level Order Traversal
+  difficulty: Medium
+  lesson: '17.2'
+  rung: variation
+  summary: Return levels alternating left-to-right and right-to-left.
+  teaches: Reversing every other level's list.
+- id: 111
+  slug: minimum-depth-of-binary-tree
+  title: Minimum Depth of Binary Tree
+  difficulty: Easy
+  lesson: '17.2'
+  rung: variation
+  summary: Find the number of nodes on the shortest path from the root to a leaf.
+  teaches: BFS stops at the first leaf; the leaf definition matters.
+
+# 17.3 Tree recursion patterns
+- id: 104
+  slug: maximum-depth-of-binary-tree
+  title: Maximum Depth of Binary Tree
+  difficulty: Easy
+  lesson: '17.3'
+  rung: foundation
+  summary: Count the nodes on the longest root-to-leaf path.
+  teaches: Returning a value up.
+- id: 112
+  slug: path-sum
+  title: Path Sum
+  difficulty: Easy
+  lesson: '17.3'
+  rung: practice
+  summary: Decide whether some root-to-leaf path adds up to a target.
+  teaches: Passing the remaining sum down; the leaf check.
+- id: 543
+  slug: diameter-of-binary-tree
+  title: Diameter of Binary Tree
+  difficulty: Easy
+  lesson: '17.3'
+  rung: practice
+  summary: Find the number of edges on the longest path between any two nodes.
+  teaches: Returning depth while recording the best bend.
+- id: 110
+  slug: balanced-binary-tree
+  title: Balanced Binary Tree
+  difficulty: Easy
+  lesson: '17.3'
+  rung: variation
+  summary: Decide whether every node's subtree heights differ by at most one.
+  teaches: Folding a failure flag into the returned height.
+- id: 101
+  slug: symmetric-tree
+  title: Symmetric Tree
+  difficulty: Easy
+  lesson: '17.3'
+  rung: variation
+  summary: Decide whether a tree is a mirror image of itself.
+  teaches: Comparing outer and inner pairs recursively.
+- id: 572
+  slug: subtree-of-another-tree
+  title: Subtree of Another Tree
+  difficulty: Easy
+  lesson: '17.3'
+  rung: combine
+  summary: Decide whether one tree appears exactly as a subtree of another.
+  teaches: Combining a traversal with a same-tree check.
+- id: 1448
+  slug: count-good-nodes-in-binary-tree
+  title: Count Good Nodes in Binary Tree
+  difficulty: Medium
+  lesson: '17.3'
+  rung: combine
+  summary: Count nodes that are at least as large as every node above them.
+  teaches: Passing the maximum so far down.
+- id: 236
+  slug: lowest-common-ancestor-of-a-binary-tree
+  title: Lowest Common Ancestor of a Binary Tree
+  difficulty: Medium
+  lesson: '17.3'
+  rung: interview
+  summary: Find the deepest node that has two given nodes in its subtree.
+  teaches: Reporting findings up; the node where both sides report.
+- id: 124
+  slug: binary-tree-maximum-path-sum
+  title: Binary Tree Maximum Path Sum
+  difficulty: Hard
+  lesson: '17.3'
+  rung: stretch
+  summary: Find the largest sum of values along any path in the tree.
+  teaches: Return one branch, record the bend; ignoring negative branches.
+- id: 105
+  slug: construct-binary-tree-from-preorder-and-inorder-traversal
+  title: Construct Binary Tree from Preorder and Inorder Traversal
+  difficulty: Medium
+  lesson: '17.3'
+  rung: stretch
+  summary: Rebuild a tree from its preorder and inorder sequences.
+  teaches: The first preorder value splits the inorder sequence; a dict of positions.
+
+# 18.1 Binary search trees
+- id: 700
+  slug: search-in-a-binary-search-tree
+  title: Search in a Binary Search Tree
+  difficulty: Easy
+  lesson: '18.1'
+  rung: foundation
+  summary: Return the subtree rooted at a given value in a BST.
+  teaches: Going left or right by comparison.
+- id: 701
+  slug: insert-into-a-binary-search-tree
+  title: Insert into a Binary Search Tree
+  difficulty: Medium
+  lesson: '18.1'
+  rung: practice
+  summary: Insert a new value into a BST.
+  teaches: Walking to the empty spot and attaching a node.
+- id: 230
+  slug: kth-smallest-element-in-a-bst
+  title: Kth Smallest Element in a BST
+  difficulty: Medium
+  lesson: '18.1'
+  rung: practice
+  summary: Return the k-th smallest value stored in a BST.
+  teaches: Inorder gives sorted order; stop after k.
+- id: 98
+  slug: validate-binary-search-tree
+  title: Validate Binary Search Tree
+  difficulty: Medium
+  lesson: '18.1'
+  rung: variation
+  summary: Decide whether a tree satisfies the BST ordering rule everywhere.
+  teaches: Bounds inherited from ancestors, not just parents.
+- id: 235
+  slug: lowest-common-ancestor-of-a-binary-search-tree
+  title: Lowest Common Ancestor of a Binary Search Tree
+  difficulty: Medium
+  lesson: '18.1'
+  rung: combine
+  summary: Find the lowest common ancestor of two nodes in a BST.
+  teaches: The split point where the two values go different ways.
+- id: 450
+  slug: delete-node-in-a-bst
+  title: Delete Node in a BST
+  difficulty: Medium
+  lesson: '18.1'
+  rung: stretch
+  summary: Remove a value from a BST and keep it valid.
+  teaches: Replacing a node with two children by its inorder successor.
+
+# 19.1 Heaps and priority queues
+- id: 1046
+  slug: last-stone-weight
+  title: Last Stone Weight
+  difficulty: Easy
+  lesson: '19.1'
+  rung: foundation
+  summary: Repeatedly smash the two heaviest stones together and report what remains.
+  teaches: A max-heap with negated values.
+- id: 703
+  slug: kth-largest-element-in-a-stream
+  title: Kth Largest Element in a Stream
+  difficulty: Easy
+  lesson: '19.1'
+  rung: practice
+  summary: Report the k-th largest value after each new number arrives.
+  teaches: Keeping a min-heap of size k.
+
+# 19.2 Heap patterns
+- id: 973
+  slug: k-closest-points-to-origin
+  title: K Closest Points to Origin
+  difficulty: Medium
+  lesson: '19.2'
+  rung: foundation
+  summary: Return the k points nearest to the origin.
+  teaches: Top k with a heap; compare with quickselect (15.3).
+- id: 23
+  slug: merge-k-sorted-lists
+  title: Merge k Sorted Lists
+  difficulty: Hard
+  lesson: '19.2'
+  rung: practice
+  summary: Merge k sorted linked lists into one sorted list.
+  teaches: A heap of the k list fronts with a tiebreak.
+- id: 378
+  slug: kth-smallest-element-in-a-sorted-matrix
+  title: Kth Smallest Element in a Sorted Matrix
+  difficulty: Medium
+  lesson: '19.2'
+  rung: variation
+  summary: Find the k-th smallest value in a grid whose rows and columns are sorted.
+  teaches: k-way merge over rows, or binary search on the answer.
+- id: 621
+  slug: task-scheduler
+  title: Task Scheduler
+  difficulty: Medium
+  lesson: '19.2'
+  rung: combine
+  summary: Find the shortest schedule for tasks when equal tasks must be separated by n slots.
+  teaches: Counting plus a heap of remaining counts, or a counting formula.
+- id: 295
+  slug: find-median-from-data-stream
+  title: Find Median from Data Stream
+  difficulty: Hard
+  lesson: '19.2'
+  rung: interview
+  summary: Support adding numbers and asking for the median at any time.
+  teaches: Two heaps holding the lower and upper halves.
+
+# 20.1 Tries
+- id: 208
+  slug: implement-trie-prefix-tree
+  title: Implement Trie (Prefix Tree)
+  difficulty: Medium
+  lesson: '20.1'
+  rung: foundation
+  summary: Build a structure supporting insert, word search and prefix search.
+  teaches: Nodes as dicts and an end-of-word marker.
+- id: 1268
+  slug: search-suggestions-system
+  title: Search Suggestions System
+  difficulty: Medium
+  lesson: '20.1'
+  rung: practice
+  summary: After each typed character, suggest up to three products with that prefix.
+  teaches: Prefix walks; also solvable by sorting and binary search.
+- id: 211
+  slug: design-add-and-search-words-data-structure
+  title: Design Add and Search Words Data Structure
+  difficulty: Medium
+  lesson: '20.1'
+  rung: variation
+  summary: Store words and search with dots that match any letter.
+  teaches: Branching to every child at a wildcard.
+- id: 212
+  slug: word-search-ii
+  title: Word Search II
+  difficulty: Hard
+  lesson: '20.1'
+  rung: stretch
+  summary: Find which words from a list can be traced in a letter grid.
+  teaches: Walking a trie and the grid together with backtracking (16.2).
+
+# IV.R Part IV review
+- id: 108
+  slug: convert-sorted-array-to-binary-search-tree
+  title: Convert Sorted Array to Binary Search Tree
+  difficulty: Easy
+  lesson: IV.R
+  rung: practice
+  summary: Build a height-balanced BST from a sorted array.
+  teaches: Middle as root, recurse on both halves.
+- id: 114
+  slug: flatten-binary-tree-to-linked-list
+  title: Flatten Binary Tree to Linked List
+  difficulty: Medium
+  lesson: IV.R
+  rung: variation
+  summary: Rearrange a tree in place into a right-leaning chain in preorder.
+  teaches: Postorder rewiring or a preorder with a saved pointer.
+- id: 662
+  slug: maximum-width-of-binary-tree
+  title: Maximum Width of Binary Tree
+  difficulty: Medium
+  lesson: IV.R
+  rung: variation
+  summary: Find the widest level, counting gaps between the end nodes.
+  teaches: BFS with heap-style indices 2i + 1 and 2i + 2.
+- id: 979
+  slug: distribute-coins-in-binary-tree
+  title: Distribute Coins in Binary Tree
+  difficulty: Medium
+  lesson: IV.R
+  rung: combine
+  summary: Count the moves needed so every node ends with exactly one coin.
+  teaches: Returning each subtree's excess and adding up its size.
+- id: 355
+  slug: design-twitter
+  title: Design Twitter
+  difficulty: Medium
+  lesson: IV.R
+  rung: combine
+  summary: Support posting, following and a feed of the 10 most recent tweets from followed users.
+  teaches: Hash maps for follows plus a k-way merge of tweet lists.
+- id: 502
+  slug: ipo
+  title: IPO
+  difficulty: Hard
+  lesson: IV.R
+  rung: interview
+  summary: Choose up to k projects to maximise capital when each project needs a minimum capital to start.
+  teaches: Sort by requirement, then a max-heap of affordable profits.
+
+# 21.2 BFS and DFS on graphs
+- id: 1971
+  slug: find-if-path-exists-in-graph
+  title: Find if Path Exists in Graph
+  difficulty: Easy
+  lesson: '21.2'
+  rung: foundation
+  summary: Decide whether two nodes of an undirected graph are connected.
+  teaches: Building an adjacency list and searching with a visited set.
+- id: 733
+  slug: flood-fill
+  title: Flood Fill
+  difficulty: Easy
+  lesson: '21.2'
+  rung: foundation
+  summary: Recolour the region of same-coloured cells connected to a starting cell.
+  teaches: DFS on a grid.
+- id: 200
+  slug: number-of-islands
+  title: Number of Islands
+  difficulty: Medium
+  lesson: '21.2'
+  rung: practice
+  summary: Count groups of connected land cells in a grid.
+  teaches: Counting components on a grid.
+- id: 695
+  slug: max-area-of-island
+  title: Max Area of Island
+  difficulty: Medium
+  lesson: '21.2'
+  rung: practice
+  summary: Find the size of the largest group of connected land cells.
+  teaches: Counting cells during each search.
+- id: 547
+  slug: number-of-provinces
+  title: Number of Provinces
+  difficulty: Medium
+  lesson: '21.2'
+  rung: variation
+  summary: Count groups of cities connected directly or indirectly, given as a matrix.
+  teaches: Components on an adjacency matrix.
+- id: 133
+  slug: clone-graph
+  title: Clone Graph
+  difficulty: Medium
+  lesson: '21.2'
+  rung: variation
+  summary: Make a deep copy of a connected graph.
+  teaches: A dict from original to copy doubles as the visited set.
+- id: 994
+  slug: rotting-oranges
+  title: Rotting Oranges
+  difficulty: Medium
+  lesson: '21.2'
+  rung: combine
+  summary: Find how many minutes until every orange is rotten, or report it never happens.
+  teaches: Multi-source BFS with time levels.
+- id: 542
+  slug: 01-matrix
+  title: 01 Matrix
+  difficulty: Medium
+  lesson: '21.2'
+  rung: combine
+  summary: For each cell, find the distance to the nearest 0.
+  teaches: Multi-source BFS starting from every 0.
+- id: 417
+  slug: pacific-atlantic-water-flow
+  title: Pacific Atlantic Water Flow
+  difficulty: Medium
+  lesson: '21.2'
+  rung: stretch
+  summary: Find cells from which water can flow to both oceans.
+  teaches: Searching backwards from each ocean and intersecting.
+- id: 130
+  slug: surrounded-regions
+  title: Surrounded Regions
+  difficulty: Medium
+  lesson: '21.2'
+  rung: stretch
+  summary: Capture regions of O cells that are fully surrounded by X cells.
+  teaches: Marking the safe regions from the border first.
+- id: 127
+  slug: word-ladder
+  title: Word Ladder
+  difficulty: Hard
+  lesson: '21.2'
+  rung: interview
+  summary: Find the fewest one-letter changes that turn one word into another using a word list.
+  teaches: BFS over words as nodes; generating neighbours by pattern.
+
+# 22.1 Topological sort
+- id: 207
+  slug: course-schedule
+  title: Course Schedule
+  difficulty: Medium
+  lesson: '22.1'
+  rung: foundation
+  summary: Decide whether all courses can be finished given their prerequisites.
+  teaches: Cycle detection in a directed graph.
+- id: 210
+  slug: course-schedule-ii
+  title: Course Schedule II
+  difficulty: Medium
+  lesson: '22.1'
+  rung: practice
+  summary: Return one valid order to take all courses, or nothing if impossible.
+  teaches: Kahn's algorithm producing the order.
+- id: 802
+  slug: find-eventual-safe-states
+  title: Find Eventual Safe States
+  difficulty: Medium
+  lesson: '22.1'
+  rung: variation
+  summary: Find nodes from which every path ends at a node with no outgoing edges.
+  teaches: Nodes not on or leading into a cycle; colours or reverse Kahn.
+- id: 2115
+  slug: find-all-possible-recipes-from-given-supplies
+  title: Find All Possible Recipes from Given Supplies
+  difficulty: Medium
+  lesson: '22.1'
+  rung: combine
+  summary: List the recipes that can be made from supplies and other recipes.
+  teaches: Topological order over named nodes with dicts.
+- id: 269
+  slug: alien-dictionary
+  title: Alien Dictionary
+  difficulty: Hard
+  lesson: '22.1'
+  rung: interview
+  summary: Recover a letter order from a list of words sorted in an unknown alphabet.
+  teaches: Edges from the first differing letters; invalid prefix cases.
+  premium: true
+
+# 23.1 Union-Find
+- id: 684
+  slug: redundant-connection
+  title: Redundant Connection
+  difficulty: Medium
+  lesson: '23.1'
+  rung: foundation
+  summary: Find the edge whose removal turns the graph back into a tree.
+  teaches: The first union that fails closes a cycle.
+- id: 323
+  slug: number-of-connected-components-in-an-undirected-graph
+  title: Number of Connected Components in an Undirected Graph
+  difficulty: Medium
+  lesson: '23.1'
+  rung: practice
+  summary: Count connected components given n nodes and an edge list.
+  teaches: Subtracting one per successful union.
+  premium: true
+- id: 990
+  slug: satisfiability-of-equality-equations
+  title: Satisfiability of Equality Equations
+  difficulty: Medium
+  lesson: '23.1'
+  rung: variation
+  summary: Decide whether equations like a==b and b!=c can all hold.
+  teaches: Union all equalities first, then check the inequalities.
+- id: 721
+  slug: accounts-merge
+  title: Accounts Merge
+  difficulty: Medium
+  lesson: '23.1'
+  rung: combine
+  summary: Merge accounts that share at least one email address.
+  teaches: Union-Find over emails, then grouping by root.
+
+# 24.1 Dijkstra
+- id: 743
+  slug: network-delay-time
+  title: Network Delay Time
+  difficulty: Medium
+  lesson: '24.1'
+  rung: foundation
+  summary: Find how long a signal takes to reach every node from a source, or report that some never get it.
+  teaches: Plain Dijkstra; the answer is the largest distance.
+- id: 1631
+  slug: path-with-minimum-effort
+  title: Path With Minimum Effort
+  difficulty: Medium
+  lesson: '24.1'
+  rung: variation
+  summary: Cross a height grid minimising the largest height step along the path.
+  teaches: Dijkstra with the maximum edge as the path cost.
+- id: 1514
+  slug: path-with-maximum-probability
+  title: Path with Maximum Probability
+  difficulty: Medium
+  lesson: '24.1'
+  rung: variation
+  summary: Find the most likely path between two nodes when edges succeed with given probabilities.
+  teaches: Maximising a product with a max-heap; why it is safe.
+- id: 778
+  slug: swim-in-rising-water
+  title: Swim in Rising Water
+  difficulty: Hard
+  lesson: '24.1'
+  rung: stretch
+  summary: Find the earliest time you can swim across a grid whose cells have elevations.
+  teaches: Minimise the maximum elevation along the path.
+
+# 24.2 0-1 BFS
+- id: 2290
+  slug: minimum-obstacle-removal-to-reach-corner
+  title: Minimum Obstacle Removal to Reach Corner
+  difficulty: Hard
+  lesson: '24.2'
+  rung: foundation
+  summary: Find the fewest obstacles to remove to walk from one corner of a grid to the other.
+  teaches: Weight 1 for obstacle cells, 0 otherwise; a deque.
+- id: 1368
+  slug: minimum-cost-to-make-at-least-one-valid-path-in-a-grid
+  title: Minimum Cost to Make at Least One Valid Path in a Grid
+  difficulty: Hard
+  lesson: '24.2'
+  rung: practice
+  summary: Change as few arrows as possible so a path exists from the top-left to the bottom-right.
+  teaches: Following an arrow costs 0, changing it costs 1.
+
+# 24.3 Bellman-Ford and Floyd-Warshall
+- id: 787
+  slug: cheapest-flights-within-k-stops
+  title: Cheapest Flights Within K Stops
+  difficulty: Medium
+  lesson: '24.3'
+  rung: foundation
+  summary: Find the cheapest route between two cities using at most k stopovers.
+  teaches: Bellman-Ford rounds relaxing from the previous round.
+- id: 1334
+  slug: find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance
+  title: Find the City With the Smallest Number of Neighbors at a Threshold Distance
+  difficulty: Medium
+  lesson: '24.3'
+  rung: practice
+  summary: Find the city that can reach the fewest others within a distance limit.
+  teaches: All-pairs distances with Floyd-Warshall.
+
+# 25.1 Minimum spanning trees
+- id: 1584
+  slug: min-cost-to-connect-all-points
+  title: Min Cost to Connect All Points
+  difficulty: Medium
+  lesson: '25.1'
+  rung: foundation
+  summary: Connect points on a plane as cheaply as possible, paying Manhattan distance per connection.
+  teaches: Prim on a dense graph, or Kruskal with all pairs.
+
+# V.R Part V review
+- id: 841
+  slug: keys-and-rooms
+  title: Keys and Rooms
+  difficulty: Medium
+  lesson: V.R
+  rung: practice
+  summary: Decide whether you can enter every room when rooms contain keys to other rooms.
+  teaches: Reachability from room 0.
+- id: 1091
+  slug: shortest-path-in-binary-matrix
+  title: Shortest Path in Binary Matrix
+  difficulty: Medium
+  lesson: V.R
+  rung: practice
+  summary: Find the shortest clear path across a grid moving in eight directions.
+  teaches: BFS on a grid with diagonal neighbours.
+- id: 785
+  slug: is-graph-bipartite
+  title: Is Graph Bipartite?
+  title_from_leetcode_page: true  # checked on leetcode.com/problems/is-graph-bipartite/ (7 Dec 2026)
+  difficulty: Medium
+  lesson: V.R
+  rung: variation
+  summary: Decide whether nodes can be split into two groups with every edge between the groups.
+  teaches: Two-colouring with BFS or DFS.
+- id: 1162
+  slug: as-far-from-land-as-possible
+  title: As Far from Land as Possible
+  difficulty: Medium
+  lesson: V.R
+  rung: variation
+  summary: Find the water cell whose nearest land is as far as possible.
+  teaches: Multi-source BFS from all land cells.
+- id: 332
+  slug: reconstruct-itinerary
+  title: Reconstruct Itinerary
+  difficulty: Hard
+  lesson: V.R
+  rung: interview
+  summary: Use every flight ticket exactly once to build an itinerary, preferring the smallest lexical order.
+  teaches: An Eulerian path with DFS that records airports after their edges are used.
+- id: 1293
+  slug: shortest-path-in-a-grid-with-obstacles-elimination
+  title: Shortest Path in a Grid with Obstacles Elimination
+  difficulty: Hard
+  lesson: V.R
+  rung: interview
+  summary: Find the fewest steps across a grid if you may remove up to k obstacles.
+  teaches: BFS where a node is a (cell, removals left) state.
+
+# 26.1 Greedy
+- id: 455
+  slug: assign-cookies
+  title: Assign Cookies
+  difficulty: Easy
+  lesson: '26.1'
+  rung: foundation
+  summary: Give cookies to as many children as possible, each child needing a cookie at least as big as their greed.
+  teaches: Sort both lists and match the smallest sufficient cookie.
+- id: 435
+  slug: non-overlapping-intervals
+  title: Non-overlapping Intervals
+  difficulty: Medium
+  lesson: '26.1'
+  rung: practice
+  summary: Remove the fewest intervals so the rest do not overlap.
+  teaches: Earliest end first; removals = total minus kept.
+- id: 55
+  slug: jump-game
+  title: Jump Game
+  difficulty: Medium
+  lesson: '26.1'
+  rung: practice
+  summary: Decide whether you can reach the last index when each value is your maximum jump length.
+  teaches: Tracking the furthest reachable index.
+- id: 45
+  slug: jump-game-ii
+  title: Jump Game II
+  difficulty: Medium
+  lesson: '26.1'
+  rung: variation
+  summary: Find the fewest jumps to reach the last index.
+  teaches: Jumps as BFS levels over index ranges.
+- id: 452
+  slug: minimum-number-of-arrows-to-burst-balloons
+  title: Minimum Number of Arrows to Burst Balloons
+  difficulty: Medium
+  lesson: '26.1'
+  rung: variation
+  summary: Find the fewest vertical arrows that burst every balloon given as horizontal ranges.
+  teaches: Earliest end first; one arrow per group of overlapping ranges.
+- id: 134
+  slug: gas-station
+  title: Gas Station
+  difficulty: Medium
+  lesson: '26.1'
+  rung: combine
+  summary: Find a station from which you can drive around a circular route once.
+  teaches: Total check plus restarting after a negative tank.
+- id: 763
+  slug: partition-labels
+  title: Partition Labels
+  difficulty: Medium
+  lesson: '26.1'
+  rung: combine
+  summary: Cut a string into as many parts as possible so each letter appears in only one part.
+  teaches: Last occurrence of each letter extends the current part.
+- id: 678
+  slug: valid-parenthesis-string
+  title: Valid Parenthesis String
+  difficulty: Medium
+  lesson: '26.1'
+  rung: stretch
+  summary: Decide whether a string of brackets and wildcards can be made balanced.
+  teaches: Tracking the range of possible open counts.
+- id: 846
+  slug: hand-of-straights
+  title: Hand of Straights
+  difficulty: Medium
+  lesson: '26.1'
+  rung: stretch
+  summary: Decide whether cards can be split into groups of consecutive values of a given size.
+  teaches: Always start a group from the smallest remaining card.
+
+# 27.1 From recursion to memoization
+- id: 746
+  slug: min-cost-climbing-stairs
+  title: Min Cost Climbing Stairs
+  difficulty: Easy
+  lesson: '27.1'
+  rung: foundation
+  summary: Reach the top of a staircase paying each step's cost, climbing one or two steps at a time.
+  teaches: A recurrence over the step index, then a cache.
+- id: 198
+  slug: house-robber
+  title: House Robber
+  difficulty: Medium
+  lesson: '27.1'
+  rung: practice
+  summary: Take the most money from houses in a row without taking from two neighbours.
+  teaches: Skip-or-take recurrence.
+
+# 27.2 From memoization to tables
+- id: 213
+  slug: house-robber-ii
+  title: House Robber II
+  difficulty: Medium
+  lesson: '27.2'
+  rung: variation
+  summary: Same as House Robber, but the houses form a circle.
+  teaches: 'Run the line version twice: without the first house, and without the last.'
+- id: 740
+  slug: delete-and-earn
+  title: Delete and Earn
+  difficulty: Medium
+  lesson: '27.2'
+  rung: combine
+  summary: Earn points by taking a value, which deletes all values one above and one below it.
+  teaches: Bucket the totals per value, then House Robber over values.
+
+# 27.3 One-dimensional DP
+- id: 322
+  slug: coin-change
+  title: Coin Change
+  difficulty: Medium
+  lesson: '27.3'
+  rung: foundation
+  summary: Find the fewest coins that add up to an amount, or report it is impossible.
+  teaches: Minimum over the last coin used.
+- id: 518
+  slug: coin-change-ii
+  title: Coin Change II
+  difficulty: Medium
+  lesson: '27.3'
+  rung: practice
+  summary: Count the combinations of coins that make an amount.
+  teaches: Coins in the outer loop to count combinations once.
+- id: 139
+  slug: word-break
+  title: Word Break
+  difficulty: Medium
+  lesson: '27.3'
+  rung: practice
+  summary: Decide whether a string can be split into dictionary words.
+  teaches: A boolean table over prefixes.
+- id: 377
+  slug: combination-sum-iv
+  title: Combination Sum IV
+  difficulty: Medium
+  lesson: '27.3'
+  rung: variation
+  summary: Count the ordered sequences of numbers that add up to a target.
+  teaches: 'Amounts in the outer loop: order now matters.'
+- id: 91
+  slug: decode-ways
+  title: Decode Ways
+  difficulty: Medium
+  lesson: '27.3'
+  rung: variation
+  summary: Count the ways a digit string can be read as letters A=1 to Z=26.
+  teaches: One-digit and two-digit last steps; zeros.
+- id: 279
+  slug: perfect-squares
+  title: Perfect Squares
+  difficulty: Medium
+  lesson: '27.3'
+  rung: combine
+  summary: Find the fewest perfect squares that add up to n.
+  teaches: Coin change with squares as coins.
+
+# 28.1 Two-dimensional DP
+- id: 62
+  slug: unique-paths
+  title: Unique Paths
+  difficulty: Medium
+  lesson: '28.1'
+  rung: foundation
+  summary: Count right/down paths across an empty grid.
+  teaches: Each cell from above plus from the left.
+- id: 63
+  slug: unique-paths-ii
+  title: Unique Paths II
+  difficulty: Medium
+  lesson: '28.1'
+  rung: practice
+  summary: Count right/down paths across a grid with obstacles.
+  teaches: Blocked cells contribute zero.
+- id: 64
+  slug: minimum-path-sum
+  title: Minimum Path Sum
+  difficulty: Medium
+  lesson: '28.1'
+  rung: practice
+  summary: Find the cheapest right/down path across a grid of costs.
+  teaches: The same table with min instead of a sum of counts.
+- id: 1143
+  slug: longest-common-subsequence
+  title: Longest Common Subsequence
+  difficulty: Medium
+  lesson: '28.1'
+  rung: foundation
+  summary: Find the length of the longest sequence of characters appearing in order in two strings.
+  teaches: One index into each string; match or drop a character.
+- id: 647
+  slug: palindromic-substrings
+  title: Palindromic Substrings
+  difficulty: Medium
+  lesson: '28.1'
+  rung: variation
+  summary: Count the substrings that read the same both ways.
+  teaches: A table over (start, end), or expanding from each centre.
+- id: 5
+  slug: longest-palindromic-substring
+  title: Longest Palindromic Substring
+  difficulty: Medium
+  lesson: '28.1'
+  rung: variation
+  summary: Return the longest substring that is a palindrome.
+  teaches: The same table or centre expansion, keeping the best.
+- id: 97
+  slug: interleaving-string
+  title: Interleaving String
+  difficulty: Medium
+  lesson: '28.1'
+  rung: combine
+  summary: Decide whether a third string is formed by interleaving two others in order.
+  teaches: A table over how much of each string is used.
+- id: 72
+  slug: edit-distance
+  title: Edit Distance
+  difficulty: Medium
+  lesson: '28.1'
+  rung: interview
+  summary: Find the fewest insert, delete and replace operations turning one word into another.
+  teaches: Three transitions in a two-string table.
+- id: 115
+  slug: distinct-subsequences
+  title: Distinct Subsequences
+  difficulty: Hard
+  lesson: '28.1'
+  rung: stretch
+  summary: Count how many times one string appears as a subsequence of another.
+  teaches: Counting version of the two-string table.
+
+# 28.2 Knapsack
+- id: 416
+  slug: partition-equal-subset-sum
+  title: Partition Equal Subset Sum
+  difficulty: Medium
+  lesson: '28.2'
+  rung: foundation
+  summary: Decide whether numbers can be split into two groups with equal sums.
+  teaches: Subset sum to half the total, looping downwards.
+- id: 494
+  slug: target-sum
+  title: Target Sum
+  difficulty: Medium
+  lesson: '28.2'
+  rung: variation
+  summary: Count the ways to put + or - before each number so the total equals a target.
+  teaches: Rewriting as counting subsets with a fixed sum.
+- id: 1049
+  slug: last-stone-weight-ii
+  title: Last Stone Weight II
+  difficulty: Medium
+  lesson: '28.2'
+  rung: combine
+  summary: Smash stones together to leave the smallest possible final weight.
+  teaches: 'Split into two groups as equal as possible: subset sum.'
+- id: 474
+  slug: ones-and-zeroes
+  title: Ones and Zeroes
+  difficulty: Medium
+  lesson: '28.2'
+  rung: stretch
+  summary: Choose the most binary strings using at most m zeros and n ones in total.
+  teaches: A knapsack with two capacities.
+
+# 28.3 Longest increasing subsequence
+- id: 300
+  slug: longest-increasing-subsequence
+  title: Longest Increasing Subsequence
+  difficulty: Medium
+  lesson: '28.3'
+  rung: foundation
+  summary: Find the length of the longest strictly increasing subsequence.
+  teaches: O(n^2) DP, then smallest tails with binary search.
+- id: 673
+  slug: number-of-longest-increasing-subsequence
+  title: Number of Longest Increasing Subsequence
+  difficulty: Medium
+  lesson: '28.3'
+  rung: variation
+  summary: Count how many longest increasing subsequences there are.
+  teaches: Keeping a count beside each length.
+- id: 354
+  slug: russian-doll-envelopes
+  title: Russian Doll Envelopes
+  difficulty: Hard
+  lesson: '28.3'
+  rung: stretch
+  summary: Find the most envelopes that can be nested inside each other.
+  teaches: Sort by width, ties by height descending, then LIS on heights.
+
+# 29.1 Advanced DP
+- id: 309
+  slug: best-time-to-buy-and-sell-stock-with-cooldown
+  title: Best Time to Buy and Sell Stock with Cooldown
+  difficulty: Medium
+  lesson: '29.1'
+  rung: foundation
+  summary: Maximise trading profit when every sale is followed by a rest day.
+  teaches: 'States: holding, just sold, resting.'
+- id: 714
+  slug: best-time-to-buy-and-sell-stock-with-transaction-fee
+  title: Best Time to Buy and Sell Stock with Transaction Fee
+  difficulty: Medium
+  lesson: '29.1'
+  rung: practice
+  summary: Maximise trading profit when each transaction costs a fee.
+  teaches: Two states with the fee on one transition.
+- id: 337
+  slug: house-robber-iii
+  title: House Robber III
+  difficulty: Medium
+  lesson: '29.1'
+  rung: practice
+  summary: Take the most money from houses arranged as a tree without taking from a parent and its child.
+  teaches: Returning (take, skip) from each subtree.
+- id: 329
+  slug: longest-increasing-path-in-a-matrix
+  title: Longest Increasing Path in a Matrix
+  difficulty: Hard
+  lesson: '29.1'
+  rung: combine
+  summary: Find the longest strictly increasing path moving between adjacent grid cells.
+  teaches: 'Memoized DFS on a grid: the graph has no cycles.'
+- id: 1986
+  slug: minimum-number-of-work-sessions-to-finish-the-tasks
+  title: Minimum Number of Work Sessions to Finish the Tasks
+  difficulty: Medium
+  lesson: '29.1'
+  rung: variation
+  summary: Group tasks into the fewest sessions of limited length.
+  teaches: Bitmask over finished tasks.
+- id: 312
+  slug: burst-balloons
+  title: Burst Balloons
+  difficulty: Hard
+  lesson: '29.1'
+  rung: interview
+  summary: Maximise coins from bursting balloons, each paying the product with its neighbours.
+  teaches: Interval DP choosing the last balloon.
+- id: 847
+  slug: shortest-path-visiting-all-nodes
+  title: Shortest Path Visiting All Nodes
+  difficulty: Hard
+  lesson: '29.1'
+  rung: stretch
+  summary: Find the shortest walk that visits every node of a small graph.
+  teaches: BFS over (node, visited-set bitmask) states.
+- id: 10
+  slug: regular-expression-matching
+  title: Regular Expression Matching
+  difficulty: Hard
+  lesson: '29.1'
+  rung: stretch
+  summary: Decide whether a string matches a pattern with . and * wildcards.
+  teaches: A two-string table with the star's zero-or-more cases.
+
+# VI.R Part VI review
+- id: 120
+  slug: triangle
+  title: Triangle
+  difficulty: Medium
+  lesson: VI.R
+  rung: practice
+  summary: Find the cheapest path from top to bottom of a number triangle.
+  teaches: Bottom-up 2D DP in one row.
+- id: 2140
+  slug: solving-questions-with-brainpower
+  title: Solving Questions With Brainpower
+  difficulty: Medium
+  lesson: VI.R
+  rung: practice
+  summary: Choose questions to maximise points when solving one forces you to skip the next few.
+  teaches: Skip-or-take with a variable jump.
+- id: 221
+  slug: maximal-square
+  title: Maximal Square
+  difficulty: Medium
+  lesson: VI.R
+  rung: variation
+  summary: Find the largest square of 1s in a binary grid.
+  teaches: Minimum of three neighbours plus one.
+- id: 1048
+  slug: longest-string-chain
+  title: Longest String Chain
+  difficulty: Medium
+  lesson: VI.R
+  rung: variation
+  summary: Find the longest chain of words where each adds one letter to the previous.
+  teaches: Sort by length; DP over words with a dict.
+- id: 135
+  slug: candy
+  title: Candy
+  difficulty: Hard
+  lesson: VI.R
+  rung: combine
+  summary: Give the fewest candies so children with higher ratings get more than their neighbours.
+  teaches: Two greedy passes, left to right and right to left.
+- id: 1235
+  slug: maximum-profit-in-job-scheduling
+  title: Maximum Profit in Job Scheduling
+  difficulty: Hard
+  lesson: VI.R
+  rung: interview
+  summary: Choose non-overlapping jobs to maximise total profit.
+  teaches: Sort by end time, DP with binary search for the previous compatible job.
+
+# 30.1 Bit manipulation
+- id: 191
+  slug: number-of-1-bits
+  title: Number of 1 Bits
+  difficulty: Easy
+  lesson: '30.1'
+  rung: foundation
+  summary: Count the 1 bits in a number's binary form.
+  teaches: Clearing the lowest set bit.
+- id: 338
+  slug: counting-bits
+  title: Counting Bits
+  difficulty: Easy
+  lesson: '30.1'
+  rung: practice
+  summary: Return the number of 1 bits for every number from 0 to n.
+  teaches: Reusing the answer for i >> 1.
+- id: 136
+  slug: single-number
+  title: Single Number
+  difficulty: Easy
+  lesson: '30.1'
+  rung: practice
+  summary: Find the value that appears once when every other value appears twice.
+  teaches: XOR cancels pairs.
+- id: 268
+  slug: missing-number
+  title: Missing Number
+  difficulty: Easy
+  lesson: '30.1'
+  rung: practice
+  summary: Find the one number missing from 0 to n.
+  teaches: XOR of indices and values, or the arithmetic sum.
+- id: 190
+  slug: reverse-bits
+  title: Reverse Bits
+  difficulty: Easy
+  lesson: '30.1'
+  rung: variation
+  summary: Reverse the 32 bits of an unsigned integer.
+  teaches: Shifting bits out of one number and into another.
+- id: 371
+  slug: sum-of-two-integers
+  title: Sum of Two Integers
+  difficulty: Medium
+  lesson: '30.1'
+  rung: stretch
+  summary: Add two integers without using + or -.
+  teaches: XOR plus carries, with 32-bit masking in Python.
+- id: 137
+  slug: single-number-ii
+  title: Single Number II
+  difficulty: Medium
+  lesson: '30.1'
+  rung: stretch
+  summary: Find the value that appears once when every other value appears three times.
+  teaches: Counting each bit position modulo 3.
+
+# 31.1 String matching
+- id: 28
+  slug: find-the-index-of-the-first-occurrence-in-a-string
+  title: Find the Index of the First Occurrence in a String
+  difficulty: Easy
+  lesson: '31.1'
+  rung: foundation
+  summary: Return where a pattern first appears in a text, or -1.
+  teaches: Implement KMP or a rolling hash, then compare with str.find.
+- id: 459
+  slug: repeated-substring-pattern
+  title: Repeated Substring Pattern
+  difficulty: Easy
+  lesson: '31.1'
+  rung: practice
+  summary: Decide whether a string is some shorter string repeated several times.
+  teaches: The prefix function's last value gives the shortest period.
+- id: 686
+  slug: repeated-string-match
+  title: Repeated String Match
+  difficulty: Medium
+  lesson: '31.1'
+  rung: variation
+  summary: Find how many copies of one string must be joined so another string appears inside.
+  teaches: Bounding the number of copies, then one search.
+- id: 214
+  slug: shortest-palindrome
+  title: Shortest Palindrome
+  difficulty: Hard
+  lesson: '31.1'
+  rung: stretch
+  summary: Add the fewest characters in front of a string to make it a palindrome.
+  teaches: Longest palindromic prefix via the prefix function of s + '#' + reverse(s).
+- id: 1044
+  slug: longest-duplicate-substring
+  title: Longest Duplicate Substring
+  difficulty: Hard
+  lesson: '31.1'
+  rung: stretch
+  summary: Find the longest substring that occurs at least twice.
+  teaches: Binary search on the length with a rolling hash.
+
+# 32.1 Range queries
+- id: 307
+  slug: range-sum-query-mutable
+  title: Range Sum Query - Mutable
+  difficulty: Medium
+  lesson: '32.1'
+  rung: foundation
+  summary: Support updating values and asking for range sums.
+  teaches: A Fenwick tree or a segment tree.
+- id: 315
+  slug: count-of-smaller-numbers-after-self
+  title: Count of Smaller Numbers After Self
+  difficulty: Hard
+  lesson: '32.1'
+  rung: combine
+  summary: For each item, count how many smaller items appear to its right.
+  teaches: Scanning right to left with a Fenwick tree over value ranks.
+- id: 1649
+  slug: create-sorted-array-through-instructions
+  title: Create Sorted Array through Instructions
+  difficulty: Hard
+  lesson: '32.1'
+  rung: stretch
+  summary: Insert numbers one by one, paying the smaller of the counts less than and greater than each.
+  teaches: Counting with a Fenwick tree over values.
+
+# 33.1 Advanced graphs
+- id: 1192
+  slug: critical-connections-in-a-network
+  title: Critical Connections in a Network
+  difficulty: Hard
+  lesson: '33.1'
+  rung: foundation
+  summary: List every connection whose removal splits the network.
+  teaches: Bridges with discovery times and low-links.
+- id: 332
+  slug: reconstruct-itinerary
+  title: Reconstruct Itinerary
+  difficulty: Hard
+  lesson: '33.1'
+  rung: practice
+  summary: Use every flight ticket exactly once to build an itinerary, preferring the smallest lexical order.
+  teaches: Hierholzer's algorithm with sorted neighbours.
+- id: 2097
+  slug: valid-arrangement-of-pairs
+  title: Valid Arrangement of Pairs
+  difficulty: Hard
+  lesson: '33.1'
+  rung: variation
+  summary: Order pairs so each pair's end equals the next pair's start.
+  teaches: Choosing the start node by degree, then an Eulerian path.
+
+# 34.1 Number theory and randomness
+- id: 1979
+  slug: find-greatest-common-divisor-of-array
+  title: Find Greatest Common Divisor of Array
+  difficulty: Easy
+  lesson: '34.1'
+  rung: foundation
+  summary: Return the gcd of the smallest and largest numbers in an array.
+  teaches: Euclid's algorithm.
+- id: 204
+  slug: count-primes
+  title: Count Primes
+  difficulty: Medium
+  lesson: '34.1'
+  rung: practice
+  summary: Count the primes less than n.
+  teaches: The sieve starting from p * p.
+- id: 382
+  slug: linked-list-random-node
+  title: Linked List Random Node
+  difficulty: Medium
+  lesson: '34.1'
+  rung: practice
+  summary: Return a random node value from a linked list, each equally likely.
+  teaches: Reservoir sampling without knowing the length.
+- id: 528
+  slug: random-pick-with-weight
+  title: Random Pick with Weight
+  difficulty: Medium
+  lesson: '34.1'
+  rung: practice
+  summary: Pick an index with probability proportional to its weight.
+  teaches: Prefix sums plus binary search.
+- id: 398
+  slug: random-pick-index
+  title: Random Pick Index
+  difficulty: Medium
+  lesson: '34.1'
+  rung: variation
+  summary: Return a random index of a given target value, each equally likely.
+  teaches: Reservoir sampling over the matching positions.
+- id: 372
+  slug: super-pow
+  title: Super Pow
+  difficulty: Medium
+  lesson: '34.1'
+  rung: stretch
+  summary: Compute a to the power of a huge exponent given as digits, modulo 1337.
+  teaches: Fast power and splitting the exponent digit by digit.
+
+# 35.1 Design problems
+- id: 146
+  slug: lru-cache
+  title: LRU Cache
+  difficulty: Medium
+  lesson: '35.1'
+  rung: foundation
+  summary: Build a fixed-size cache with O(1) get and put that evicts the least recently used key.
+  teaches: Hash map plus doubly linked list.
+- id: 706
+  slug: design-hashmap
+  title: Design HashMap
+  difficulty: Easy
+  lesson: '35.1'
+  rung: practice
+  summary: Build a hash map without using built-in hash table libraries.
+  teaches: Buckets and chaining (lesson 5.1).
+- id: 380
+  slug: insert-delete-getrandom-o1
+  title: Insert Delete GetRandom O(1)
+  difficulty: Medium
+  lesson: '35.1'
+  rung: variation
+  summary: Support insert, delete and uniform random choice, all in average O(1).
+  teaches: A list for random access plus a dict of positions; swap with the last item to delete.
+- id: 1396
+  slug: design-underground-system
+  title: Design Underground System
+  difficulty: Medium
+  lesson: '35.1'
+  rung: combine
+  summary: Track trips between stations and report average travel times.
+  teaches: Two dicts holding open trips and running totals.
+- id: 460
+  slug: lfu-cache
+  title: LFU Cache
+  difficulty: Hard
+  lesson: '35.1'
+  rung: stretch
+  summary: Build a cache that evicts the least frequently used key, ties by least recent use.
+  teaches: Per-frequency ordered lists plus the minimum frequency.

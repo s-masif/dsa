@@ -1,0 +1,30 @@
+name: Checks
+
+on:
+  pull_request:
+  schedule:
+    - cron: "17 4 1 * *" # monthly: re-verify problem metadata against the reference index
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Fetch independent reference implementations
+        run: bash tools/fetch_references.sh
+      - run: python -m pytest -q
+      - run: python tools/problems.py check
+      - name: Re-verify problem data (monthly or on demand)
+        if: github.event_name != 'pull_request'
+        run: |
+          bash tools/fetch_index.sh
+          python tools/problems.py verify
+      - run: |
+          python tools/problems.py generate
+          python tools/gen_traces.py
+          python -m zensical build --strict

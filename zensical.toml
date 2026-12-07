@@ -1,0 +1,176 @@
+# DSA Handbook - built with Zensical (https://zensical.org). Fallback: Material for MkDocs reads the same settings.
+[project]
+site_name = "DSA Handbook"
+site_description = "A gradual, Python-first course in data structures and algorithms for coding interviews."
+site_author = "S M Asiful Huda"
+site_url = "https://s-masif.github.io/dsa/"
+docs_dir = "docs"
+site_dir = "site"
+copyright = "Written by S M Asiful Huda. Problem links go to LeetCode; problem statements are not reproduced."
+extra_css = ["assets/dsa.css"]
+extra_javascript = [
+  "assets/stepper.js",
+  "assets/progress.js",
+  "assets/mathjax.js",
+  "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js",
+]
+nav = [
+  { "Home" = "index.md" },
+  { "Start here" = [
+    "start/how-to-study.md",
+    "start/solving-unseen-problems.md",
+  ] },
+  { "I. Foundations" = [
+    "foundations/python-references.md",
+    "foundations/python-containers.md",
+    "foundations/counting-steps.md",
+    "foundations/big-o.md",
+    "foundations/cases-and-amortized.md",
+    "foundations/logs-and-powers.md",
+    "foundations/sums.md",
+    "foundations/invariants-and-induction.md",
+    "foundations/binary-and-bits.md",
+    "foundations/modular-arithmetic.md",
+  ] },
+  { "II. Core patterns" = [
+    "core/arrays.md",
+    "core/strings.md",
+    "core/hash-maps.md",
+    "core/counting.md",
+    "core/two-pointers-ends.md",
+    "core/two-pointers-same-direction.md",
+    "core/sliding-window-fixed.md",
+    "core/sliding-window-variable.md",
+    "core/prefix-sums.md",
+    "core/prefix-sums-hash-map.md",
+    "core/difference-arrays.md",
+    "core/kadane.md",
+    "core/stacks.md",
+    "core/queues.md",
+    "core/monotonic-stack.md",
+    "core/monotonic-deque.md",
+    "core/linked-lists.md",
+    "core/linked-list-techniques.md",
+    "core/binary-search.md",
+    "core/bounds.md",
+    "core/binary-search-answer.md",
+    "core/sorting-as-a-tool.md",
+    "core/intervals.md",
+    "core/part-2-review.md",
+  ] },
+  { "III. Recursion and sorting" = [
+    "recursion/recursion.md",
+    "recursion/recursion-trees.md",
+    "recursion/merge-sort.md",
+    "recursion/master-theorem.md",
+    "recursion/quicksort.md",
+    "recursion/counting-sort.md",
+    "recursion/backtracking-subsets.md",
+    "recursion/backtracking-permutations.md",
+    "recursion/part-3-review.md",
+  ] },
+  { "IV. Trees and heaps" = [
+    "trees/binary-trees.md",
+    "trees/breadth-first.md",
+    "trees/tree-recursion.md",
+    "trees/binary-search-trees.md",
+    "trees/heaps.md",
+    "trees/heap-patterns.md",
+    "trees/tries.md",
+    "trees/part-4-review.md",
+  ] },
+  { "V. Graphs" = [
+    "graphs/graphs.md",
+    "graphs/bfs-dfs.md",
+    "graphs/topological-sort.md",
+    "graphs/union-find.md",
+    "graphs/dijkstra.md",
+    "graphs/zero-one-bfs.md",
+    "graphs/bellman-ford-floyd.md",
+    "graphs/minimum-spanning-trees.md",
+    "graphs/part-5-review.md",
+  ] },
+  { "VI. Greedy and DP" = [
+    "dp/greedy.md",
+    "dp/memoization.md",
+    "dp/tabulation.md",
+    "dp/dp-1d.md",
+    "dp/dp-2d.md",
+    "dp/knapsack.md",
+    "dp/lis.md",
+    "dp/advanced-dp.md",
+    "dp/part-6-review.md",
+  ] },
+  { "VII. Extended topics" = [
+    "extended/bit-manipulation.md",
+    "extended/string-matching.md",
+    "extended/range-queries.md",
+    "extended/advanced-graphs.md",
+    "extended/number-theory-randomness.md",
+    "extended/design-problems.md",
+    "reference/reference-notes.md",
+  ] },
+  { "VIII. Interview layer" = [
+    "interview/routine.md",
+    "interview/explaining.md",
+    "interview/hints-and-changes.md",
+    "interview/mock-interviews.md",
+  ] },
+  { "Cheat sheet" = "reference/cheat-sheet.md" },
+  { "Problem index" = "reference/problem-index.md" },
+]
+
+[project.theme]
+language = "en"
+font = false
+features = [
+  "content.code.copy",
+  "content.tabs.link",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.snippets.base_path = [".", "src", "generated"]
+pymdownx.snippets.check_paths = true
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true

@@ -1,0 +1,2657 @@
+{
+ "01-matrix": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 542,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "01-matrix",
+  "title": "01 Matrix"
+ },
+ "3sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 15,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "3sum",
+  "title": "3Sum"
+ },
+ "accounts-merge": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 721,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "accounts-merge",
+  "title": "Accounts Merge"
+ },
+ "add-two-numbers": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 2,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "add-two-numbers",
+  "title": "Add Two Numbers"
+ },
+ "alien-dictionary": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 269,
+  "neetcode_agrees": true,
+  "premium": true,
+  "slug": "alien-dictionary",
+  "title": "Alien Dictionary"
+ },
+ "as-far-from-land-as-possible": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1162,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "as-far-from-land-as-possible",
+  "title": "As Far from Land as Possible"
+ },
+ "assign-cookies": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 455,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "assign-cookies",
+  "title": "Assign Cookies"
+ },
+ "average-of-levels-in-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 637,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "average-of-levels-in-binary-tree",
+  "title": "Average of Levels in Binary Tree"
+ },
+ "balanced-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 110,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "balanced-binary-tree",
+  "title": "Balanced Binary Tree"
+ },
+ "best-time-to-buy-and-sell-stock": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 121,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock"
+ },
+ "best-time-to-buy-and-sell-stock-with-cooldown": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 309,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "title": "Best Time to Buy and Sell Stock with Cooldown"
+ },
+ "best-time-to-buy-and-sell-stock-with-transaction-fee": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 714,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+  "title": "Best Time to Buy and Sell Stock with Transaction Fee"
+ },
+ "binary-search": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 704,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-search",
+  "title": "Binary Search"
+ },
+ "binary-tree-inorder-traversal": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 94,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-tree-inorder-traversal",
+  "title": "Binary Tree Inorder Traversal"
+ },
+ "binary-tree-level-order-traversal": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 102,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-tree-level-order-traversal",
+  "title": "Binary Tree Level Order Traversal"
+ },
+ "binary-tree-maximum-path-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 124,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-tree-maximum-path-sum",
+  "title": "Binary Tree Maximum Path Sum"
+ },
+ "binary-tree-postorder-traversal": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 145,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-tree-postorder-traversal",
+  "title": "Binary Tree Postorder Traversal"
+ },
+ "binary-tree-preorder-traversal": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 144,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-tree-preorder-traversal",
+  "title": "Binary Tree Preorder Traversal"
+ },
+ "binary-tree-right-side-view": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 199,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-tree-right-side-view",
+  "title": "Binary Tree Right Side View"
+ },
+ "binary-tree-zigzag-level-order-traversal": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 103,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "binary-tree-zigzag-level-order-traversal",
+  "title": "Binary Tree Zigzag Level Order Traversal"
+ },
+ "burst-balloons": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 312,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "burst-balloons",
+  "title": "Burst Balloons"
+ },
+ "candy": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 135,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "candy",
+  "title": "Candy"
+ },
+ "capacity-to-ship-packages-within-d-days": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1011,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "capacity-to-ship-packages-within-d-days",
+  "title": "Capacity To Ship Packages Within D Days"
+ },
+ "car-fleet": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 853,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "car-fleet",
+  "title": "Car Fleet"
+ },
+ "car-pooling": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1094,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "car-pooling",
+  "title": "Car Pooling"
+ },
+ "cheapest-flights-within-k-stops": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 787,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "cheapest-flights-within-k-stops",
+  "title": "Cheapest Flights Within K Stops"
+ },
+ "climbing-stairs": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 70,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs"
+ },
+ "clone-graph": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 133,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "clone-graph",
+  "title": "Clone Graph"
+ },
+ "coin-change": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 322,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "coin-change",
+  "title": "Coin Change"
+ },
+ "coin-change-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 518,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "coin-change-ii",
+  "title": "Coin Change II"
+ },
+ "combination-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 39,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "combination-sum",
+  "title": "Combination Sum"
+ },
+ "combination-sum-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 40,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "combination-sum-ii",
+  "title": "Combination Sum II"
+ },
+ "combination-sum-iii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 216,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "combination-sum-iii",
+  "title": "Combination Sum III"
+ },
+ "combination-sum-iv": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 377,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "combination-sum-iv",
+  "title": "Combination Sum IV"
+ },
+ "combinations": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 77,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "combinations",
+  "title": "Combinations"
+ },
+ "concatenation-of-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1929,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "concatenation-of-array",
+  "title": "Concatenation of Array"
+ },
+ "construct-binary-tree-from-preorder-and-inorder-traversal": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 105,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+  "title": "Construct Binary Tree from Preorder and Inorder Traversal"
+ },
+ "container-with-most-water": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 11,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "container-with-most-water",
+  "title": "Container With Most Water"
+ },
+ "contains-duplicate": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 217,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "contains-duplicate",
+  "title": "Contains Duplicate"
+ },
+ "contains-duplicate-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 219,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "contains-duplicate-ii",
+  "title": "Contains Duplicate II"
+ },
+ "contiguous-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 525,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "contiguous-array",
+  "title": "Contiguous Array"
+ },
+ "continuous-subarray-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 523,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "continuous-subarray-sum",
+  "title": "Continuous Subarray Sum"
+ },
+ "convert-sorted-array-to-binary-search-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 108,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "convert-sorted-array-to-binary-search-tree",
+  "title": "Convert Sorted Array to Binary Search Tree"
+ },
+ "corporate-flight-bookings": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1109,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "corporate-flight-bookings",
+  "title": "Corporate Flight Bookings"
+ },
+ "count-good-nodes-in-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1448,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "count-good-nodes-in-binary-tree",
+  "title": "Count Good Nodes in Binary Tree"
+ },
+ "count-of-smaller-numbers-after-self": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 315,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "count-of-smaller-numbers-after-self",
+  "title": "Count of Smaller Numbers After Self"
+ },
+ "count-primes": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 204,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "count-primes",
+  "title": "Count Primes"
+ },
+ "counting-bits": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 338,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "counting-bits",
+  "title": "Counting Bits"
+ },
+ "course-schedule": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 207,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "course-schedule",
+  "title": "Course Schedule"
+ },
+ "course-schedule-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 210,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "course-schedule-ii",
+  "title": "Course Schedule II"
+ },
+ "create-sorted-array-through-instructions": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 1649,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "create-sorted-array-through-instructions",
+  "title": "Create Sorted Array through Instructions"
+ },
+ "critical-connections-in-a-network": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 1192,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "critical-connections-in-a-network",
+  "title": "Critical Connections in a Network"
+ },
+ "daily-temperatures": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 739,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "daily-temperatures",
+  "title": "Daily Temperatures"
+ },
+ "decode-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 394,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "decode-string",
+  "title": "Decode String"
+ },
+ "decode-ways": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 91,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "decode-ways",
+  "title": "Decode Ways"
+ },
+ "delete-and-earn": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 740,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "delete-and-earn",
+  "title": "Delete and Earn"
+ },
+ "delete-node-in-a-bst": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 450,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "delete-node-in-a-bst",
+  "title": "Delete Node in a BST"
+ },
+ "design-add-and-search-words-data-structure": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 211,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "design-add-and-search-words-data-structure",
+  "title": "Design Add and Search Words Data Structure"
+ },
+ "design-hashmap": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 706,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "design-hashmap",
+  "title": "Design HashMap"
+ },
+ "design-linked-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 707,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "design-linked-list",
+  "title": "Design Linked List"
+ },
+ "design-twitter": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 355,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "design-twitter",
+  "title": "Design Twitter"
+ },
+ "design-underground-system": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1396,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "design-underground-system",
+  "title": "Design Underground System"
+ },
+ "diameter-of-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 543,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "diameter-of-binary-tree",
+  "title": "Diameter of Binary Tree"
+ },
+ "different-ways-to-add-parentheses": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 241,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "different-ways-to-add-parentheses",
+  "title": "Different Ways to Add Parentheses"
+ },
+ "distinct-subsequences": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 115,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "distinct-subsequences",
+  "title": "Distinct Subsequences"
+ },
+ "distribute-coins-in-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 979,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "distribute-coins-in-binary-tree",
+  "title": "Distribute Coins in Binary Tree"
+ },
+ "divide-intervals-into-minimum-number-of-groups": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 2406,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "divide-intervals-into-minimum-number-of-groups",
+  "title": "Divide Intervals Into Minimum Number of Groups"
+ },
+ "edit-distance": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 72,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "edit-distance",
+  "title": "Edit Distance"
+ },
+ "evaluate-reverse-polish-notation": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 150,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "evaluate-reverse-polish-notation",
+  "title": "Evaluate Reverse Polish Notation"
+ },
+ "fibonacci-number": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 509,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "fibonacci-number",
+  "title": "Fibonacci Number"
+ },
+ "find-all-anagrams-in-a-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 438,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-all-anagrams-in-a-string",
+  "title": "Find All Anagrams in a String"
+ },
+ "find-all-possible-recipes-from-given-supplies": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 2115,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "find-all-possible-recipes-from-given-supplies",
+  "title": "Find All Possible Recipes from Given Supplies"
+ },
+ "find-eventual-safe-states": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 802,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-eventual-safe-states",
+  "title": "Find Eventual Safe States"
+ },
+ "find-first-and-last-position-of-element-in-sorted-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 34,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-first-and-last-position-of-element-in-sorted-array",
+  "title": "Find First and Last Position of Element in Sorted Array"
+ },
+ "find-greatest-common-divisor-of-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1979,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "find-greatest-common-divisor-of-array",
+  "title": "Find Greatest Common Divisor of Array"
+ },
+ "find-if-path-exists-in-graph": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1971,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "find-if-path-exists-in-graph",
+  "title": "Find if Path Exists in Graph"
+ },
+ "find-median-from-data-stream": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 295,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-median-from-data-stream",
+  "title": "Find Median from Data Stream"
+ },
+ "find-minimum-in-rotated-sorted-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 153,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-minimum-in-rotated-sorted-array",
+  "title": "Find Minimum in Rotated Sorted Array"
+ },
+ "find-peak-element": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 162,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-peak-element",
+  "title": "Find Peak Element"
+ },
+ "find-pivot-index": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 724,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-pivot-index",
+  "title": "Find Pivot Index"
+ },
+ "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1334,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+  "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance"
+ },
+ "find-the-duplicate-number": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 287,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-the-duplicate-number",
+  "title": "Find the Duplicate Number"
+ },
+ "find-the-index-of-the-first-occurrence-in-a-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 28,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+  "title": "Find the Index of the First Occurrence in a String"
+ },
+ "first-bad-version": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 278,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "first-bad-version",
+  "title": "First Bad Version"
+ },
+ "flatten-binary-tree-to-linked-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 114,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "flatten-binary-tree-to-linked-list",
+  "title": "Flatten Binary Tree to Linked List"
+ },
+ "flood-fill": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 733,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "flood-fill",
+  "title": "Flood Fill"
+ },
+ "gas-station": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 134,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "gas-station",
+  "title": "Gas Station"
+ },
+ "generate-parentheses": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 22,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "generate-parentheses",
+  "title": "Generate Parentheses"
+ },
+ "group-anagrams": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 49,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "group-anagrams",
+  "title": "Group Anagrams"
+ },
+ "guess-number-higher-or-lower": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 374,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "guess-number-higher-or-lower",
+  "title": "Guess Number Higher or Lower"
+ },
+ "h-index": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 274,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "h-index",
+  "title": "H-Index"
+ },
+ "hand-of-straights": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 846,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "hand-of-straights",
+  "title": "Hand of Straights"
+ },
+ "house-robber": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 198,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "house-robber",
+  "title": "House Robber"
+ },
+ "house-robber-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 213,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "house-robber-ii",
+  "title": "House Robber II"
+ },
+ "house-robber-iii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 337,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "house-robber-iii",
+  "title": "House Robber III"
+ },
+ "implement-queue-using-stacks": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 232,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "implement-queue-using-stacks",
+  "title": "Implement Queue using Stacks"
+ },
+ "implement-stack-using-queues": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 225,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "implement-stack-using-queues",
+  "title": "Implement Stack using Queues"
+ },
+ "implement-trie-prefix-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 208,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "implement-trie-prefix-tree",
+  "title": "Implement Trie (Prefix Tree)"
+ },
+ "insert-delete-getrandom-o1": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 380,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "insert-delete-getrandom-o1",
+  "title": "Insert Delete GetRandom O(1)"
+ },
+ "insert-interval": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 57,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "insert-interval",
+  "title": "Insert Interval"
+ },
+ "insert-into-a-binary-search-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 701,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "insert-into-a-binary-search-tree",
+  "title": "Insert into a Binary Search Tree"
+ },
+ "interleaving-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 97,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "interleaving-string",
+  "title": "Interleaving String"
+ },
+ "interval-list-intersections": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 986,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "interval-list-intersections",
+  "title": "Interval List Intersections"
+ },
+ "invert-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 226,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "invert-binary-tree",
+  "title": "Invert Binary Tree"
+ },
+ "ipo": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 502,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "ipo",
+  "title": "IPO"
+ },
+ "is-graph-bipartite": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 785,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "is-graph-bipartite",
+  "title": "Is Graph Bipartite?"
+ },
+ "is-subsequence": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 392,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "is-subsequence",
+  "title": "Is Subsequence"
+ },
+ "isomorphic-strings": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 205,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "isomorphic-strings",
+  "title": "Isomorphic Strings"
+ },
+ "jump-game": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 55,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "jump-game",
+  "title": "Jump Game"
+ },
+ "jump-game-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 45,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "jump-game-ii",
+  "title": "Jump Game II"
+ },
+ "k-closest-points-to-origin": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 973,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "k-closest-points-to-origin",
+  "title": "K Closest Points to Origin"
+ },
+ "keys-and-rooms": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 841,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "keys-and-rooms",
+  "title": "Keys and Rooms"
+ },
+ "koko-eating-bananas": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 875,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "koko-eating-bananas",
+  "title": "Koko Eating Bananas"
+ },
+ "kth-largest-element-in-a-stream": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 703,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "kth-largest-element-in-a-stream",
+  "title": "Kth Largest Element in a Stream"
+ },
+ "kth-largest-element-in-an-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 215,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "kth-largest-element-in-an-array",
+  "title": "Kth Largest Element in an Array"
+ },
+ "kth-smallest-element-in-a-bst": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 230,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "kth-smallest-element-in-a-bst",
+  "title": "Kth Smallest Element in a BST"
+ },
+ "kth-smallest-element-in-a-sorted-matrix": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 378,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "kth-smallest-element-in-a-sorted-matrix",
+  "title": "Kth Smallest Element in a Sorted Matrix"
+ },
+ "largest-rectangle-in-histogram": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 84,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "largest-rectangle-in-histogram",
+  "title": "Largest Rectangle in Histogram"
+ },
+ "last-stone-weight": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1046,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "last-stone-weight",
+  "title": "Last Stone Weight"
+ },
+ "last-stone-weight-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1049,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "last-stone-weight-ii",
+  "title": "Last Stone Weight II"
+ },
+ "length-of-last-word": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 58,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "length-of-last-word",
+  "title": "Length of Last Word"
+ },
+ "letter-combinations-of-a-phone-number": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 17,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "letter-combinations-of-a-phone-number",
+  "title": "Letter Combinations of a Phone Number"
+ },
+ "lfu-cache": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 460,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "lfu-cache",
+  "title": "LFU Cache"
+ },
+ "linked-list-cycle": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 141,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "linked-list-cycle",
+  "title": "Linked List Cycle"
+ },
+ "linked-list-cycle-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 142,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "linked-list-cycle-ii",
+  "title": "Linked List Cycle II"
+ },
+ "linked-list-random-node": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 382,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "linked-list-random-node",
+  "title": "Linked List Random Node"
+ },
+ "longest-common-prefix": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 14,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-common-prefix",
+  "title": "Longest Common Prefix"
+ },
+ "longest-common-subsequence": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1143,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-common-subsequence",
+  "title": "Longest Common Subsequence"
+ },
+ "longest-consecutive-sequence": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 128,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-consecutive-sequence",
+  "title": "Longest Consecutive Sequence"
+ },
+ "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1438,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+  "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit"
+ },
+ "longest-duplicate-substring": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 1044,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "longest-duplicate-substring",
+  "title": "Longest Duplicate Substring"
+ },
+ "longest-increasing-path-in-a-matrix": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 329,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-increasing-path-in-a-matrix",
+  "title": "Longest Increasing Path in a Matrix"
+ },
+ "longest-increasing-subsequence": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 300,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-increasing-subsequence",
+  "title": "Longest Increasing Subsequence"
+ },
+ "longest-palindromic-substring": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 5,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring"
+ },
+ "longest-repeating-character-replacement": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 424,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-repeating-character-replacement",
+  "title": "Longest Repeating Character Replacement"
+ },
+ "longest-string-chain": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1048,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "longest-string-chain",
+  "title": "Longest String Chain"
+ },
+ "longest-substring-without-repeating-characters": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 3,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "longest-substring-without-repeating-characters",
+  "title": "Longest Substring Without Repeating Characters"
+ },
+ "lowest-common-ancestor-of-a-binary-search-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 235,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+  "title": "Lowest Common Ancestor of a Binary Search Tree"
+ },
+ "lowest-common-ancestor-of-a-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 236,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "lowest-common-ancestor-of-a-binary-tree",
+  "title": "Lowest Common Ancestor of a Binary Tree"
+ },
+ "lru-cache": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 146,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "lru-cache",
+  "title": "LRU Cache"
+ },
+ "max-area-of-island": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 695,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "max-area-of-island",
+  "title": "Max Area of Island"
+ },
+ "max-consecutive-ones-iii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1004,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "max-consecutive-ones-iii",
+  "title": "Max Consecutive Ones III"
+ },
+ "maximal-square": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 221,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "maximal-square",
+  "title": "Maximal Square"
+ },
+ "maximum-average-subarray-i": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 643,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I"
+ },
+ "maximum-depth-of-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 104,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "maximum-depth-of-binary-tree",
+  "title": "Maximum Depth of Binary Tree"
+ },
+ "maximum-number-of-vowels-in-a-substring-of-given-length": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1456,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+  "title": "Maximum Number of Vowels in a Substring of Given Length"
+ },
+ "maximum-product-subarray": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 152,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "maximum-product-subarray",
+  "title": "Maximum Product Subarray"
+ },
+ "maximum-profit-in-job-scheduling": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 1235,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "maximum-profit-in-job-scheduling",
+  "title": "Maximum Profit in Job Scheduling"
+ },
+ "maximum-subarray": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 53,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "maximum-subarray",
+  "title": "Maximum Subarray"
+ },
+ "maximum-sum-circular-subarray": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 918,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "maximum-sum-circular-subarray",
+  "title": "Maximum Sum Circular Subarray"
+ },
+ "maximum-width-of-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 662,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "maximum-width-of-binary-tree",
+  "title": "Maximum Width of Binary Tree"
+ },
+ "median-of-two-sorted-arrays": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 4,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "median-of-two-sorted-arrays",
+  "title": "Median of Two Sorted Arrays"
+ },
+ "meeting-rooms-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 253,
+  "neetcode_agrees": true,
+  "premium": true,
+  "slug": "meeting-rooms-ii",
+  "title": "Meeting Rooms II"
+ },
+ "merge-intervals": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 56,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "merge-intervals",
+  "title": "Merge Intervals"
+ },
+ "merge-k-sorted-lists": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 23,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "merge-k-sorted-lists",
+  "title": "Merge k Sorted Lists"
+ },
+ "merge-sorted-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 88,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "merge-sorted-array",
+  "title": "Merge Sorted Array"
+ },
+ "merge-two-sorted-lists": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 21,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "merge-two-sorted-lists",
+  "title": "Merge Two Sorted Lists"
+ },
+ "middle-of-the-linked-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 876,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "middle-of-the-linked-list",
+  "title": "Middle of the Linked List"
+ },
+ "min-cost-climbing-stairs": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 746,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min Cost Climbing Stairs"
+ },
+ "min-cost-to-connect-all-points": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1584,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "min-cost-to-connect-all-points",
+  "title": "Min Cost to Connect All Points"
+ },
+ "min-stack": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 155,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "min-stack",
+  "title": "Min Stack"
+ },
+ "minimum-absolute-difference": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1200,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "minimum-absolute-difference",
+  "title": "Minimum Absolute Difference"
+ },
+ "minimum-cost-to-make-at-least-one-valid-path-in-a-grid": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 1368,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "minimum-cost-to-make-at-least-one-valid-path-in-a-grid",
+  "title": "Minimum Cost to Make at Least One Valid Path in a Grid"
+ },
+ "minimum-depth-of-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 111,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "minimum-depth-of-binary-tree",
+  "title": "Minimum Depth of Binary Tree"
+ },
+ "minimum-number-of-arrows-to-burst-balloons": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 452,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "minimum-number-of-arrows-to-burst-balloons",
+  "title": "Minimum Number of Arrows to Burst Balloons"
+ },
+ "minimum-number-of-work-sessions-to-finish-the-tasks": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1986,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "minimum-number-of-work-sessions-to-finish-the-tasks",
+  "title": "Minimum Number of Work Sessions to Finish the Tasks"
+ },
+ "minimum-obstacle-removal-to-reach-corner": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 2290,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "minimum-obstacle-removal-to-reach-corner",
+  "title": "Minimum Obstacle Removal to Reach Corner"
+ },
+ "minimum-operations-to-reduce-x-to-zero": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1658,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "minimum-operations-to-reduce-x-to-zero",
+  "title": "Minimum Operations to Reduce X to Zero"
+ },
+ "minimum-path-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 64,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "minimum-path-sum",
+  "title": "Minimum Path Sum"
+ },
+ "minimum-size-subarray-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 209,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "minimum-size-subarray-sum",
+  "title": "Minimum Size Subarray Sum"
+ },
+ "minimum-window-substring": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 76,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "minimum-window-substring",
+  "title": "Minimum Window Substring"
+ },
+ "missing-number": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 268,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "missing-number",
+  "title": "Missing Number"
+ },
+ "move-zeroes": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 283,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "move-zeroes",
+  "title": "Move Zeroes"
+ },
+ "multiply-strings": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 43,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "multiply-strings",
+  "title": "Multiply Strings"
+ },
+ "n-queens": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 51,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "n-queens",
+  "title": "N-Queens"
+ },
+ "n-th-tribonacci-number": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1137,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "n-th-tribonacci-number",
+  "title": "N-th Tribonacci Number"
+ },
+ "network-delay-time": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 743,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "network-delay-time",
+  "title": "Network Delay Time"
+ },
+ "next-greater-element-i": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 496,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "next-greater-element-i",
+  "title": "Next Greater Element I"
+ },
+ "next-greater-element-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 503,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "next-greater-element-ii",
+  "title": "Next Greater Element II"
+ },
+ "non-overlapping-intervals": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 435,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "non-overlapping-intervals",
+  "title": "Non-overlapping Intervals"
+ },
+ "number-of-1-bits": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 191,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "number-of-1-bits",
+  "title": "Number of 1 Bits"
+ },
+ "number-of-connected-components-in-an-undirected-graph": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 323,
+  "neetcode_agrees": true,
+  "premium": true,
+  "slug": "number-of-connected-components-in-an-undirected-graph",
+  "title": "Number of Connected Components in an Undirected Graph"
+ },
+ "number-of-islands": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 200,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "number-of-islands",
+  "title": "Number of Islands"
+ },
+ "number-of-longest-increasing-subsequence": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 673,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "number-of-longest-increasing-subsequence",
+  "title": "Number of Longest Increasing Subsequence"
+ },
+ "number-of-provinces": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 547,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "number-of-provinces",
+  "title": "Number of Provinces"
+ },
+ "number-of-recent-calls": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 933,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "number-of-recent-calls",
+  "title": "Number of Recent Calls"
+ },
+ "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1343,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+  "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold"
+ },
+ "ones-and-zeroes": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 474,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "ones-and-zeroes",
+  "title": "Ones and Zeroes"
+ },
+ "online-stock-span": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 901,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "online-stock-span",
+  "title": "Online Stock Span"
+ },
+ "pacific-atlantic-water-flow": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 417,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "pacific-atlantic-water-flow",
+  "title": "Pacific Atlantic Water Flow"
+ },
+ "palindrome-linked-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 234,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "palindrome-linked-list",
+  "title": "Palindrome Linked List"
+ },
+ "palindrome-partitioning": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 131,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "palindrome-partitioning",
+  "title": "Palindrome Partitioning"
+ },
+ "palindromic-substrings": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 647,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "palindromic-substrings",
+  "title": "Palindromic Substrings"
+ },
+ "partition-equal-subset-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 416,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "partition-equal-subset-sum",
+  "title": "Partition Equal Subset Sum"
+ },
+ "partition-labels": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 763,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "partition-labels",
+  "title": "Partition Labels"
+ },
+ "partition-to-k-equal-sum-subsets": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 698,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "partition-to-k-equal-sum-subsets",
+  "title": "Partition to K Equal Sum Subsets"
+ },
+ "path-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 112,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "path-sum",
+  "title": "Path Sum"
+ },
+ "path-with-maximum-probability": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1514,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "path-with-maximum-probability",
+  "title": "Path with Maximum Probability"
+ },
+ "path-with-minimum-effort": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1631,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "path-with-minimum-effort",
+  "title": "Path With Minimum Effort"
+ },
+ "perfect-squares": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 279,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "perfect-squares",
+  "title": "Perfect Squares"
+ },
+ "permutation-in-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 567,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "permutation-in-string",
+  "title": "Permutation in String"
+ },
+ "permutations": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 46,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "permutations",
+  "title": "Permutations"
+ },
+ "permutations-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 47,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "permutations-ii",
+  "title": "Permutations II"
+ },
+ "plus-one": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 66,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "plus-one",
+  "title": "Plus One"
+ },
+ "powx-n": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 50,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "powx-n",
+  "title": "Pow(x, n)"
+ },
+ "product-of-array-except-self": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 238,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "product-of-array-except-self",
+  "title": "Product of Array Except Self"
+ },
+ "random-pick-index": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 398,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "random-pick-index",
+  "title": "Random Pick Index"
+ },
+ "random-pick-with-weight": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 528,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "random-pick-with-weight",
+  "title": "Random Pick with Weight"
+ },
+ "range-sum-query-2d-immutable": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 304,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "range-sum-query-2d-immutable",
+  "title": "Range Sum Query 2D - Immutable"
+ },
+ "range-sum-query-immutable": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 303,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "range-sum-query-immutable",
+  "title": "Range Sum Query - Immutable"
+ },
+ "range-sum-query-mutable": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 307,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "range-sum-query-mutable",
+  "title": "Range Sum Query - Mutable"
+ },
+ "ransom-note": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 383,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "ransom-note",
+  "title": "Ransom Note"
+ },
+ "reconstruct-itinerary": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 332,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "reconstruct-itinerary",
+  "title": "Reconstruct Itinerary"
+ },
+ "redundant-connection": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 684,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "redundant-connection",
+  "title": "Redundant Connection"
+ },
+ "regular-expression-matching": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 10,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "regular-expression-matching",
+  "title": "Regular Expression Matching"
+ },
+ "relative-sort-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1122,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "relative-sort-array",
+  "title": "Relative Sort Array"
+ },
+ "remove-duplicates-from-sorted-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 26,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "remove-duplicates-from-sorted-array",
+  "title": "Remove Duplicates from Sorted Array"
+ },
+ "remove-duplicates-from-sorted-array-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 80,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "remove-duplicates-from-sorted-array-ii",
+  "title": "Remove Duplicates from Sorted Array II"
+ },
+ "remove-duplicates-from-sorted-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 83,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "remove-duplicates-from-sorted-list",
+  "title": "Remove Duplicates from Sorted List"
+ },
+ "remove-element": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 27,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "remove-element",
+  "title": "Remove Element"
+ },
+ "remove-linked-list-elements": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 203,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "remove-linked-list-elements",
+  "title": "Remove Linked List Elements"
+ },
+ "remove-nth-node-from-end-of-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 19,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "remove-nth-node-from-end-of-list",
+  "title": "Remove Nth Node From End of List"
+ },
+ "reorder-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 143,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "reorder-list",
+  "title": "Reorder List"
+ },
+ "repeated-string-match": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 686,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "repeated-string-match",
+  "title": "Repeated String Match"
+ },
+ "repeated-substring-pattern": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 459,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "repeated-substring-pattern",
+  "title": "Repeated Substring Pattern"
+ },
+ "restore-ip-addresses": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 93,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "restore-ip-addresses",
+  "title": "Restore IP Addresses"
+ },
+ "reverse-bits": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 190,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "reverse-bits",
+  "title": "Reverse Bits"
+ },
+ "reverse-linked-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 206,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "reverse-linked-list",
+  "title": "Reverse Linked List"
+ },
+ "reverse-pairs": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 493,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "reverse-pairs",
+  "title": "Reverse Pairs"
+ },
+ "reverse-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 344,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "reverse-string",
+  "title": "Reverse String"
+ },
+ "reverse-words-in-a-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 151,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "reverse-words-in-a-string",
+  "title": "Reverse Words in a String"
+ },
+ "rotate-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 189,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "rotate-array",
+  "title": "Rotate Array"
+ },
+ "rotate-image": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 48,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "rotate-image",
+  "title": "Rotate Image"
+ },
+ "rotting-oranges": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 994,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "rotting-oranges",
+  "title": "Rotting Oranges"
+ },
+ "running-sum-of-1d-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1480,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "running-sum-of-1d-array",
+  "title": "Running Sum of 1d Array"
+ },
+ "russian-doll-envelopes": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 354,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "russian-doll-envelopes",
+  "title": "Russian Doll Envelopes"
+ },
+ "same-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 100,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "same-tree",
+  "title": "Same Tree"
+ },
+ "satisfiability-of-equality-equations": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 990,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "satisfiability-of-equality-equations",
+  "title": "Satisfiability of Equality Equations"
+ },
+ "search-a-2d-matrix": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 74,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "search-a-2d-matrix",
+  "title": "Search a 2D Matrix"
+ },
+ "search-in-a-binary-search-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 700,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "search-in-a-binary-search-tree",
+  "title": "Search in a Binary Search Tree"
+ },
+ "search-in-rotated-sorted-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 33,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "search-in-rotated-sorted-array",
+  "title": "Search in Rotated Sorted Array"
+ },
+ "search-insert-position": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 35,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "search-insert-position",
+  "title": "Search Insert Position"
+ },
+ "search-suggestions-system": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1268,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "search-suggestions-system",
+  "title": "Search Suggestions System"
+ },
+ "serialize-and-deserialize-binary-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 297,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "serialize-and-deserialize-binary-tree",
+  "title": "Serialize and Deserialize Binary Tree"
+ },
+ "shortest-palindrome": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 214,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "shortest-palindrome",
+  "title": "Shortest Palindrome"
+ },
+ "shortest-path-in-a-grid-with-obstacles-elimination": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 1293,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "shortest-path-in-a-grid-with-obstacles-elimination",
+  "title": "Shortest Path in a Grid with Obstacles Elimination"
+ },
+ "shortest-path-in-binary-matrix": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 1091,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "shortest-path-in-binary-matrix",
+  "title": "Shortest Path in Binary Matrix"
+ },
+ "shortest-path-visiting-all-nodes": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 847,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "shortest-path-visiting-all-nodes",
+  "title": "Shortest Path Visiting All Nodes"
+ },
+ "simplify-path": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 71,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "simplify-path",
+  "title": "Simplify Path"
+ },
+ "single-number": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 136,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "single-number",
+  "title": "Single Number"
+ },
+ "single-number-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 137,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "single-number-ii",
+  "title": "Single Number II"
+ },
+ "sliding-window-maximum": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 239,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "sliding-window-maximum",
+  "title": "Sliding Window Maximum"
+ },
+ "solving-questions-with-brainpower": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 2140,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "solving-questions-with-brainpower",
+  "title": "Solving Questions With Brainpower"
+ },
+ "sort-an-array": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 912,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "sort-an-array",
+  "title": "Sort an Array"
+ },
+ "sort-array-by-increasing-frequency": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1636,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "sort-array-by-increasing-frequency",
+  "title": "Sort Array by Increasing Frequency"
+ },
+ "sort-characters-by-frequency": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 451,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "sort-characters-by-frequency",
+  "title": "Sort Characters By Frequency"
+ },
+ "sort-colors": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 75,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "sort-colors",
+  "title": "Sort Colors"
+ },
+ "sort-list": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 148,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "sort-list",
+  "title": "Sort List"
+ },
+ "spiral-matrix": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 54,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "spiral-matrix",
+  "title": "Spiral Matrix"
+ },
+ "split-array-largest-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 410,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "split-array-largest-sum",
+  "title": "Split Array Largest Sum"
+ },
+ "subarray-sum-equals-k": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 560,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "subarray-sum-equals-k",
+  "title": "Subarray Sum Equals K"
+ },
+ "subarray-sums-divisible-by-k": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 974,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "subarray-sums-divisible-by-k",
+  "title": "Subarray Sums Divisible by K"
+ },
+ "subsets": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 78,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "subsets",
+  "title": "Subsets"
+ },
+ "subsets-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 90,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "subsets-ii",
+  "title": "Subsets II"
+ },
+ "subtree-of-another-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 572,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "subtree-of-another-tree",
+  "title": "Subtree of Another Tree"
+ },
+ "sudoku-solver": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 37,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "sudoku-solver",
+  "title": "Sudoku Solver"
+ },
+ "sum-of-all-subset-xor-totals": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1863,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "sum-of-all-subset-xor-totals",
+  "title": "Sum of All Subset XOR Totals"
+ },
+ "sum-of-two-integers": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 371,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "sum-of-two-integers",
+  "title": "Sum of Two Integers"
+ },
+ "super-pow": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 372,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "super-pow",
+  "title": "Super Pow"
+ },
+ "surrounded-regions": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 130,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "surrounded-regions",
+  "title": "Surrounded Regions"
+ },
+ "swap-nodes-in-pairs": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 24,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "swap-nodes-in-pairs",
+  "title": "Swap Nodes in Pairs"
+ },
+ "swim-in-rising-water": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 778,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "swim-in-rising-water",
+  "title": "Swim in Rising Water"
+ },
+ "symmetric-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 101,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "symmetric-tree",
+  "title": "Symmetric Tree"
+ },
+ "target-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 494,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "target-sum",
+  "title": "Target Sum"
+ },
+ "task-scheduler": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 621,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "task-scheduler",
+  "title": "Task Scheduler"
+ },
+ "time-based-key-value-store": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 981,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "time-based-key-value-store",
+  "title": "Time Based Key-Value Store"
+ },
+ "top-k-frequent-elements": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 347,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "top-k-frequent-elements",
+  "title": "Top K Frequent Elements"
+ },
+ "trapping-rain-water": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 42,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "trapping-rain-water",
+  "title": "Trapping Rain Water"
+ },
+ "triangle": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 120,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "triangle",
+  "title": "Triangle"
+ },
+ "two-sum": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 1,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "two-sum",
+  "title": "Two Sum"
+ },
+ "two-sum-ii-input-array-is-sorted": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 167,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "two-sum-ii-input-array-is-sorted",
+  "title": "Two Sum II - Input Array Is Sorted"
+ },
+ "unique-paths": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 62,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "unique-paths",
+  "title": "Unique Paths"
+ },
+ "unique-paths-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 63,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "unique-paths-ii",
+  "title": "Unique Paths II"
+ },
+ "valid-anagram": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 242,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "valid-anagram",
+  "title": "Valid Anagram"
+ },
+ "valid-arrangement-of-pairs": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 2097,
+  "neetcode_agrees": false,
+  "premium": false,
+  "slug": "valid-arrangement-of-pairs",
+  "title": "Valid Arrangement of Pairs"
+ },
+ "valid-palindrome": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 125,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "valid-palindrome",
+  "title": "Valid Palindrome"
+ },
+ "valid-palindrome-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 680,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "valid-palindrome-ii",
+  "title": "Valid Palindrome II"
+ },
+ "valid-parentheses": {
+  "checked": "2026-12-07",
+  "difficulty": "Easy",
+  "id": 20,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "valid-parentheses",
+  "title": "Valid Parentheses"
+ },
+ "valid-parenthesis-string": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 678,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "valid-parenthesis-string",
+  "title": "Valid Parenthesis String"
+ },
+ "valid-sudoku": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 36,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "valid-sudoku",
+  "title": "Valid Sudoku"
+ },
+ "validate-binary-search-tree": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 98,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "validate-binary-search-tree",
+  "title": "Validate Binary Search Tree"
+ },
+ "word-break": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 139,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "word-break",
+  "title": "Word Break"
+ },
+ "word-ladder": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 127,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "word-ladder",
+  "title": "Word Ladder"
+ },
+ "word-search": {
+  "checked": "2026-12-07",
+  "difficulty": "Medium",
+  "id": 79,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "word-search",
+  "title": "Word Search"
+ },
+ "word-search-ii": {
+  "checked": "2026-12-07",
+  "difficulty": "Hard",
+  "id": 212,
+  "neetcode_agrees": true,
+  "premium": false,
+  "slug": "word-search-ii",
+  "title": "Word Search II"
+ }
+}
