@@ -2,8 +2,8 @@
 
 *Core · about 60 minutes · builds on Parts II to VI and lessons 36.1 to 36.3*
 
-**After this lesson you'll be able to** see the whole routine played out on three problems, including what to say, where
-the waste is found, and how follow-ups go. Try each problem yourself first, with a 35-minute timer, before reading its
+This lesson plays the whole routine out on three problems, as it would sound in a real interview: what to say first, where the waste is found, how
+the code is written and tested, and how the follow-up questions go. Try each problem yourself first, with a 35-minute timer, before reading its
 walkthrough.
 
 ## Mock 1: longest run of consecutive values

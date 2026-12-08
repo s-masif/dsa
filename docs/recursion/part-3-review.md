@@ -2,10 +2,9 @@
 
 *Core · several sessions · builds on Parts II and III*
 
-**You already know** recursion, recursion trees, three sorting algorithms and the backtracking template.
-
-**After this review you'll be able to** decide on your own whether a problem calls for recursion that divides, recursion
-that tries every choice, or one of the Part II patterns.
+Part III gave you recursion, recursion trees, three sorting algorithms and the backtracking template. This review asks you to decide on
+your own whether a problem calls for recursion that divides the input, recursion that tries every choice, or one of the Part II patterns
+after all.
 
 Use the same method as the [Part II review](../core/part-2-review.md): read the problem, do the routine, choose a
 technique and say why, and only then open the hint.
@@ -24,17 +23,17 @@ technique and say why, and only then open the hint.
 
 ### Questions that separate look-alikes
 
-- **Backtracking or dynamic programming?** Must you *list* every solution? Backtracking. Do you only need a
+- *Backtracking or dynamic programming?* Must you *list* every solution? Backtracking. Do you only need a
   *count* or the *best* value, and do subproblems repeat? Memoization (lesson 27.1) may turn exponential into
   polynomial time.
-- **Sort or select?** If only one rank is needed, selecting is O(n) expected instead of O(n log n).
-- **Recursion depth:** if the input can be 10⁵ long and the recursion goes one item at a time, plan a loop instead.
+- *Sort or select?* If only one rank is needed, selecting is O(n) expected instead of O(n log n).
+- *Recursion depth:* if the input can be 10⁵ long and the recursion goes one item at a time, plan a loop instead.
 
 ## Mixed practice
 
 --8<-- "practice-III.R.md"
 
-## Quick check
+## Check yourself
 
 ??? question "Generating all subsets of 25 items: feasible?"
     No: 2²⁵ is about 33 million subsets, each up to 25 items long, which is far too slow in Python. Look for a counting

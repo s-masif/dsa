@@ -1,10 +1,12 @@
 # Implementation status
 
-Last updated: 7 Dec 2026. All planned lessons are written: 82 pages in total, plus a printable cheat sheet.
+Last updated: 8 Dec 2026. All 82 pages are written, plus a printable cheat sheet.
 
-Tone pass (7 Dec 2026): every page had stiff wording replaced (contractions, plainer labels and headings, test
-reports in a friendlier voice); the home page, lessons 0.1 and 0.2, and the longest goal sentences were rewritten by
-hand. A full hand rewrite of the remaining lessons is still open; see STYLE.md for the rules.
+Depth and voice rewrite (8 Dec 2026): every lesson was rewritten by hand in the book-like voice of `STYLE.md`
+(paragraphs instead of form labels, an opening that sets up the problem, the idea worked by hand, the families or
+"kinds" of the technique, how to spot it, and its mistakes). Every lesson with a practice list now also solves
+2 to 11 of its LeetCode problems in full, in `src/dsa/worked/` (241 problems in total). The site grew from about
+46,000 to about 124,000 words.
 
 ## How the code is verified
 
@@ -13,12 +15,17 @@ hand. A full hand rewrite of the remaining lessons is still open; see STYLE.md f
 2. **Independent implementations** (not written for this project): NetworkX for all graph algorithms and
    TheAlgorithms/Python for strings, DP, sorting, data structures, number theory and bits
    (`tests/test_independent_references.py`).
-3. **Official worked examples**: 169 examples from 69 problem statements (`tests/test_official_examples.py`), which
-   checks that each problem was understood the way LeetCode means it.
-4. **Planted bugs**: `tools/mutation_check.py` plants 10 typical bugs one at a time; the suite catches all 10.
-5. **Every `>>>` example in the lessons** runs as a test.
+3. **Official worked examples**: 598 examples from 252 problem statements (`tests/test_official_examples.py` and
+   `tests/test_worked.py`), which checks that each problem was understood the way LeetCode means it. Design problems
+   replay LeetCode's call sequences; problems with several right answers use a checker instead of one fixed answer.
+4. **Worked solutions** (`tests/test_worked.py`): each of the 241 registered solutions must use a verified, free
+   problem number, reproduce the statement's examples, and agree with a brute force on random inputs (fixed seeds).
+   Four problems whose answers are random (380, 382, 398, 528) are checked by their frequencies instead.
+5. **Planted bugs**: `tools/mutation_check.py` plants 10 typical bugs one at a time; the suite catches all 10.
+6. **Every `>>>` example in the lessons** runs as a test.
 
-Total: 380 tests. Not done: submitting solutions to LeetCode's own judge.
+Total: 1,107 tests (5 skipped by design). Numbers quoted in the lesson text that no other test covers are
+checked in `tests/test_lesson_claims.py`. Not done: submitting solutions to LeetCode's own judge.
 
 ## Lessons
 
@@ -77,4 +84,5 @@ difficulty, and whether it needs LeetCode Premium). See `data/problem_checks.jso
 
 1. A human read-through of each lesson, marking it `reviewed` here (nothing is marked reviewed yet).
 2. After deploying: confirm the GitHub Actions run, the `/dsa/` pages and the navbar link on the live site.
-3. Optional later additions: lazy segment trees, more mock interviews, a printable cheat sheet.
+3. Optional later additions: lazy segment trees, more mock interviews.
+4. Submitting the worked solutions to LeetCode's own judge (not possible from here).

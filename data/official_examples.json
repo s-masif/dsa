@@ -75,6 +75,53 @@
    "raw_output": "3"
   }
  ],
+ "5": [
+  {
+   "input": {
+    "s": "babad"
+   },
+   "output": "bab",
+   "raw_input": "s = \"babad\"",
+   "raw_output": "\"bab\""
+  },
+  {
+   "input": {
+    "s": "cbbd"
+   },
+   "output": "bb",
+   "raw_input": "s = \"cbbd\"",
+   "raw_output": "\"bb\""
+  }
+ ],
+ "10": [
+  {
+   "input": {
+    "s": "aa",
+    "p": "a"
+   },
+   "output": false,
+   "raw_input": "s = \"aa\", p = \"a\"",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "s": "aa",
+    "p": "a*"
+   },
+   "output": true,
+   "raw_input": "s = \"aa\", p = \"a*\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "ab",
+    "p": ".*"
+   },
+   "output": true,
+   "raw_input": "s = \"ab\", p = \".*\"",
+   "raw_output": "true"
+  }
+ ],
  "11": [
   {
    "input": {
@@ -104,6 +151,32 @@
    "output": 1,
    "raw_input": "height = [1,1]",
    "raw_output": "1"
+  }
+ ],
+ "14": [
+  {
+   "input": {
+    "strs": [
+     "flower",
+     "flow",
+     "flight"
+    ]
+   },
+   "output": "fl",
+   "raw_input": "strs = [\"flower\",\"flow\",\"flight\"]",
+   "raw_output": "\"fl\""
+  },
+  {
+   "input": {
+    "strs": [
+     "dog",
+     "racecar",
+     "car"
+    ]
+   },
+   "output": "",
+   "raw_input": "strs = [\"dog\",\"racecar\",\"car\"]",
+   "raw_output": "\"\""
   }
  ],
  "15": [
@@ -164,6 +237,85 @@
    "raw_output": "[[0,0,0]]"
   }
  ],
+ "17": [
+  {
+   "input": {
+    "digits": "23"
+   },
+   "output": [
+    "ad",
+    "ae",
+    "af",
+    "bd",
+    "be",
+    "bf",
+    "cd",
+    "ce",
+    "cf"
+   ],
+   "raw_input": "digits = \"23\"",
+   "raw_output": "[\"ad\",\"ae\",\"af\",\"bd\",\"be\",\"bf\",\"cd\",\"ce\",\"cf\"]"
+  },
+  {
+   "input": {
+    "digits": "2"
+   },
+   "output": [
+    "a",
+    "b",
+    "c"
+   ],
+   "raw_input": "digits = \"2\"",
+   "raw_output": "[\"a\",\"b\",\"c\"]"
+  }
+ ],
+ "19": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "n": 2
+   },
+   "output": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "raw_input": "head = [1,2,3,4,5], n = 2",
+   "raw_output": "[1,2,3,5]"
+  },
+  {
+   "input": {
+    "head": [
+     1
+    ],
+    "n": 1
+   },
+   "output": [],
+   "raw_input": "head = [1], n = 1",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2
+    ],
+    "n": 1
+   },
+   "output": [
+    1
+   ],
+   "raw_input": "head = [1,2], n = 1",
+   "raw_output": "[1]"
+  }
+ ],
  "20": [
   {
    "input": {
@@ -206,7 +358,236 @@
    "raw_output": "false"
   }
  ],
- "26": [],
+ "21": [
+  {
+   "input": {
+    "list1": [
+     1,
+     2,
+     4
+    ],
+    "list2": [
+     1,
+     3,
+     4
+    ]
+   },
+   "output": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    4
+   ],
+   "raw_input": "list1 = [1,2,4], list2 = [1,3,4]",
+   "raw_output": "[1,1,2,3,4,4]"
+  },
+  {
+   "input": {
+    "list1": [],
+    "list2": []
+   },
+   "output": [],
+   "raw_input": "list1 = [], list2 = []",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "list1": [],
+    "list2": [
+     0
+    ]
+   },
+   "output": [
+    0
+   ],
+   "raw_input": "list1 = [], list2 = [0]",
+   "raw_output": "[0]"
+  }
+ ],
+ "22": [
+  {
+   "input": {
+    "n": 3
+   },
+   "output": [
+    "((()))",
+    "(()())",
+    "(())()",
+    "()(())",
+    "()()()"
+   ],
+   "raw_input": "n = 3",
+   "raw_output": "[\"((()))\",\"(()())\",\"(())()\",\"()(())\",\"()()()\"]"
+  },
+  {
+   "input": {
+    "n": 1
+   },
+   "output": [
+    "()"
+   ],
+   "raw_input": "n = 1",
+   "raw_output": "[\"()\"]"
+  }
+ ],
+ "23": [
+  {
+   "input": {
+    "lists": [
+     [
+      1,
+      4,
+      5
+     ],
+     [
+      1,
+      3,
+      4
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "output": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6
+   ],
+   "raw_input": "lists = [[1,4,5],[1,3,4],[2,6]]",
+   "raw_output": "[1,1,2,3,4,4,5,6]"
+  },
+  {
+   "input": {
+    "lists": []
+   },
+   "output": [],
+   "raw_input": "lists = []",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "lists": [
+     []
+    ]
+   },
+   "output": [],
+   "raw_input": "lists = [[]]",
+   "raw_output": "[]"
+  }
+ ],
+ "24": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "output": [
+    2,
+    1,
+    4,
+    3
+   ],
+   "raw_input": "head = [1,2,3,4]",
+   "raw_output": "[2,1,4,3]"
+  },
+  {
+   "input": {
+    "head": []
+   },
+   "output": [],
+   "raw_input": "head = []",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "head": [
+     1
+    ]
+   },
+   "output": [
+    1
+   ],
+   "raw_input": "head = [1]",
+   "raw_output": "[1]"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": [
+    2,
+    1,
+    3
+   ],
+   "raw_input": "head = [1,2,3]",
+   "raw_output": "[2,1,3]"
+  }
+ ],
+ "26": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     2
+    ]
+   },
+   "output": {
+    "k": 2,
+    "prefix": [
+     1,
+     2
+    ]
+   },
+   "raw_input": "nums = [1,1,2]",
+   "raw_output": "2, nums = [1,2,_]"
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     4
+    ]
+   },
+   "output": {
+    "k": 5,
+    "prefix": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "raw_input": "nums = [0,0,1,1,1,2,2,3,3,4]",
+   "raw_output": "5, nums = [0,1,2,3,4,_,_,_,_,_]"
+  }
+ ],
  "28": [
   {
    "input": {
@@ -274,6 +655,320 @@
    "raw_output": "-1"
   }
  ],
+ "34": [
+  {
+   "input": {
+    "nums": [
+     5,
+     7,
+     7,
+     8,
+     8,
+     10
+    ],
+    "target": 8
+   },
+   "output": [
+    3,
+    4
+   ],
+   "raw_input": "nums = [5,7,7,8,8,10], target = 8",
+   "raw_output": "[3,4]"
+  },
+  {
+   "input": {
+    "nums": [
+     5,
+     7,
+     7,
+     8,
+     8,
+     10
+    ],
+    "target": 6
+   },
+   "output": [
+    -1,
+    -1
+   ],
+   "raw_input": "nums = [5,7,7,8,8,10], target = 6",
+   "raw_output": "[-1,-1]"
+  },
+  {
+   "input": {
+    "nums": [],
+    "target": 0
+   },
+   "output": [
+    -1,
+    -1
+   ],
+   "raw_input": "nums = [], target = 0",
+   "raw_output": "[-1,-1]"
+  }
+ ],
+ "35": [
+  {
+   "input": {
+    "nums": [
+     1,
+     3,
+     5,
+     6
+    ],
+    "target": 5
+   },
+   "output": 2,
+   "raw_input": "nums = [1,3,5,6], target = 5",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     3,
+     5,
+     6
+    ],
+    "target": 2
+   },
+   "output": 1,
+   "raw_input": "nums = [1,3,5,6], target = 2",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     3,
+     5,
+     6
+    ],
+    "target": 7
+   },
+   "output": 4,
+   "raw_input": "nums = [1,3,5,6], target = 7",
+   "raw_output": "4"
+  }
+ ],
+ "36": [
+  {
+   "input": {
+    "board": [
+     [
+      "5",
+      "3",
+      ".",
+      ".",
+      "7",
+      ".",
+      ".",
+      ".",
+      "."
+     ],
+     [
+      "6",
+      ".",
+      ".",
+      "1",
+      "9",
+      "5",
+      ".",
+      ".",
+      "."
+     ],
+     [
+      ".",
+      "9",
+      "8",
+      ".",
+      ".",
+      ".",
+      ".",
+      "6",
+      "."
+     ],
+     [
+      "8",
+      ".",
+      ".",
+      ".",
+      "6",
+      ".",
+      ".",
+      ".",
+      "3"
+     ],
+     [
+      "4",
+      ".",
+      ".",
+      "8",
+      ".",
+      "3",
+      ".",
+      ".",
+      "1"
+     ],
+     [
+      "7",
+      ".",
+      ".",
+      ".",
+      "2",
+      ".",
+      ".",
+      ".",
+      "6"
+     ],
+     [
+      ".",
+      "6",
+      ".",
+      ".",
+      ".",
+      ".",
+      "2",
+      "8",
+      "."
+     ],
+     [
+      ".",
+      ".",
+      ".",
+      "4",
+      "1",
+      "9",
+      ".",
+      ".",
+      "5"
+     ],
+     [
+      ".",
+      ".",
+      ".",
+      ".",
+      "8",
+      ".",
+      ".",
+      "7",
+      "9"
+     ]
+    ]
+   },
+   "output": true,
+   "raw_input": "board = [[\"5\",\"3\",\".\",\".\",\"7\",\".\",\".\",\".\",\".\"],[\"6\",\".\",\".\",\"1\",\"9\",\"5\",\".\",\".\",\".\"],[\".\",\"9\",\"8\",\".\",\".\",\".\",\".\",\"6\",\".\"],[\"8\",\".\",\".\",\".\",\"6\",\".\",\".\",\".\",\"3\"],[\"4\",\".\",\".\",\"8\",\".\",\"3\",\".\",\".\",\"1\"],[\"7\",\".\",\".\",\".\",\"2\",\".\",\".\",\".\",\"6\"],[\".\",\"6\",\".\",\".\",\".\",\".\",\"2\",\"8\",\".\"],[\".\",\".\",\".\",\"4\",\"1\",\"9\",\".\",\".\",\"5\"],[\".\",\".\",\".\",\".\",\"8\",\".\",\".\",\"7\",\"9\"]]",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "board": [
+     [
+      "8",
+      "3",
+      ".",
+      ".",
+      "7",
+      ".",
+      ".",
+      ".",
+      "."
+     ],
+     [
+      "6",
+      ".",
+      ".",
+      "1",
+      "9",
+      "5",
+      ".",
+      ".",
+      "."
+     ],
+     [
+      ".",
+      "9",
+      "8",
+      ".",
+      ".",
+      ".",
+      ".",
+      "6",
+      "."
+     ],
+     [
+      "8",
+      ".",
+      ".",
+      ".",
+      "6",
+      ".",
+      ".",
+      ".",
+      "3"
+     ],
+     [
+      "4",
+      ".",
+      ".",
+      "8",
+      ".",
+      "3",
+      ".",
+      ".",
+      "1"
+     ],
+     [
+      "7",
+      ".",
+      ".",
+      ".",
+      "2",
+      ".",
+      ".",
+      ".",
+      "6"
+     ],
+     [
+      ".",
+      "6",
+      ".",
+      ".",
+      ".",
+      ".",
+      "2",
+      "8",
+      "."
+     ],
+     [
+      ".",
+      ".",
+      ".",
+      "4",
+      "1",
+      "9",
+      ".",
+      ".",
+      "5"
+     ],
+     [
+      ".",
+      ".",
+      ".",
+      ".",
+      "8",
+      ".",
+      ".",
+      "7",
+      "9"
+     ]
+    ]
+   },
+   "output": false,
+   "raw_input": "board = [[\"8\",\"3\",\".\",\".\",\"7\",\".\",\".\",\".\",\".\"],[\"6\",\".\",\".\",\"1\",\"9\",\"5\",\".\",\".\",\".\"],[\".\",\"9\",\"8\",\".\",\".\",\".\",\".\",\"6\",\".\"],[\"8\",\".\",\".\",\".\",\"6\",\".\",\".\",\".\",\"3\"],[\"4\",\".\",\".\",\"8\",\".\",\"3\",\".\",\".\",\"1\"],[\"7\",\".\",\".\",\".\",\"2\",\".\",\".\",\".\",\"6\"],[\".\",\"6\",\".\",\".\",\".\",\".\",\"2\",\"8\",\".\"],[\".\",\".\",\".\",\"4\",\"1\",\"9\",\".\",\".\",\"5\"],[\".\",\".\",\".\",\".\",\"8\",\".\",\".\",\"7\",\"9\"]]",
+   "raw_output": "false"
+  }
+ ],
  "39": [
   {
    "input": {
@@ -337,6 +1032,156 @@
    "output": [],
    "raw_input": "candidates = [2], target = 1",
    "raw_output": "[]"
+  }
+ ],
+ "40": [
+  {
+   "input": {
+    "candidates": [
+     10,
+     1,
+     2,
+     7,
+     6,
+     1,
+     5
+    ],
+    "target": 8
+   },
+   "output": [
+    [
+     1,
+     1,
+     6
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "raw_input": "candidates = [10,1,2,7,6,1,5], target = 8",
+   "raw_output": "[[1,1,6],[1,2,5],[1,7],[2,6]]"
+  },
+  {
+   "input": {
+    "candidates": [
+     2,
+     5,
+     2,
+     1,
+     2
+    ],
+    "target": 5
+   },
+   "output": [
+    [
+     1,
+     2,
+     2
+    ],
+    [
+     5
+    ]
+   ],
+   "raw_input": "candidates = [2,5,2,1,2], target = 5",
+   "raw_output": "[[1,2,2],[5]]"
+  }
+ ],
+ "42": [
+  {
+   "input": {
+    "height": [
+     0,
+     1,
+     0,
+     2,
+     1,
+     0,
+     1,
+     3,
+     2,
+     1,
+     2,
+     1
+    ]
+   },
+   "output": 6,
+   "raw_input": "height = [0,1,0,2,1,0,1,3,2,1,2,1]",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "height": [
+     4,
+     2,
+     0,
+     3,
+     2,
+     5
+    ]
+   },
+   "output": 9,
+   "raw_input": "height = [4,2,0,3,2,5]",
+   "raw_output": "9"
+  }
+ ],
+ "43": [
+  {
+   "input": {
+    "num1": "2",
+    "num2": "3"
+   },
+   "output": "6",
+   "raw_input": "num1 = \"2\", num2 = \"3\"",
+   "raw_output": "\"6\""
+  },
+  {
+   "input": {
+    "num1": "123",
+    "num2": "456"
+   },
+   "output": "56088",
+   "raw_input": "num1 = \"123\", num2 = \"456\"",
+   "raw_output": "\"56088\""
+  }
+ ],
+ "45": [
+  {
+   "input": {
+    "nums": [
+     2,
+     3,
+     1,
+     1,
+     4
+    ]
+   },
+   "output": 2,
+   "raw_input": "nums = [2,3,1,1,4]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     3,
+     0,
+     1,
+     4
+    ]
+   },
+   "output": 2,
+   "raw_input": "nums = [2,3,0,1,4]",
+   "raw_output": "2"
   }
  ],
  "46": [
@@ -463,6 +1308,228 @@
    "raw_output": "[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]"
   }
  ],
+ "48": [
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      7,
+      8,
+      9
+     ]
+    ]
+   },
+   "output": [
+    [
+     7,
+     4,
+     1
+    ],
+    [
+     8,
+     5,
+     2
+    ],
+    [
+     9,
+     6,
+     3
+    ]
+   ],
+   "raw_input": "matrix = [[1,2,3],[4,5,6],[7,8,9]]",
+   "raw_output": "[[7,4,1],[8,5,2],[9,6,3]]"
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      5,
+      1,
+      9,
+      11
+     ],
+     [
+      2,
+      4,
+      8,
+      10
+     ],
+     [
+      13,
+      3,
+      6,
+      7
+     ],
+     [
+      15,
+      14,
+      12,
+      16
+     ]
+    ]
+   },
+   "output": [
+    [
+     15,
+     13,
+     2,
+     5
+    ],
+    [
+     14,
+     3,
+     4,
+     1
+    ],
+    [
+     12,
+     6,
+     8,
+     9
+    ],
+    [
+     16,
+     7,
+     10,
+     11
+    ]
+   ],
+   "raw_input": "matrix = [[5,1,9,11],[2,4,8,10],[13,3,6,7],[15,14,12,16]]",
+   "raw_output": "[[15,13,2,5],[14,3,4,1],[12,6,8,9],[16,7,10,11]]"
+  }
+ ],
+ "49": [
+  {
+   "input": {
+    "strs": [
+     "eat",
+     "tea",
+     "tan",
+     "ate",
+     "nat",
+     "bat"
+    ]
+   },
+   "output": [
+    [
+     "bat"
+    ],
+    [
+     "nat",
+     "tan"
+    ],
+    [
+     "ate",
+     "eat",
+     "tea"
+    ]
+   ],
+   "raw_input": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+   "raw_output": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]"
+  },
+  {
+   "input": {
+    "strs": [
+     ""
+    ]
+   },
+   "output": [
+    [
+     ""
+    ]
+   ],
+   "raw_input": "strs = [\"\"]",
+   "raw_output": "[[\"\"]]"
+  },
+  {
+   "input": {
+    "strs": [
+     "a"
+    ]
+   },
+   "output": [
+    [
+     "a"
+    ]
+   ],
+   "raw_input": "strs = [\"a\"]",
+   "raw_output": "[[\"a\"]]"
+  }
+ ],
+ "50": [
+  {
+   "input": {
+    "x": 2.0,
+    "n": 10
+   },
+   "output": 1024.0,
+   "raw_input": "x = 2.00000, n = 10",
+   "raw_output": "1024.00000"
+  },
+  {
+   "input": {
+    "x": 2.1,
+    "n": 3
+   },
+   "output": 9.261,
+   "raw_input": "x = 2.10000, n = 3",
+   "raw_output": "9.26100"
+  },
+  {
+   "input": {
+    "x": 2.0,
+    "n": -2
+   },
+   "output": 0.25,
+   "raw_input": "x = 2.00000, n = -2",
+   "raw_output": "0.25000"
+  }
+ ],
+ "51": [
+  {
+   "input": {
+    "n": 4
+   },
+   "output": [
+    [
+     ".Q..",
+     "...Q",
+     "Q...",
+     "..Q."
+    ],
+    [
+     "..Q.",
+     "Q...",
+     "...Q",
+     ".Q.."
+    ]
+   ],
+   "raw_input": "n = 4",
+   "raw_output": "[[\".Q..\",\"...Q\",\"Q...\",\"..Q.\"],[\"..Q.\",\"Q...\",\"...Q\",\".Q..\"]]"
+  },
+  {
+   "input": {
+    "n": 1
+   },
+   "output": [
+    [
+     "Q"
+    ]
+   ],
+   "raw_input": "n = 1",
+   "raw_output": "[[\"Q\"]]"
+  }
+ ],
  "52": [
   {
    "input": {
@@ -523,6 +1590,112 @@
    "output": 23,
    "raw_input": "nums = [5,4,-1,7,8]",
    "raw_output": "23"
+  }
+ ],
+ "54": [
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      7,
+      8,
+      9
+     ]
+    ]
+   },
+   "output": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    8,
+    7,
+    4,
+    5
+   ],
+   "raw_input": "matrix = [[1,2,3],[4,5,6],[7,8,9]]",
+   "raw_output": "[1,2,3,6,9,8,7,4,5]"
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     [
+      5,
+      6,
+      7,
+      8
+     ],
+     [
+      9,
+      10,
+      11,
+      12
+     ]
+    ]
+   },
+   "output": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    12,
+    11,
+    10,
+    9,
+    5,
+    6,
+    7
+   ],
+   "raw_input": "matrix = [[1,2,3,4],[5,6,7,8],[9,10,11,12]]",
+   "raw_output": "[1,2,3,4,8,12,11,10,9,5,6,7]"
+  }
+ ],
+ "55": [
+  {
+   "input": {
+    "nums": [
+     2,
+     3,
+     1,
+     1,
+     4
+    ]
+   },
+   "output": true,
+   "raw_input": "nums = [2,3,1,1,4]",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     1,
+     0,
+     4
+    ]
+   },
+   "output": false,
+   "raw_input": "nums = [3,2,1,0,4]",
+   "raw_output": "false"
   }
  ],
  "56": [
@@ -750,6 +1923,51 @@
    "raw_output": "1"
   }
  ],
+ "64": [
+  {
+   "input": {
+    "grid": [
+     [
+      1,
+      3,
+      1
+     ],
+     [
+      1,
+      5,
+      1
+     ],
+     [
+      4,
+      2,
+      1
+     ]
+    ]
+   },
+   "output": 7,
+   "raw_input": "grid = [[1,3,1],[1,5,1],[4,2,1]]",
+   "raw_output": "7"
+  },
+  {
+   "input": {
+    "grid": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ]
+    ]
+   },
+   "output": 12,
+   "raw_input": "grid = [[1,2,3],[4,5,6]]",
+   "raw_output": "12"
+  }
+ ],
  "70": [
   {
    "input": {
@@ -766,6 +1984,48 @@
    "output": 3,
    "raw_input": "n = 3",
    "raw_output": "3"
+  }
+ ],
+ "71": [
+  {
+   "input": {
+    "path": "/home/"
+   },
+   "output": "/home",
+   "raw_input": "path = \"/home/\"",
+   "raw_output": "\"/home\""
+  },
+  {
+   "input": {
+    "path": "/home//foo/"
+   },
+   "output": "/home/foo",
+   "raw_input": "path = \"/home//foo/\"",
+   "raw_output": "\"/home/foo\""
+  },
+  {
+   "input": {
+    "path": "/home/user/Documents/../Pictures"
+   },
+   "output": "/home/user/Pictures",
+   "raw_input": "path = \"/home/user/Documents/../Pictures\"",
+   "raw_output": "\"/home/user/Pictures\""
+  },
+  {
+   "input": {
+    "path": "/../"
+   },
+   "output": "/",
+   "raw_input": "path = \"/../\"",
+   "raw_output": "\"/\""
+  },
+  {
+   "input": {
+    "path": "/.../a/../b/c/../d/./"
+   },
+   "output": "/.../b/d",
+   "raw_input": "path = \"/.../a/../b/c/../d/./\"",
+   "raw_output": "\"/.../b/d\""
   }
  ],
  "72": [
@@ -786,6 +2046,104 @@
    "output": 5,
    "raw_input": "word1 = \"intention\", word2 = \"execution\"",
    "raw_output": "5"
+  }
+ ],
+ "74": [
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      3,
+      5,
+      7
+     ],
+     [
+      10,
+      11,
+      16,
+      20
+     ],
+     [
+      23,
+      30,
+      34,
+      60
+     ]
+    ],
+    "target": 3
+   },
+   "output": true,
+   "raw_input": "matrix = [[1,3,5,7],[10,11,16,20],[23,30,34,60]], target = 3",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      3,
+      5,
+      7
+     ],
+     [
+      10,
+      11,
+      16,
+      20
+     ],
+     [
+      23,
+      30,
+      34,
+      60
+     ]
+    ],
+    "target": 13
+   },
+   "output": false,
+   "raw_input": "matrix = [[1,3,5,7],[10,11,16,20],[23,30,34,60]], target = 13",
+   "raw_output": "false"
+  }
+ ],
+ "75": [
+  {
+   "input": {
+    "nums": [
+     2,
+     0,
+     2,
+     1,
+     1,
+     0
+    ]
+   },
+   "output": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_input": "nums = [2,0,2,1,1,0]",
+   "raw_output": "[0,0,1,1,2,2]"
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     0,
+     1
+    ]
+   },
+   "output": [
+    0,
+    1,
+    2
+   ],
+   "raw_input": "nums = [2,0,1]",
+   "raw_output": "[0,1,2]"
   }
  ],
  "76": [
@@ -1009,6 +2367,96 @@
    "raw_output": "false"
   }
  ],
+ "80": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     3
+    ]
+   },
+   "output": {
+    "k": 5,
+    "prefix": [
+     1,
+     1,
+     2,
+     2,
+     3
+    ]
+   },
+   "raw_input": "nums = [1,1,1,2,2,3]",
+   "raw_output": "5, nums = [1,1,2,2,3,_]"
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "output": {
+    "k": 7,
+    "prefix": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "raw_input": "nums = [0,0,1,1,1,1,2,3,3]",
+   "raw_output": "7, nums = [0,0,1,1,2,3,3,_,_]"
+  }
+ ],
+ "83": [
+  {
+   "input": {
+    "head": [
+     1,
+     1,
+     2
+    ]
+   },
+   "output": [
+    1,
+    2
+   ],
+   "raw_input": "head = [1,1,2]",
+   "raw_output": "[1,2]"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "output": [
+    1,
+    2,
+    3
+   ],
+   "raw_input": "head = [1,1,2,3,3]",
+   "raw_output": "[1,2,3]"
+  }
+ ],
  "84": [
   {
    "input": {
@@ -1035,6 +2483,69 @@
    "output": 4,
    "raw_input": "heights = [2,4]",
    "raw_output": "4"
+  }
+ ],
+ "88": [
+  {
+   "input": {
+    "nums1": [
+     1,
+     2,
+     3,
+     0,
+     0,
+     0
+    ],
+    "m": 3,
+    "nums2": [
+     2,
+     5,
+     6
+    ],
+    "n": 3
+   },
+   "output": [
+    1,
+    2,
+    2,
+    3,
+    5,
+    6
+   ],
+   "raw_input": "nums1 = [1,2,3,0,0,0], m = 3, nums2 = [2,5,6], n = 3",
+   "raw_output": "[1,2,2,3,5,6]"
+  },
+  {
+   "input": {
+    "nums1": [
+     1
+    ],
+    "m": 1,
+    "nums2": [],
+    "n": 0
+   },
+   "output": [
+    1
+   ],
+   "raw_input": "nums1 = [1], m = 1, nums2 = [], n = 0",
+   "raw_output": "[1]"
+  },
+  {
+   "input": {
+    "nums1": [
+     0
+    ],
+    "m": 0,
+    "nums2": [
+     1
+    ],
+    "n": 1
+   },
+   "output": [
+    1
+   ],
+   "raw_input": "nums1 = [0], m = 0, nums2 = [1], n = 1",
+   "raw_output": "[1]"
   }
  ],
  "90": [
@@ -1113,6 +2624,551 @@
    "raw_output": "0"
   }
  ],
+ "94": [
+  {
+   "input": {
+    "root": [
+     1,
+     null,
+     2,
+     3
+    ]
+   },
+   "output": [
+    1,
+    3,
+    2
+   ],
+   "raw_input": "root = [1,null,2,3]",
+   "raw_output": "[1,3,2]"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     null,
+     8,
+     null,
+     null,
+     6,
+     7,
+     9
+    ]
+   },
+   "output": [
+    4,
+    2,
+    6,
+    5,
+    7,
+    1,
+    3,
+    9,
+    8
+   ],
+   "raw_input": "root = [1,2,3,4,5,null,8,null,null,6,7,9]",
+   "raw_output": "[4,2,6,5,7,1,3,9,8]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "root": [
+     1
+    ]
+   },
+   "output": [
+    1
+   ],
+   "raw_input": "root = [1]",
+   "raw_output": "[1]"
+  }
+ ],
+ "97": [
+  {
+   "input": {
+    "s1": "aabcc",
+    "s2": "dbbca",
+    "s3": "aadbbcbcac"
+   },
+   "output": true,
+   "raw_input": "s1 = \"aabcc\", s2 = \"dbbca\", s3 = \"aadbbcbcac\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s1": "aabcc",
+    "s2": "dbbca",
+    "s3": "aadbbbaccc"
+   },
+   "output": false,
+   "raw_input": "s1 = \"aabcc\", s2 = \"dbbca\", s3 = \"aadbbbaccc\"",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "s1": "",
+    "s2": "",
+    "s3": ""
+   },
+   "output": true,
+   "raw_input": "s1 = \"\", s2 = \"\", s3 = \"\"",
+   "raw_output": "true"
+  }
+ ],
+ "98": [
+  {
+   "input": {
+    "root": [
+     2,
+     1,
+     3
+    ]
+   },
+   "output": true,
+   "raw_input": "root = [2,1,3]",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "root": [
+     5,
+     1,
+     4,
+     null,
+     null,
+     3,
+     6
+    ]
+   },
+   "output": false,
+   "raw_input": "root = [5,1,4,null,null,3,6]",
+   "raw_output": "false"
+  }
+ ],
+ "100": [
+  {
+   "input": {
+    "p": [
+     1,
+     2,
+     3
+    ],
+    "q": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": true,
+   "raw_input": "p = [1,2,3], q = [1,2,3]",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "p": [
+     1,
+     2
+    ],
+    "q": [
+     1,
+     null,
+     2
+    ]
+   },
+   "output": false,
+   "raw_input": "p = [1,2], q = [1,null,2]",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "p": [
+     1,
+     2,
+     1
+    ],
+    "q": [
+     1,
+     1,
+     2
+    ]
+   },
+   "output": false,
+   "raw_input": "p = [1,2,1], q = [1,1,2]",
+   "raw_output": "false"
+  }
+ ],
+ "101": [
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     2,
+     3,
+     4,
+     4,
+     3
+    ]
+   },
+   "output": true,
+   "raw_input": "root = [1,2,2,3,4,4,3]",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     2,
+     null,
+     3,
+     null,
+     3
+    ]
+   },
+   "output": false,
+   "raw_input": "root = [1,2,2,null,3,null,3]",
+   "raw_output": "false"
+  }
+ ],
+ "102": [
+  {
+   "input": {
+    "root": [
+     3,
+     9,
+     20,
+     null,
+     null,
+     15,
+     7
+    ]
+   },
+   "output": [
+    [
+     3
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     15,
+     7
+    ]
+   ],
+   "raw_input": "root = [3,9,20,null,null,15,7]",
+   "raw_output": "[[3],[9,20],[15,7]]"
+  },
+  {
+   "input": {
+    "root": [
+     1
+    ]
+   },
+   "output": [
+    [
+     1
+    ]
+   ],
+   "raw_input": "root = [1]",
+   "raw_output": "[[1]]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  }
+ ],
+ "103": [
+  {
+   "input": {
+    "root": [
+     3,
+     9,
+     20,
+     null,
+     null,
+     15,
+     7
+    ]
+   },
+   "output": [
+    [
+     3
+    ],
+    [
+     20,
+     9
+    ],
+    [
+     15,
+     7
+    ]
+   ],
+   "raw_input": "root = [3,9,20,null,null,15,7]",
+   "raw_output": "[[3],[20,9],[15,7]]"
+  },
+  {
+   "input": {
+    "root": [
+     1
+    ]
+   },
+   "output": [
+    [
+     1
+    ]
+   ],
+   "raw_input": "root = [1]",
+   "raw_output": "[[1]]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  }
+ ],
+ "104": [
+  {
+   "input": {
+    "root": [
+     3,
+     9,
+     20,
+     null,
+     null,
+     15,
+     7
+    ]
+   },
+   "output": 3,
+   "raw_input": "root = [3,9,20,null,null,15,7]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     null,
+     2
+    ]
+   },
+   "output": 2,
+   "raw_input": "root = [1,null,2]",
+   "raw_output": "2"
+  }
+ ],
+ "105": [
+  {
+   "input": {
+    "preorder": [
+     3,
+     9,
+     20,
+     15,
+     7
+    ],
+    "inorder": [
+     9,
+     3,
+     15,
+     20,
+     7
+    ]
+   },
+   "output": [
+    3,
+    9,
+    20,
+    null,
+    null,
+    15,
+    7
+   ],
+   "raw_input": "preorder = [3,9,20,15,7], inorder = [9,3,15,20,7]",
+   "raw_output": "[3,9,20,null,null,15,7]"
+  },
+  {
+   "input": {
+    "preorder": [
+     -1
+    ],
+    "inorder": [
+     -1
+    ]
+   },
+   "output": [
+    -1
+   ],
+   "raw_input": "preorder = [-1], inorder = [-1]",
+   "raw_output": "[-1]"
+  }
+ ],
+ "110": [
+  {
+   "input": {
+    "root": [
+     3,
+     9,
+     20,
+     null,
+     null,
+     15,
+     7
+    ]
+   },
+   "output": true,
+   "raw_input": "root = [3,9,20,null,null,15,7]",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     2,
+     3,
+     3,
+     null,
+     null,
+     4,
+     4
+    ]
+   },
+   "output": false,
+   "raw_input": "root = [1,2,2,3,3,null,null,4,4]",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": true,
+   "raw_input": "root = []",
+   "raw_output": "true"
+  }
+ ],
+ "111": [
+  {
+   "input": {
+    "root": [
+     3,
+     9,
+     20,
+     null,
+     null,
+     15,
+     7
+    ]
+   },
+   "output": 2,
+   "raw_input": "root = [3,9,20,null,null,15,7]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "root": [
+     2,
+     null,
+     3,
+     null,
+     4,
+     null,
+     5,
+     null,
+     6
+    ]
+   },
+   "output": 5,
+   "raw_input": "root = [2,null,3,null,4,null,5,null,6]",
+   "raw_output": "5"
+  }
+ ],
+ "112": [
+  {
+   "input": {
+    "root": [
+     5,
+     4,
+     8,
+     11,
+     null,
+     13,
+     4,
+     7,
+     2,
+     null,
+     null,
+     null,
+     1
+    ],
+    "targetSum": 22
+   },
+   "output": true,
+   "raw_input": "root = [5,4,8,11,null,13,4,7,2,null,null,null,1], targetSum = 22",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3
+    ],
+    "targetSum": 5
+   },
+   "output": false,
+   "raw_input": "root = [1,2,3], targetSum = 5",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "root": [],
+    "targetSum": 0
+   },
+   "output": false,
+   "raw_input": "root = [], targetSum = 0",
+   "raw_output": "false"
+  }
+ ],
+ "115": [
+  {
+   "input": {
+    "s": "rabbbit",
+    "t": "rabbit"
+   },
+   "output": 3,
+   "raw_input": "s = \"rabbbit\", t = \"rabbit\"",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "s": "babgbag",
+    "t": "bag"
+   },
+   "output": 5,
+   "raw_input": "s = \"babgbag\", t = \"bag\"",
+   "raw_output": "5"
+  }
+ ],
  "121": [
   {
    "input": {
@@ -1144,6 +3200,36 @@
    "raw_output": "0"
   }
  ],
+ "124": [
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": 6,
+   "raw_input": "root = [1,2,3]",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "root": [
+     -10,
+     9,
+     20,
+     null,
+     null,
+     15,
+     7
+    ]
+   },
+   "output": 42,
+   "raw_input": "root = [-10,9,20,null,null,15,7]",
+   "raw_output": "42"
+  }
+ ],
  "125": [
   {
    "input": {
@@ -1168,6 +3254,41 @@
    "output": true,
    "raw_input": "s = \" \"",
    "raw_output": "true"
+  }
+ ],
+ "127": [
+  {
+   "input": {
+    "beginWord": "hit",
+    "endWord": "cog",
+    "wordList": [
+     "hot",
+     "dot",
+     "dog",
+     "lot",
+     "log",
+     "cog"
+    ]
+   },
+   "output": 5,
+   "raw_input": "beginWord = \"hit\", endWord = \"cog\", wordList = [\"hot\",\"dot\",\"dog\",\"lot\",\"log\",\"cog\"]",
+   "raw_output": "5"
+  },
+  {
+   "input": {
+    "beginWord": "hit",
+    "endWord": "cog",
+    "wordList": [
+     "hot",
+     "dot",
+     "dog",
+     "lot",
+     "log"
+    ]
+   },
+   "output": 0,
+   "raw_input": "beginWord = \"hit\", endWord = \"cog\", wordList = [\"hot\",\"dot\",\"dog\",\"lot\",\"log\"]",
+   "raw_output": "0"
   }
  ],
  "128": [
@@ -1219,6 +3340,287 @@
    "raw_output": "3"
   }
  ],
+ "130": [
+  {
+   "input": {
+    "board": [
+     [
+      "X",
+      "X",
+      "X",
+      "X"
+     ],
+     [
+      "X",
+      "O",
+      "O",
+      "X"
+     ],
+     [
+      "X",
+      "X",
+      "O",
+      "X"
+     ],
+     [
+      "X",
+      "O",
+      "X",
+      "X"
+     ]
+    ]
+   },
+   "output": [
+    [
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "O",
+     "X",
+     "X"
+    ]
+   ],
+   "raw_input": "board = [[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"O\",\"O\",\"X\"],[\"X\",\"X\",\"O\",\"X\"],[\"X\",\"O\",\"X\",\"X\"]]",
+   "raw_output": "[[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"O\",\"X\",\"X\"]]"
+  },
+  {
+   "input": {
+    "board": [
+     [
+      "X"
+     ]
+    ]
+   },
+   "output": [
+    [
+     "X"
+    ]
+   ],
+   "raw_input": "board = [[\"X\"]]",
+   "raw_output": "[[\"X\"]]"
+  }
+ ],
+ "131": [
+  {
+   "input": {
+    "s": "aab"
+   },
+   "output": [
+    [
+     "a",
+     "a",
+     "b"
+    ],
+    [
+     "aa",
+     "b"
+    ]
+   ],
+   "raw_input": "s = \"aab\"",
+   "raw_output": "[[\"a\",\"a\",\"b\"],[\"aa\",\"b\"]]"
+  },
+  {
+   "input": {
+    "s": "a"
+   },
+   "output": [
+    [
+     "a"
+    ]
+   ],
+   "raw_input": "s = \"a\"",
+   "raw_output": "[[\"a\"]]"
+  }
+ ],
+ "133": [
+  {
+   "input": {
+    "adjList": [
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "output": [
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "raw_input": "adjList = [[2,4],[1,3],[2,4],[1,3]]",
+   "raw_output": "[[2,4],[1,3],[2,4],[1,3]]"
+  },
+  {
+   "input": {
+    "adjList": [
+     []
+    ]
+   },
+   "output": [
+    []
+   ],
+   "raw_input": "adjList = [[]]",
+   "raw_output": "[[]]"
+  },
+  {
+   "input": {
+    "adjList": []
+   },
+   "output": [],
+   "raw_input": "adjList = []",
+   "raw_output": "[]"
+  }
+ ],
+ "134": [
+  {
+   "input": {
+    "gas": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cost": [
+     3,
+     4,
+     5,
+     1,
+     2
+    ]
+   },
+   "output": 3,
+   "raw_input": "gas = [1,2,3,4,5], cost = [3,4,5,1,2]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "gas": [
+     2,
+     3,
+     4
+    ],
+    "cost": [
+     3,
+     4,
+     3
+    ]
+   },
+   "output": -1,
+   "raw_input": "gas = [2,3,4], cost = [3,4,3]",
+   "raw_output": "-1"
+  }
+ ],
+ "136": [
+  {
+   "input": {
+    "nums": [
+     2,
+     2,
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "nums = [2,2,1]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "nums": [
+     4,
+     1,
+     2,
+     1,
+     2
+    ]
+   },
+   "output": 4,
+   "raw_input": "nums = [4,1,2,1,2]",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "nums": [
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "nums = [1]",
+   "raw_output": "1"
+  }
+ ],
+ "137": [
+  {
+   "input": {
+    "nums": [
+     2,
+     2,
+     3,
+     2
+    ]
+   },
+   "output": 3,
+   "raw_input": "nums = [2,2,3,2]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     99
+    ]
+   },
+   "output": 99,
+   "raw_input": "nums = [0,1,0,1,0,1,99]",
+   "raw_output": "99"
+  }
+ ],
  "139": [
   {
    "input": {
@@ -1258,6 +3660,341 @@
    "output": false,
    "raw_input": "s = \"catsandog\", wordDict = [\"cats\",\"dog\",\"sand\",\"and\",\"cat\"]",
    "raw_output": "false"
+  }
+ ],
+ "141": [
+  {
+   "input": {
+    "head": [
+     3,
+     2,
+     0,
+     -4
+    ],
+    "pos": 1
+   },
+   "output": true,
+   "raw_input": "head = [3,2,0,-4], pos = 1",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2
+    ],
+    "pos": 0
+   },
+   "output": true,
+   "raw_input": "head = [1,2], pos = 0",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "head": [
+     1
+    ],
+    "pos": -1
+   },
+   "output": false,
+   "raw_input": "head = [1], pos = -1",
+   "raw_output": "false"
+  }
+ ],
+ "142": [],
+ "143": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "output": [
+    1,
+    4,
+    2,
+    3
+   ],
+   "raw_input": "head = [1,2,3,4]",
+   "raw_output": "[1,4,2,3]"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "output": [
+    1,
+    5,
+    2,
+    4,
+    3
+   ],
+   "raw_input": "head = [1,2,3,4,5]",
+   "raw_output": "[1,5,2,4,3]"
+  }
+ ],
+ "144": [
+  {
+   "input": {
+    "root": [
+     1,
+     null,
+     2,
+     3
+    ]
+   },
+   "output": [
+    1,
+    2,
+    3
+   ],
+   "raw_input": "root = [1,null,2,3]",
+   "raw_output": "[1,2,3]"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     null,
+     8,
+     null,
+     null,
+     6,
+     7,
+     9
+    ]
+   },
+   "output": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    3,
+    8,
+    9
+   ],
+   "raw_input": "root = [1,2,3,4,5,null,8,null,null,6,7,9]",
+   "raw_output": "[1,2,4,5,6,7,3,8,9]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "root": [
+     1
+    ]
+   },
+   "output": [
+    1
+   ],
+   "raw_input": "root = [1]",
+   "raw_output": "[1]"
+  }
+ ],
+ "145": [
+  {
+   "input": {
+    "root": [
+     1,
+     null,
+     2,
+     3
+    ]
+   },
+   "output": [
+    3,
+    2,
+    1
+   ],
+   "raw_input": "root = [1,null,2,3]",
+   "raw_output": "[3,2,1]"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     null,
+     8,
+     null,
+     null,
+     6,
+     7,
+     9
+    ]
+   },
+   "output": [
+    4,
+    6,
+    7,
+    5,
+    2,
+    9,
+    8,
+    3,
+    1
+   ],
+   "raw_input": "root = [1,2,3,4,5,null,8,null,null,6,7,9]",
+   "raw_output": "[4,6,7,5,2,9,8,3,1]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "root": [
+     1
+    ]
+   },
+   "output": [
+    1
+   ],
+   "raw_input": "root = [1]",
+   "raw_output": "[1]"
+  }
+ ],
+ "146": [
+  {
+   "design": true,
+   "ops": [
+    "LRUCache",
+    "put",
+    "put",
+    "get",
+    "put",
+    "get",
+    "put",
+    "get",
+    "get",
+    "get"
+   ],
+   "args": [
+    [
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    1,
+    null,
+    -1,
+    null,
+    -1,
+    3,
+    4
+   ],
+   "raw_input": "[\"LRUCache\", \"put\", \"put\", \"get\", \"put\", \"get\", \"put\", \"get\", \"get\", \"get\"] [[2], [1, 1], [2, 2], [1], [3, 3], [2], [4, 4], [1], [3], [4]]",
+   "raw_output": "[null, null, null, 1, null, -1, null, -1, 3, 4]"
+  }
+ ],
+ "148": [
+  {
+   "input": {
+    "head": [
+     4,
+     2,
+     1,
+     3
+    ]
+   },
+   "output": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_input": "head = [4,2,1,3]",
+   "raw_output": "[1,2,3,4]"
+  },
+  {
+   "input": {
+    "head": [
+     -1,
+     5,
+     3,
+     4,
+     0
+    ]
+   },
+   "output": [
+    -1,
+    0,
+    3,
+    4,
+    5
+   ],
+   "raw_input": "head = [-1,5,3,4,0]",
+   "raw_output": "[-1,0,3,4,5]"
+  },
+  {
+   "input": {
+    "head": []
+   },
+   "output": [],
+   "raw_input": "head = []",
+   "raw_output": "[]"
   }
  ],
  "150": [
@@ -1310,6 +4047,32 @@
    "output": 22,
    "raw_input": "tokens = [\"10\",\"6\",\"9\",\"3\",\"+\",\"-11\",\"*\",\"/\",\"*\",\"17\",\"+\",\"5\",\"+\"]",
    "raw_output": "22"
+  }
+ ],
+ "151": [
+  {
+   "input": {
+    "s": "the sky is blue"
+   },
+   "output": "blue is sky the",
+   "raw_input": "s = \"the sky is blue\"",
+   "raw_output": "\"blue is sky the\""
+  },
+  {
+   "input": {
+    "s": "  hello world  "
+   },
+   "output": "world hello",
+   "raw_input": "s = \"  hello world  \"",
+   "raw_output": "\"world hello\""
+  },
+  {
+   "input": {
+    "s": "a good   example"
+   },
+   "output": "example good a",
+   "raw_input": "s = \"a good   example\"",
+   "raw_output": "\"example good a\""
   }
  ],
  "152": [
@@ -1384,6 +4147,194 @@
    "raw_output": "11"
   }
  ],
+ "155": [
+  {
+   "design": true,
+   "ops": [
+    "MinStack",
+    "push",
+    "push",
+    "push",
+    "getMin",
+    "pop",
+    "top",
+    "getMin"
+   ],
+   "args": [
+    [],
+    [
+     -2
+    ],
+    [
+     0
+    ],
+    [
+     -3
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    -3,
+    null,
+    0,
+    -2
+   ],
+   "raw_input": "[\"MinStack\",\"push\",\"push\",\"push\",\"getMin\",\"pop\",\"top\",\"getMin\"] [[],[-2],[0],[-3],[],[],[],[]]",
+   "raw_output": "[null,null,null,null,-3,null,0,-2]"
+  }
+ ],
+ "162": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   "output": 2,
+   "raw_input": "nums = [1,2,3,1]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     1,
+     3,
+     5,
+     6,
+     4
+    ]
+   },
+   "output": 5,
+   "raw_input": "nums = [1,2,1,3,5,6,4]",
+   "raw_output": "5"
+  }
+ ],
+ "167": [
+  {
+   "input": {
+    "numbers": [
+     2,
+     7,
+     11,
+     15
+    ],
+    "target": 9
+   },
+   "output": [
+    1,
+    2
+   ],
+   "raw_input": "numbers = [2,7,11,15], target = 9",
+   "raw_output": "[1,2]"
+  },
+  {
+   "input": {
+    "numbers": [
+     2,
+     3,
+     4
+    ],
+    "target": 6
+   },
+   "output": [
+    1,
+    3
+   ],
+   "raw_input": "numbers = [2,3,4], target = 6",
+   "raw_output": "[1,3]"
+  },
+  {
+   "input": {
+    "numbers": [
+     -1,
+     0
+    ],
+    "target": -1
+   },
+   "output": [
+    1,
+    2
+   ],
+   "raw_input": "numbers = [-1,0], target = -1",
+   "raw_output": "[1,2]"
+  }
+ ],
+ "189": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "k": 3
+   },
+   "output": [
+    5,
+    6,
+    7,
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_input": "nums = [1,2,3,4,5,6,7], k = 3",
+   "raw_output": "[5,6,7,1,2,3,4]"
+  },
+  {
+   "input": {
+    "nums": [
+     -1,
+     -100,
+     3,
+     99
+    ],
+    "k": 2
+   },
+   "output": [
+    3,
+    99,
+    -1,
+    -100
+   ],
+   "raw_input": "nums = [-1,-100,3,99], k = 2",
+   "raw_output": "[3,99,-1,-100]"
+  }
+ ],
+ "190": [
+  {
+   "input": {
+    "n": 43261596
+   },
+   "output": 964176192,
+   "raw_input": "n = 43261596",
+   "raw_output": "964176192"
+  },
+  {
+   "input": {
+    "n": 2147483644
+   },
+   "output": 1073741822,
+   "raw_input": "n = 2147483644",
+   "raw_output": "1073741822"
+  }
+ ],
  "191": [
   {
    "input": {
@@ -1439,7 +4390,197 @@
    "raw_output": "12"
   }
  ],
- "200": [],
+ "199": [
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3,
+     null,
+     5,
+     null,
+     4
+    ]
+   },
+   "output": [
+    1,
+    3,
+    4
+   ],
+   "raw_input": "root = [1,2,3,null,5,null,4]",
+   "raw_output": "[1,3,4]"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3,
+     4,
+     null,
+     null,
+     null,
+     5
+    ]
+   },
+   "output": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "raw_input": "root = [1,2,3,4,null,null,null,5]",
+   "raw_output": "[1,3,4,5]"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     null,
+     3
+    ]
+   },
+   "output": [
+    1,
+    3
+   ],
+   "raw_input": "root = [1,null,3]",
+   "raw_output": "[1,3]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  }
+ ],
+ "200": [
+  {
+   "input": {
+    "grid": [
+     [
+      "1",
+      "1",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    ]
+   },
+   "output": 1,
+   "raw_input": "grid = [ [\"1\",\"1\",\"1\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"1\",\"0\"],[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\"]]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "grid": [
+     [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1",
+      "1"
+     ]
+    ]
+   },
+   "output": 3,
+   "raw_input": "grid = [ [\"1\",\"1\",\"0\",\"0\",\"0\"],[\"1\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"1\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"1\",\"1\"]]",
+   "raw_output": "3"
+  }
+ ],
+ "203": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     6,
+     3,
+     4,
+     5,
+     6
+    ],
+    "val": 6
+   },
+   "output": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "raw_input": "head = [1,2,6,3,4,5,6], val = 6",
+   "raw_output": "[1,2,3,4,5]"
+  },
+  {
+   "input": {
+    "head": [],
+    "val": 1
+   },
+   "output": [],
+   "raw_input": "head = [], val = 1",
+   "raw_output": "[]"
+  },
+  {
+   "input": {
+    "head": [
+     7,
+     7,
+     7,
+     7
+    ],
+    "val": 7
+   },
+   "output": [],
+   "raw_input": "head = [7,7,7,7], val = 7",
+   "raw_output": "[]"
+  }
+ ],
  "204": [
   {
    "input": {
@@ -1464,6 +4605,79 @@
    "output": 0,
    "raw_input": "n = 1",
    "raw_output": "0"
+  }
+ ],
+ "205": [
+  {
+   "input": {
+    "s": "egg",
+    "t": "add"
+   },
+   "output": true,
+   "raw_input": "s = \"egg\", t = \"add\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "f11",
+    "t": "b23"
+   },
+   "output": false,
+   "raw_input": "s = \"f11\", t = \"b23\"",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "s": "paper",
+    "t": "title"
+   },
+   "output": true,
+   "raw_input": "s = \"paper\", t = \"title\"",
+   "raw_output": "true"
+  }
+ ],
+ "206": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "output": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "raw_input": "head = [1,2,3,4,5]",
+   "raw_output": "[5,4,3,2,1]"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2
+    ]
+   },
+   "output": [
+    2,
+    1
+   ],
+   "raw_input": "head = [1,2]",
+   "raw_output": "[2,1]"
+  },
+  {
+   "input": {
+    "head": []
+   },
+   "output": [],
+   "raw_input": "head = []",
+   "raw_output": "[]"
   }
  ],
  "207": [
@@ -1498,6 +4712,52 @@
    "output": false,
    "raw_input": "numCourses = 2, prerequisites = [[1,0],[0,1]]",
    "raw_output": "false"
+  }
+ ],
+ "208": [
+  {
+   "design": true,
+   "ops": [
+    "Trie",
+    "insert",
+    "search",
+    "search",
+    "startsWith",
+    "insert",
+    "search"
+   ],
+   "args": [
+    [],
+    [
+     "apple"
+    ],
+    [
+     "apple"
+    ],
+    [
+     "app"
+    ],
+    [
+     "app"
+    ],
+    [
+     "app"
+    ],
+    [
+     "app"
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    true,
+    false,
+    true,
+    null,
+    true
+   ],
+   "raw_input": "[\"Trie\", \"insert\", \"search\", \"search\", \"startsWith\", \"insert\", \"search\"] [[], [\"apple\"], [\"apple\"], [\"app\"], [\"app\"], [\"app\"], [\"app\"]]",
+   "raw_output": "[null, null, true, false, true, null, true]"
   }
  ],
  "209": [
@@ -1549,6 +4809,239 @@
    "raw_output": "0"
   }
  ],
+ "210": [
+  {
+   "input": {
+    "numCourses": 2,
+    "prerequisites": [
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   "output": [
+    0,
+    1
+   ],
+   "raw_input": "numCourses = 2, prerequisites = [[1,0]]",
+   "raw_output": "[0,1]"
+  },
+  {
+   "input": {
+    "numCourses": 4,
+    "prerequisites": [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   },
+   "output": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "raw_input": "numCourses = 4, prerequisites = [[1,0],[2,0],[3,1],[3,2]]",
+   "raw_output": "[0,2,1,3]"
+  },
+  {
+   "input": {
+    "numCourses": 1,
+    "prerequisites": []
+   },
+   "output": [
+    0
+   ],
+   "raw_input": "numCourses = 1, prerequisites = []",
+   "raw_output": "[0]"
+  }
+ ],
+ "211": [
+  {
+   "design": true,
+   "ops": [
+    "WordDictionary",
+    "addWord",
+    "addWord",
+    "addWord",
+    "search",
+    "search",
+    "search",
+    "search"
+   ],
+   "args": [
+    [],
+    [
+     "bad"
+    ],
+    [
+     "dad"
+    ],
+    [
+     "mad"
+    ],
+    [
+     "pad"
+    ],
+    [
+     "bad"
+    ],
+    [
+     ".ad"
+    ],
+    [
+     "b.."
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    false,
+    true,
+    true,
+    true
+   ],
+   "raw_input": "[\"WordDictionary\",\"addWord\",\"addWord\",\"addWord\",\"search\",\"search\",\"search\",\"search\"] [[],[\"bad\"],[\"dad\"],[\"mad\"],[\"pad\"],[\"bad\"],[\".ad\"],[\"b..\"]]",
+   "raw_output": "[null,null,null,null,false,true,true,true]"
+  }
+ ],
+ "212": [
+  {
+   "input": {
+    "board": [
+     [
+      "o",
+      "a",
+      "a",
+      "n"
+     ],
+     [
+      "e",
+      "t",
+      "a",
+      "e"
+     ],
+     [
+      "i",
+      "h",
+      "k",
+      "r"
+     ],
+     [
+      "i",
+      "f",
+      "l",
+      "v"
+     ]
+    ],
+    "words": [
+     "oath",
+     "pea",
+     "eat",
+     "rain"
+    ]
+   },
+   "output": [
+    "eat",
+    "oath"
+   ],
+   "raw_input": "board = [[\"o\",\"a\",\"a\",\"n\"],[\"e\",\"t\",\"a\",\"e\"],[\"i\",\"h\",\"k\",\"r\"],[\"i\",\"f\",\"l\",\"v\"]], words = [\"oath\",\"pea\",\"eat\",\"rain\"]",
+   "raw_output": "[\"eat\",\"oath\"]"
+  },
+  {
+   "input": {
+    "board": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "c",
+      "d"
+     ]
+    ],
+    "words": [
+     "abcb"
+    ]
+   },
+   "output": [],
+   "raw_input": "board = [[\"a\",\"b\"],[\"c\",\"d\"]], words = [\"abcb\"]",
+   "raw_output": "[]"
+  }
+ ],
+ "213": [
+  {
+   "input": {
+    "nums": [
+     2,
+     3,
+     2
+    ]
+   },
+   "output": 3,
+   "raw_input": "nums = [2,3,2]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   "output": 4,
+   "raw_input": "nums = [1,2,3,1]",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": 3,
+   "raw_input": "nums = [1,2,3]",
+   "raw_output": "3"
+  }
+ ],
+ "214": [
+  {
+   "input": {
+    "s": "aacecaaa"
+   },
+   "output": "aaacecaaa",
+   "raw_input": "s = \"aacecaaa\"",
+   "raw_output": "\"aaacecaaa\""
+  },
+  {
+   "input": {
+    "s": "abcd"
+   },
+   "output": "dcbabcd",
+   "raw_input": "s = \"abcd\"",
+   "raw_output": "\"dcbabcd\""
+  }
+ ],
  "215": [
   {
    "input": {
@@ -1584,6 +5077,57 @@
    "output": 4,
    "raw_input": "nums = [3,2,3,1,2,4,5,5,6], k = 4",
    "raw_output": "4"
+  }
+ ],
+ "216": [
+  {
+   "input": {
+    "k": 3,
+    "n": 7
+   },
+   "output": [
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   "raw_input": "k = 3, n = 7",
+   "raw_output": "[[1,2,4]]"
+  },
+  {
+   "input": {
+    "k": 3,
+    "n": 9
+   },
+   "output": [
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "raw_input": "k = 3, n = 9",
+   "raw_output": "[[1,2,6],[1,3,5],[2,3,4]]"
+  },
+  {
+   "input": {
+    "k": 4,
+    "n": 1
+   },
+   "output": [],
+   "raw_input": "k = 4, n = 1",
+   "raw_output": "[]"
   }
  ],
  "217": [
@@ -1631,6 +5175,305 @@
    "output": true,
    "raw_input": "nums = [1,1,1,3,3,4,3,2,4,2]",
    "raw_output": "true"
+  }
+ ],
+ "225": [
+  {
+   "design": true,
+   "ops": [
+    "MyStack",
+    "push",
+    "push",
+    "top",
+    "pop",
+    "empty"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [],
+    [],
+    []
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    2,
+    2,
+    false
+   ],
+   "raw_input": "[\"MyStack\", \"push\", \"push\", \"top\", \"pop\", \"empty\"] [[], [1], [2], [], [], []]",
+   "raw_output": "[null, null, null, 2, 2, false]"
+  }
+ ],
+ "226": [
+  {
+   "input": {
+    "root": [
+     4,
+     2,
+     7,
+     1,
+     3,
+     6,
+     9
+    ]
+   },
+   "output": [
+    4,
+    7,
+    2,
+    9,
+    6,
+    3,
+    1
+   ],
+   "raw_input": "root = [4,2,7,1,3,6,9]",
+   "raw_output": "[4,7,2,9,6,3,1]"
+  },
+  {
+   "input": {
+    "root": [
+     2,
+     1,
+     3
+    ]
+   },
+   "output": [
+    2,
+    3,
+    1
+   ],
+   "raw_input": "root = [2,1,3]",
+   "raw_output": "[2,3,1]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  }
+ ],
+ "230": [
+  {
+   "input": {
+    "root": [
+     3,
+     1,
+     4,
+     null,
+     2
+    ],
+    "k": 1
+   },
+   "output": 1,
+   "raw_input": "root = [3,1,4,null,2], k = 1",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "root": [
+     5,
+     3,
+     6,
+     2,
+     4,
+     null,
+     null,
+     1
+    ],
+    "k": 3
+   },
+   "output": 3,
+   "raw_input": "root = [5,3,6,2,4,null,null,1], k = 3",
+   "raw_output": "3"
+  }
+ ],
+ "232": [
+  {
+   "design": true,
+   "ops": [
+    "MyQueue",
+    "push",
+    "push",
+    "peek",
+    "pop",
+    "empty"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [],
+    [],
+    []
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    1,
+    1,
+    false
+   ],
+   "raw_input": "[\"MyQueue\", \"push\", \"push\", \"peek\", \"pop\", \"empty\"] [[], [1], [2], [], [], []]",
+   "raw_output": "[null, null, null, 1, 1, false]"
+  }
+ ],
+ "234": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   "output": true,
+   "raw_input": "head = [1,2,2,1]",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2
+    ]
+   },
+   "output": false,
+   "raw_input": "head = [1,2]",
+   "raw_output": "false"
+  }
+ ],
+ "235": [
+  {
+   "input": {
+    "root": [
+     6,
+     2,
+     8,
+     0,
+     4,
+     7,
+     9,
+     null,
+     null,
+     3,
+     5
+    ],
+    "p": 2,
+    "q": 8
+   },
+   "output": 6,
+   "raw_input": "root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 8",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "root": [
+     6,
+     2,
+     8,
+     0,
+     4,
+     7,
+     9,
+     null,
+     null,
+     3,
+     5
+    ],
+    "p": 2,
+    "q": 4
+   },
+   "output": 2,
+   "raw_input": "root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 4",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "root": [
+     2,
+     1
+    ],
+    "p": 2,
+    "q": 1
+   },
+   "output": 2,
+   "raw_input": "root = [2,1], p = 2, q = 1",
+   "raw_output": "2"
+  }
+ ],
+ "236": [
+  {
+   "input": {
+    "root": [
+     3,
+     5,
+     1,
+     6,
+     2,
+     0,
+     8,
+     null,
+     null,
+     7,
+     4
+    ],
+    "p": 5,
+    "q": 1
+   },
+   "output": 3,
+   "raw_input": "root = [3,5,1,6,2,0,8,null,null,7,4], p = 5, q = 1",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "root": [
+     3,
+     5,
+     1,
+     6,
+     2,
+     0,
+     8,
+     null,
+     null,
+     7,
+     4
+    ],
+    "p": 5,
+    "q": 4
+   },
+   "output": 5,
+   "raw_input": "root = [3,5,1,6,2,0,8,null,null,7,4], p = 5, q = 4",
+   "raw_output": "5"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2
+    ],
+    "p": 1,
+    "q": 2
+   },
+   "output": 1,
+   "raw_input": "root = [1,2], p = 1, q = 2",
+   "raw_output": "1"
   }
  ],
  "238": [
@@ -1776,6 +5619,72 @@
    "raw_output": "8"
   }
  ],
+ "274": [
+  {
+   "input": {
+    "citations": [
+     3,
+     0,
+     6,
+     1,
+     5
+    ]
+   },
+   "output": 3,
+   "raw_input": "citations = [3,0,6,1,5]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "citations": [
+     1,
+     3,
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "citations = [1,3,1]",
+   "raw_output": "1"
+  }
+ ],
+ "278": [
+  {
+   "input": {
+    "n": 5,
+    "bad": 4
+   },
+   "output": 4,
+   "raw_input": "n = 5, bad = 4",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "n": 1,
+    "bad": 1
+   },
+   "output": 1,
+   "raw_input": "n = 1, bad = 1",
+   "raw_output": "1"
+  }
+ ],
+ "279": [
+  {
+   "input": {
+    "n": 12
+   },
+   "output": 3,
+   "raw_input": "n = 12",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "n": 13
+   },
+   "output": 2,
+   "raw_input": "n = 13",
+   "raw_output": "2"
+  }
+ ],
  "283": [
   {
    "input": {
@@ -1854,6 +5763,77 @@
    "raw_output": "3"
   }
  ],
+ "295": [
+  {
+   "design": true,
+   "ops": [
+    "MedianFinder",
+    "addNum",
+    "addNum",
+    "findMedian",
+    "addNum",
+    "findMedian"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [],
+    [
+     3
+    ],
+    []
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    1.5,
+    null,
+    2.0
+   ],
+   "raw_input": "[\"MedianFinder\", \"addNum\", \"addNum\", \"findMedian\", \"addNum\", \"findMedian\"] [[], [1], [2], [], [3], []]",
+   "raw_output": "[null, null, null, 1.5, null, 2.0]"
+  }
+ ],
+ "297": [
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3,
+     null,
+     null,
+     4,
+     5
+    ]
+   },
+   "output": [
+    1,
+    2,
+    3,
+    null,
+    null,
+    4,
+    5
+   ],
+   "raw_input": "root = [1,2,3,null,null,4,5]",
+   "raw_output": "[1,2,3,null,null,4,5]"
+  },
+  {
+   "input": {
+    "root": []
+   },
+   "output": [],
+   "raw_input": "root = []",
+   "raw_output": "[]"
+  }
+ ],
  "300": [
   {
    "input": {
@@ -1902,6 +5882,124 @@
    "output": 1,
    "raw_input": "nums = [7,7,7,7,7,7,7]",
    "raw_output": "1"
+  }
+ ],
+ "304": [
+  {
+   "design": true,
+   "ops": [
+    "NumMatrix",
+    "sumRegion",
+    "sumRegion",
+    "sumRegion"
+   ],
+   "args": [
+    [
+     [
+      [
+       3,
+       0,
+       1,
+       4,
+       2
+      ],
+      [
+       5,
+       6,
+       3,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       1,
+       5
+      ],
+      [
+       4,
+       1,
+       0,
+       1,
+       7
+      ],
+      [
+       1,
+       0,
+       3,
+       0,
+       5
+      ]
+     ]
+    ],
+    [
+     2,
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     2,
+     2,
+     4
+    ]
+   ],
+   "output": [
+    null,
+    8,
+    11,
+    12
+   ],
+   "raw_input": "[\"NumMatrix\", \"sumRegion\", \"sumRegion\", \"sumRegion\"] [[[[3, 0, 1, 4, 2], [5, 6, 3, 2, 1], [1, 2, 0, 1, 5], [4, 1, 0, 1, 7], [1, 0, 3, 0, 5]]], [2, 1, 4, 3], [1, 1, 2, 2], [1, 2, 2, 4]]",
+   "raw_output": "[null, 8, 11, 12]"
+  }
+ ],
+ "307": [
+  {
+   "design": true,
+   "ops": [
+    "NumArray",
+    "sumRange",
+    "update",
+    "sumRange"
+   ],
+   "args": [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "output": [
+    null,
+    9,
+    null,
+    8
+   ],
+   "raw_input": "[\"NumArray\", \"sumRange\", \"update\", \"sumRange\"] [[[1, 3, 5]], [0, 2], [1, 2], [0, 2]]",
+   "raw_output": "[null, 9, null, 8]"
   }
  ],
  "309": [
@@ -1956,6 +6054,52 @@
    "raw_output": "10"
   }
  ],
+ "315": [
+  {
+   "input": {
+    "nums": [
+     5,
+     2,
+     6,
+     1
+    ]
+   },
+   "output": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "raw_input": "nums = [5,2,6,1]",
+   "raw_output": "[2,1,1,0]"
+  },
+  {
+   "input": {
+    "nums": [
+     -1
+    ]
+   },
+   "output": [
+    0
+   ],
+   "raw_input": "nums = [-1]",
+   "raw_output": "[0]"
+  },
+  {
+   "input": {
+    "nums": [
+     -1,
+     -1
+    ]
+   },
+   "output": [
+    0,
+    0
+   ],
+   "raw_input": "nums = [-1,-1]",
+   "raw_output": "[0,0]"
+  }
+ ],
  "322": [
   {
    "input": {
@@ -1991,6 +6135,68 @@
    "output": 0,
    "raw_input": "coins = [1], amount = 0",
    "raw_output": "0"
+  }
+ ],
+ "329": [
+  {
+   "input": {
+    "matrix": [
+     [
+      9,
+      9,
+      4
+     ],
+     [
+      6,
+      6,
+      8
+     ],
+     [
+      2,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": 4,
+   "raw_input": "matrix = [[9,9,4],[6,6,8],[2,1,1]]",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      3,
+      4,
+      5
+     ],
+     [
+      3,
+      2,
+      6
+     ],
+     [
+      2,
+      2,
+      1
+     ]
+    ]
+   },
+   "output": 4,
+   "raw_input": "matrix = [[3,4,5],[3,2,6],[2,2,1]]",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      1
+     ]
+    ]
+   },
+   "output": 1,
+   "raw_input": "matrix = [[1]]",
+   "raw_output": "1"
   }
  ],
  "332": [
@@ -2060,6 +6266,40 @@
    ],
    "raw_input": "tickets = [[\"JFK\",\"SFO\"],[\"JFK\",\"ATL\"],[\"SFO\",\"ATL\"],[\"ATL\",\"JFK\"],[\"ATL\",\"SFO\"]]",
    "raw_output": "[\"JFK\",\"ATL\",\"JFK\",\"SFO\",\"ATL\",\"SFO\"]"
+  }
+ ],
+ "337": [
+  {
+   "input": {
+    "root": [
+     3,
+     2,
+     3,
+     null,
+     3,
+     null,
+     1
+    ]
+   },
+   "output": 7,
+   "raw_input": "root = [3,2,3,null,3,null,1]",
+   "raw_output": "7"
+  },
+  {
+   "input": {
+    "root": [
+     3,
+     4,
+     5,
+     1,
+     3,
+     null,
+     1
+    ]
+   },
+   "output": 9,
+   "raw_input": "root = [3,4,5,1,3,null,1]",
+   "raw_output": "9"
   }
  ],
  "338": [
@@ -2148,6 +6388,440 @@
    "raw_output": "[1,2]"
   }
  ],
+ "354": [
+  {
+   "input": {
+    "envelopes": [
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "output": 3,
+   "raw_input": "envelopes = [[5,4],[6,4],[6,7],[2,3]]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "envelopes": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "output": 1,
+   "raw_input": "envelopes = [[1,1],[1,1],[1,1]]",
+   "raw_output": "1"
+  }
+ ],
+ "371": [
+  {
+   "input": {
+    "a": 1,
+    "b": 2
+   },
+   "output": 3,
+   "raw_input": "a = 1, b = 2",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "a": 2,
+    "b": 3
+   },
+   "output": 5,
+   "raw_input": "a = 2, b = 3",
+   "raw_output": "5"
+  }
+ ],
+ "372": [
+  {
+   "input": {
+    "a": 2,
+    "b": [
+     3
+    ]
+   },
+   "output": 8,
+   "raw_input": "a = 2, b = [3]",
+   "raw_output": "8"
+  },
+  {
+   "input": {
+    "a": 2,
+    "b": [
+     1,
+     0
+    ]
+   },
+   "output": 1024,
+   "raw_input": "a = 2, b = [1,0]",
+   "raw_output": "1024"
+  },
+  {
+   "input": {
+    "a": 1,
+    "b": [
+     4,
+     3,
+     3,
+     8,
+     5,
+     2
+    ]
+   },
+   "output": 1,
+   "raw_input": "a = 1, b = [4,3,3,8,5,2]",
+   "raw_output": "1"
+  }
+ ],
+ "374": [
+  {
+   "input": {
+    "n": 10,
+    "pick": 6
+   },
+   "output": 6,
+   "raw_input": "n = 10, pick = 6",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "n": 1,
+    "pick": 1
+   },
+   "output": 1,
+   "raw_input": "n = 1, pick = 1",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "n": 2,
+    "pick": 1
+   },
+   "output": 1,
+   "raw_input": "n = 2, pick = 1",
+   "raw_output": "1"
+  }
+ ],
+ "377": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ],
+    "target": 4
+   },
+   "output": 7,
+   "raw_input": "nums = [1,2,3], target = 4",
+   "raw_output": "7"
+  },
+  {
+   "input": {
+    "nums": [
+     9
+    ],
+    "target": 3
+   },
+   "output": 0,
+   "raw_input": "nums = [9], target = 3",
+   "raw_output": "0"
+  }
+ ],
+ "378": [
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      5,
+      9
+     ],
+     [
+      10,
+      11,
+      13
+     ],
+     [
+      12,
+      13,
+      15
+     ]
+    ],
+    "k": 8
+   },
+   "output": 13,
+   "raw_input": "matrix = [[1,5,9],[10,11,13],[12,13,15]], k = 8",
+   "raw_output": "13"
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      -5
+     ]
+    ],
+    "k": 1
+   },
+   "output": -5,
+   "raw_input": "matrix = [[-5]], k = 1",
+   "raw_output": "-5"
+  }
+ ],
+ "380": [
+  {
+   "design": true,
+   "ops": [
+    "RandomizedSet",
+    "insert",
+    "remove",
+    "insert",
+    "getRandom",
+    "remove",
+    "insert",
+    "getRandom"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    []
+   ],
+   "output": [
+    null,
+    true,
+    false,
+    true,
+    2,
+    true,
+    false,
+    2
+   ],
+   "raw_input": "[\"RandomizedSet\", \"insert\", \"remove\", \"insert\", \"getRandom\", \"remove\", \"insert\", \"getRandom\"] [[], [1], [2], [2], [], [1], [2], []]",
+   "raw_output": "[null, true, false, true, 2, true, false, 2]"
+  }
+ ],
+ "382": [
+  {
+   "design": true,
+   "ops": [
+    "Solution",
+    "getRandom",
+    "getRandom",
+    "getRandom",
+    "getRandom",
+    "getRandom"
+   ],
+   "args": [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "output": [
+    null,
+    1,
+    3,
+    2,
+    2,
+    3
+   ],
+   "raw_input": "[\"Solution\", \"getRandom\", \"getRandom\", \"getRandom\", \"getRandom\", \"getRandom\"] [[[1, 2, 3]], [], [], [], [], []]",
+   "raw_output": "[null, 1, 3, 2, 2, 3]"
+  }
+ ],
+ "383": [
+  {
+   "input": {
+    "ransomNote": "a",
+    "magazine": "b"
+   },
+   "output": false,
+   "raw_input": "ransomNote = \"a\", magazine = \"b\"",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "ransomNote": "aa",
+    "magazine": "ab"
+   },
+   "output": false,
+   "raw_input": "ransomNote = \"aa\", magazine = \"ab\"",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "ransomNote": "aa",
+    "magazine": "aab"
+   },
+   "output": true,
+   "raw_input": "ransomNote = \"aa\", magazine = \"aab\"",
+   "raw_output": "true"
+  }
+ ],
+ "392": [
+  {
+   "input": {
+    "s": "abc",
+    "t": "ahbgdc"
+   },
+   "output": true,
+   "raw_input": "s = \"abc\", t = \"ahbgdc\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "axc",
+    "t": "ahbgdc"
+   },
+   "output": false,
+   "raw_input": "s = \"axc\", t = \"ahbgdc\"",
+   "raw_output": "false"
+  }
+ ],
+ "394": [
+  {
+   "input": {
+    "s": "3[a]2[bc]"
+   },
+   "output": "aaabcbc",
+   "raw_input": "s = \"3[a]2[bc]\"",
+   "raw_output": "\"aaabcbc\""
+  },
+  {
+   "input": {
+    "s": "3[a2[c]]"
+   },
+   "output": "accaccacc",
+   "raw_input": "s = \"3[a2[c]]\"",
+   "raw_output": "\"accaccacc\""
+  },
+  {
+   "input": {
+    "s": "2[abc]3[cd]ef"
+   },
+   "output": "abcabccdcdcdef",
+   "raw_input": "s = \"2[abc]3[cd]ef\"",
+   "raw_output": "\"abcabccdcdcdef\""
+  }
+ ],
+ "398": [
+  {
+   "design": true,
+   "ops": [
+    "Solution",
+    "pick",
+    "pick",
+    "pick"
+   ],
+   "args": [
+    [
+     [
+      1,
+      2,
+      3,
+      3,
+      3
+     ]
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ]
+   ],
+   "output": [
+    null,
+    4,
+    0,
+    2
+   ],
+   "raw_input": "[\"Solution\", \"pick\", \"pick\", \"pick\"] [[[1, 2, 3, 3, 3]], [3], [1], [3]]",
+   "raw_output": "[null, 4, 0, 2]"
+  }
+ ],
+ "410": [
+  {
+   "input": {
+    "nums": [
+     7,
+     2,
+     5,
+     10,
+     8
+    ],
+    "k": 2
+   },
+   "output": 18,
+   "raw_input": "nums = [7,2,5,10,8], k = 2",
+   "raw_output": "18"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "k": 2
+   },
+   "output": 9,
+   "raw_input": "nums = [1,2,3,4,5], k = 2",
+   "raw_output": "9"
+  }
+ ],
  "416": [
   {
    "input": {
@@ -2176,6 +6850,98 @@
    "raw_output": "false"
   }
  ],
+ "417": [
+  {
+   "input": {
+    "heights": [
+     [
+      1,
+      2,
+      2,
+      3,
+      5
+     ],
+     [
+      3,
+      2,
+      3,
+      4,
+      4
+     ],
+     [
+      2,
+      4,
+      5,
+      3,
+      1
+     ],
+     [
+      6,
+      7,
+      1,
+      4,
+      5
+     ],
+     [
+      5,
+      1,
+      1,
+      2,
+      4
+     ]
+    ]
+   },
+   "output": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "raw_input": "heights = [[1,2,2,3,5],[3,2,3,4,4],[2,4,5,3,1],[6,7,1,4,5],[5,1,1,2,4]]",
+   "raw_output": "[[0,4],[1,3],[1,4],[2,2],[3,0],[3,1],[4,0]]"
+  },
+  {
+   "input": {
+    "heights": [
+     [
+      1
+     ]
+    ]
+   },
+   "output": [
+    [
+     0,
+     0
+    ]
+   ],
+   "raw_input": "heights = [[1]]",
+   "raw_output": "[[0,0]]"
+  }
+ ],
  "424": [
   {
    "input": {
@@ -2194,6 +6960,518 @@
    "output": 4,
    "raw_input": "s = \"AABABBA\", k = 1",
    "raw_output": "4"
+  }
+ ],
+ "435": [
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "output": 1,
+   "raw_input": "intervals = [[1,2],[2,3],[3,4],[1,3]]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "output": 2,
+   "raw_input": "intervals = [[1,2],[1,2],[1,2]]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "output": 0,
+   "raw_input": "intervals = [[1,2],[2,3]]",
+   "raw_output": "0"
+  }
+ ],
+ "438": [
+  {
+   "input": {
+    "s": "cbaebabacd",
+    "p": "abc"
+   },
+   "output": [
+    0,
+    6
+   ],
+   "raw_input": "s = \"cbaebabacd\", p = \"abc\"",
+   "raw_output": "[0,6]"
+  },
+  {
+   "input": {
+    "s": "abab",
+    "p": "ab"
+   },
+   "output": [
+    0,
+    1,
+    2
+   ],
+   "raw_input": "s = \"abab\", p = \"ab\"",
+   "raw_output": "[0,1,2]"
+  }
+ ],
+ "450": [
+  {
+   "input": {
+    "root": [
+     5,
+     3,
+     6,
+     2,
+     4,
+     null,
+     7
+    ],
+    "key": 3
+   },
+   "output": [
+    5,
+    4,
+    6,
+    2,
+    null,
+    null,
+    7
+   ],
+   "raw_input": "root = [5,3,6,2,4,null,7], key = 3",
+   "raw_output": "[5,4,6,2,null,null,7]"
+  },
+  {
+   "input": {
+    "root": [
+     5,
+     3,
+     6,
+     2,
+     4,
+     null,
+     7
+    ],
+    "key": 0
+   },
+   "output": [
+    5,
+    3,
+    6,
+    2,
+    4,
+    null,
+    7
+   ],
+   "raw_input": "root = [5,3,6,2,4,null,7], key = 0",
+   "raw_output": "[5,3,6,2,4,null,7]"
+  },
+  {
+   "input": {
+    "root": [],
+    "key": 0
+   },
+   "output": [],
+   "raw_input": "root = [], key = 0",
+   "raw_output": "[]"
+  }
+ ],
+ "451": [
+  {
+   "input": {
+    "s": "tree"
+   },
+   "output": "eert",
+   "raw_input": "s = \"tree\"",
+   "raw_output": "\"eert\""
+  },
+  {
+   "input": {
+    "s": "cccaaa"
+   },
+   "output": "aaaccc",
+   "raw_input": "s = \"cccaaa\"",
+   "raw_output": "\"aaaccc\""
+  },
+  {
+   "input": {
+    "s": "Aabb"
+   },
+   "output": "bbAa",
+   "raw_input": "s = \"Aabb\"",
+   "raw_output": "\"bbAa\""
+  }
+ ],
+ "452": [
+  {
+   "input": {
+    "points": [
+     [
+      10,
+      16
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      7,
+      12
+     ]
+    ]
+   },
+   "output": 2,
+   "raw_input": "points = [[10,16],[2,8],[1,6],[7,12]]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "points": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ]
+   },
+   "output": 4,
+   "raw_input": "points = [[1,2],[3,4],[5,6],[7,8]]",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "points": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "output": 2,
+   "raw_input": "points = [[1,2],[2,3],[3,4],[4,5]]",
+   "raw_output": "2"
+  }
+ ],
+ "455": [
+  {
+   "input": {
+    "g": [
+     1,
+     2,
+     3
+    ],
+    "s": [
+     1,
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "g = [1,2,3], s = [1,1]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "g": [
+     1,
+     2
+    ],
+    "s": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": 2,
+   "raw_input": "g = [1,2], s = [1,2,3]",
+   "raw_output": "2"
+  }
+ ],
+ "459": [
+  {
+   "input": {
+    "s": "abab"
+   },
+   "output": true,
+   "raw_input": "s = \"abab\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "aba"
+   },
+   "output": false,
+   "raw_input": "s = \"aba\"",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "s": "abcabcabcabc"
+   },
+   "output": true,
+   "raw_input": "s = \"abcabcabcabc\"",
+   "raw_output": "true"
+  }
+ ],
+ "460": [
+  {
+   "design": true,
+   "ops": [
+    "LFUCache",
+    "put",
+    "put",
+    "get",
+    "put",
+    "get",
+    "get",
+    "put",
+    "get",
+    "get",
+    "get"
+   ],
+   "args": [
+    [
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    1,
+    null,
+    -1,
+    3,
+    null,
+    -1,
+    3,
+    4
+   ],
+   "raw_input": "[\"LFUCache\", \"put\", \"put\", \"get\", \"put\", \"get\", \"get\", \"put\", \"get\", \"get\", \"get\"] [[2], [1, 1], [2, 2], [1], [3, 3], [2], [3], [4, 4], [1], [3], [4]]",
+   "raw_output": "[null, null, null, 1, null, -1, 3, null, -1, 3, 4]"
+  }
+ ],
+ "474": [
+  {
+   "input": {
+    "strs": [
+     "10",
+     "0001",
+     "111001",
+     "1",
+     "0"
+    ],
+    "m": 5,
+    "n": 3
+   },
+   "output": 4,
+   "raw_input": "strs = [\"10\",\"0001\",\"111001\",\"1\",\"0\"], m = 5, n = 3",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "strs": [
+     "10",
+     "0",
+     "1"
+    ],
+    "m": 1,
+    "n": 1
+   },
+   "output": 2,
+   "raw_input": "strs = [\"10\",\"0\",\"1\"], m = 1, n = 1",
+   "raw_output": "2"
+  }
+ ],
+ "494": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "target": 3
+   },
+   "output": 5,
+   "raw_input": "nums = [1,1,1,1,1], target = 3",
+   "raw_output": "5"
+  },
+  {
+   "input": {
+    "nums": [
+     1
+    ],
+    "target": 1
+   },
+   "output": 1,
+   "raw_input": "nums = [1], target = 1",
+   "raw_output": "1"
+  }
+ ],
+ "503": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     1
+    ]
+   },
+   "output": [
+    2,
+    -1,
+    2
+   ],
+   "raw_input": "nums = [1,2,1]",
+   "raw_output": "[2,-1,2]"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3,
+     4,
+     3
+    ]
+   },
+   "output": [
+    2,
+    3,
+    4,
+    -1,
+    4
+   ],
+   "raw_input": "nums = [1,2,3,4,3]",
+   "raw_output": "[2,3,4,-1,4]"
+  }
+ ],
+ "509": [
+  {
+   "input": {
+    "n": 2
+   },
+   "output": 1,
+   "raw_input": "n = 2",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "n": 3
+   },
+   "output": 2,
+   "raw_input": "n = 3",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "n": 4
+   },
+   "output": 3,
+   "raw_input": "n = 4",
+   "raw_output": "3"
   }
  ],
  "518": [
@@ -2233,6 +7511,265 @@
    "raw_output": "1"
   }
  ],
+ "525": [
+  {
+   "input": {
+    "nums": [
+     0,
+     1
+    ]
+   },
+   "output": 2,
+   "raw_input": "nums = [0,1]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     1,
+     0
+    ]
+   },
+   "output": 2,
+   "raw_input": "nums = [0,1,0]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "output": 6,
+   "raw_input": "nums = [0,1,1,1,1,1,0,0,0]",
+   "raw_output": "6"
+  }
+ ],
+ "528": [
+  {
+   "design": true,
+   "ops": [
+    "Solution",
+    "pickIndex"
+   ],
+   "args": [
+    [
+     [
+      1
+     ]
+    ],
+    []
+   ],
+   "output": [
+    null,
+    0
+   ],
+   "raw_input": "[\"Solution\",\"pickIndex\"] [[[1]],[]]",
+   "raw_output": "[null,0]"
+  },
+  {
+   "design": true,
+   "ops": [
+    "Solution",
+    "pickIndex",
+    "pickIndex",
+    "pickIndex",
+    "pickIndex",
+    "pickIndex"
+   ],
+   "args": [
+    [
+     [
+      1,
+      3
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "output": [
+    null,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "raw_input": "[\"Solution\",\"pickIndex\",\"pickIndex\",\"pickIndex\",\"pickIndex\",\"pickIndex\"] [[[1,3]],[],[],[],[],[]]",
+   "raw_output": "[null,1,1,1,1,0]"
+  }
+ ],
+ "542": [
+  {
+   "input": {
+    "mat": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "output": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "raw_input": "mat = [[0,0,0],[0,1,0],[0,0,0]]",
+   "raw_output": "[[0,0,0],[0,1,0],[0,0,0]]"
+  },
+  {
+   "input": {
+    "mat": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     2,
+     1
+    ]
+   ],
+   "raw_input": "mat = [[0,0,0],[0,1,0],[1,1,1]]",
+   "raw_output": "[[0,0,0],[0,1,0],[1,2,1]]"
+  }
+ ],
+ "543": [
+  {
+   "input": {
+    "root": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "output": 3,
+   "raw_input": "root = [1,2,3,4,5]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "root": [
+     1,
+     2
+    ]
+   },
+   "output": 1,
+   "raw_input": "root = [1,2]",
+   "raw_output": "1"
+  }
+ ],
+ "547": [
+  {
+   "input": {
+    "isConnected": [
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "output": 2,
+   "raw_input": "isConnected = [[1,1,0],[1,1,0],[0,0,1]]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "isConnected": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "output": 3,
+   "raw_input": "isConnected = [[1,0,0],[0,1,0],[0,0,1]]",
+   "raw_output": "3"
+  }
+ ],
  "560": [
   {
    "input": {
@@ -2259,6 +7796,96 @@
    "output": 2,
    "raw_input": "nums = [1,2,3], k = 3",
    "raw_output": "2"
+  }
+ ],
+ "621": [
+  {
+   "input": {
+    "tasks": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "n": 2
+   },
+   "output": 8,
+   "raw_input": "tasks = [\"A\",\"A\",\"A\",\"B\",\"B\",\"B\"], n = 2",
+   "raw_output": "8"
+  },
+  {
+   "input": {
+    "tasks": [
+     "A",
+     "C",
+     "A",
+     "B",
+     "D",
+     "B"
+    ],
+    "n": 1
+   },
+   "output": 6,
+   "raw_input": "tasks = [\"A\",\"C\",\"A\",\"B\",\"D\",\"B\"], n = 1",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "tasks": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "n": 3
+   },
+   "output": 10,
+   "raw_input": "tasks = [\"A\",\"A\",\"A\", \"B\",\"B\",\"B\"], n = 3",
+   "raw_output": "10"
+  }
+ ],
+ "637": [
+  {
+   "input": {
+    "root": [
+     3,
+     9,
+     20,
+     null,
+     null,
+     15,
+     7
+    ]
+   },
+   "output": [
+    3.0,
+    14.5,
+    11.0
+   ],
+   "raw_input": "root = [3,9,20,null,null,15,7]",
+   "raw_output": "[3.00000,14.50000,11.00000]"
+  },
+  {
+   "input": {
+    "root": [
+     3,
+     9,
+     20,
+     15,
+     7
+    ]
+   },
+   "output": [
+    3.0,
+    14.5,
+    11.0
+   ],
+   "raw_input": "root = [3,9,20,15,7]",
+   "raw_output": "[3.00000,14.50000,11.00000]"
   }
  ],
  "643": [
@@ -2288,6 +7915,551 @@
    "output": 5.0,
    "raw_input": "nums = [5], k = 1",
    "raw_output": "5.00000"
+  }
+ ],
+ "647": [
+  {
+   "input": {
+    "s": "abc"
+   },
+   "output": 3,
+   "raw_input": "s = \"abc\"",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "s": "aaa"
+   },
+   "output": 6,
+   "raw_input": "s = \"aaa\"",
+   "raw_output": "6"
+  }
+ ],
+ "673": [
+  {
+   "input": {
+    "nums": [
+     1,
+     3,
+     5,
+     4,
+     7
+    ]
+   },
+   "output": 2,
+   "raw_input": "nums = [1,3,5,4,7]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "output": 5,
+   "raw_input": "nums = [2,2,2,2,2]",
+   "raw_output": "5"
+  }
+ ],
+ "678": [
+  {
+   "input": {
+    "s": "()"
+   },
+   "output": true,
+   "raw_input": "s = \"()\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "(*)"
+   },
+   "output": true,
+   "raw_input": "s = \"(*)\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "(*))"
+   },
+   "output": true,
+   "raw_input": "s = \"(*))\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "("
+   },
+   "output": false,
+   "raw_input": "s = \"(\"",
+   "raw_output": "false"
+  }
+ ],
+ "680": [
+  {
+   "input": {
+    "s": "aba"
+   },
+   "output": true,
+   "raw_input": "s = \"aba\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "abca"
+   },
+   "output": true,
+   "raw_input": "s = \"abca\"",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "s": "abc"
+   },
+   "output": false,
+   "raw_input": "s = \"abc\"",
+   "raw_output": "false"
+  }
+ ],
+ "684": [
+  {
+   "input": {
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "output": [
+    2,
+    3
+   ],
+   "raw_input": "edges = [[1,2],[1,3],[2,3]]",
+   "raw_output": "[2,3]"
+  },
+  {
+   "input": {
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ]
+   },
+   "output": [
+    1,
+    4
+   ],
+   "raw_input": "edges = [[1,2],[2,3],[3,4],[1,4],[1,5]]",
+   "raw_output": "[1,4]"
+  }
+ ],
+ "686": [
+  {
+   "input": {
+    "a": "abcd",
+    "b": "cdabcdab"
+   },
+   "output": 3,
+   "raw_input": "a = \"abcd\", b = \"cdabcdab\"",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "a": "a",
+    "b": "aa"
+   },
+   "output": 2,
+   "raw_input": "a = \"a\", b = \"aa\"",
+   "raw_output": "2"
+  }
+ ],
+ "695": [
+  {
+   "input": {
+    "grid": [
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "output": 6,
+   "raw_input": "grid = [[0,0,1,0,0,0,0,1,0,0,0,0,0],[0,0,0,0,0,0,0,1,1,1,0,0,0],[0,1,1,0,1,0,0,0,0,0,0,0,0],[0,1,0,0,1,1,0,0,1,0,1,0,0],[0,1,0,0,1,1,0,0,1,1,1,0,0],[0,0,0,0,0,0,0,0,0,0,1,0,0],[0,0,0,0,0,0,0,1,1,1,0,0,0],[0,0,0,0,0,0,0,1,1,0,0,0,0]]",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "grid": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "output": 0,
+   "raw_input": "grid = [[0,0,0,0,0,0,0,0]]",
+   "raw_output": "0"
+  }
+ ],
+ "700": [
+  {
+   "input": {
+    "root": [
+     4,
+     2,
+     7,
+     1,
+     3
+    ],
+    "val": 2
+   },
+   "output": [
+    2,
+    1,
+    3
+   ],
+   "raw_input": "root = [4,2,7,1,3], val = 2",
+   "raw_output": "[2,1,3]"
+  },
+  {
+   "input": {
+    "root": [
+     4,
+     2,
+     7,
+     1,
+     3
+    ],
+    "val": 5
+   },
+   "output": [],
+   "raw_input": "root = [4,2,7,1,3], val = 5",
+   "raw_output": "[]"
+  }
+ ],
+ "701": [
+  {
+   "input": {
+    "root": [
+     4,
+     2,
+     7,
+     1,
+     3
+    ],
+    "val": 5
+   },
+   "output": [
+    4,
+    2,
+    7,
+    1,
+    3,
+    5
+   ],
+   "raw_input": "root = [4,2,7,1,3], val = 5",
+   "raw_output": "[4,2,7,1,3,5]"
+  },
+  {
+   "input": {
+    "root": [
+     40,
+     20,
+     60,
+     10,
+     30,
+     50,
+     70
+    ],
+    "val": 25
+   },
+   "output": [
+    40,
+    20,
+    60,
+    10,
+    30,
+    50,
+    70,
+    null,
+    null,
+    25
+   ],
+   "raw_input": "root = [40,20,60,10,30,50,70], val = 25",
+   "raw_output": "[40,20,60,10,30,50,70,null,null,25]"
+  },
+  {
+   "input": {
+    "root": [
+     4,
+     2,
+     7,
+     1,
+     3,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "val": 5
+   },
+   "output": [
+    4,
+    2,
+    7,
+    1,
+    3,
+    5
+   ],
+   "raw_input": "root = [4,2,7,1,3,null,null,null,null,null,null], val = 5",
+   "raw_output": "[4,2,7,1,3,5]"
+  }
+ ],
+ "703": [
+  {
+   "design": true,
+   "ops": [
+    "KthLargest",
+    "add",
+    "add",
+    "add",
+    "add",
+    "add"
+   ],
+   "args": [
+    [
+     3,
+     [
+      4,
+      5,
+      8,
+      2
+     ]
+    ],
+    [
+     3
+    ],
+    [
+     5
+    ],
+    [
+     10
+    ],
+    [
+     9
+    ],
+    [
+     4
+    ]
+   ],
+   "output": [
+    null,
+    4,
+    5,
+    5,
+    8,
+    8
+   ],
+   "raw_input": "[\"KthLargest\", \"add\", \"add\", \"add\", \"add\", \"add\"] [[3, [4, 5, 8, 2]], [3], [5], [10], [9], [4]]",
+   "raw_output": "[null, 4, 5, 5, 8, 8]"
+  },
+  {
+   "design": true,
+   "ops": [
+    "KthLargest",
+    "add",
+    "add",
+    "add",
+    "add"
+   ],
+   "args": [
+    [
+     4,
+     [
+      7,
+      7,
+      7,
+      7,
+      8,
+      3
+     ]
+    ],
+    [
+     2
+    ],
+    [
+     10
+    ],
+    [
+     9
+    ],
+    [
+     9
+    ]
+   ],
+   "output": [
+    null,
+    7,
+    7,
+    7,
+    8
+   ],
+   "raw_input": "[\"KthLargest\", \"add\", \"add\", \"add\", \"add\"] [[4, [7, 7, 7, 7, 8, 3]], [2], [10], [9], [9]]",
+   "raw_output": "[null, 7, 7, 7, 8]"
   }
  ],
  "704": [
@@ -2322,6 +8494,379 @@
    "output": -1,
    "raw_input": "nums = [-1,0,3,5,9,12], target = 2",
    "raw_output": "-1"
+  }
+ ],
+ "706": [
+  {
+   "design": true,
+   "ops": [
+    "MyHashMap",
+    "put",
+    "put",
+    "get",
+    "get",
+    "put",
+    "get",
+    "remove",
+    "get"
+   ],
+   "args": [
+    [],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    1,
+    -1,
+    null,
+    1,
+    null,
+    -1
+   ],
+   "raw_input": "[\"MyHashMap\", \"put\", \"put\", \"get\", \"get\", \"put\", \"get\", \"remove\", \"get\"] [[], [1, 1], [2, 2], [1], [3], [2, 1], [2], [2], [2]]",
+   "raw_output": "[null, null, null, 1, -1, null, 1, null, -1]"
+  }
+ ],
+ "707": [
+  {
+   "design": true,
+   "ops": [
+    "MyLinkedList",
+    "addAtHead",
+    "addAtTail",
+    "addAtIndex",
+    "get",
+    "deleteAtIndex",
+    "get"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    2,
+    null,
+    3
+   ],
+   "raw_input": "[\"MyLinkedList\", \"addAtHead\", \"addAtTail\", \"addAtIndex\", \"get\", \"deleteAtIndex\", \"get\"] [[], [1], [3], [1, 2], [1], [1], [1]]",
+   "raw_output": "[null, null, null, null, 2, null, 3]"
+  }
+ ],
+ "714": [
+  {
+   "input": {
+    "prices": [
+     1,
+     3,
+     2,
+     8,
+     4,
+     9
+    ],
+    "fee": 2
+   },
+   "output": 8,
+   "raw_input": "prices = [1,3,2,8,4,9], fee = 2",
+   "raw_output": "8"
+  },
+  {
+   "input": {
+    "prices": [
+     1,
+     3,
+     7,
+     5,
+     10,
+     3
+    ],
+    "fee": 3
+   },
+   "output": 6,
+   "raw_input": "prices = [1,3,7,5,10,3], fee = 3",
+   "raw_output": "6"
+  }
+ ],
+ "721": [
+  {
+   "input": {
+    "accounts": [
+     [
+      "John",
+      "johnsmith@mail.com",
+      "john_newyork@mail.com"
+     ],
+     [
+      "John",
+      "johnsmith@mail.com",
+      "john00@mail.com"
+     ],
+     [
+      "Mary",
+      "mary@mail.com"
+     ],
+     [
+      "John",
+      "johnnybravo@mail.com"
+     ]
+    ]
+   },
+   "output": [
+    [
+     "John",
+     "john00@mail.com",
+     "john_newyork@mail.com",
+     "johnsmith@mail.com"
+    ],
+    [
+     "Mary",
+     "mary@mail.com"
+    ],
+    [
+     "John",
+     "johnnybravo@mail.com"
+    ]
+   ],
+   "raw_input": "accounts = [[\"John\",\"johnsmith@mail.com\",\"john_newyork@mail.com\"],[\"John\",\"johnsmith@mail.com\",\"john00@mail.com\"],[\"Mary\",\"mary@mail.com\"],[\"John\",\"johnnybravo@mail.com\"]]",
+   "raw_output": "[[\"John\",\"john00@mail.com\",\"john_newyork@mail.com\",\"johnsmith@mail.com\"],[\"Mary\",\"mary@mail.com\"],[\"John\",\"johnnybravo@mail.com\"]]"
+  },
+  {
+   "input": {
+    "accounts": [
+     [
+      "Gabe",
+      "Gabe0@m.co",
+      "Gabe3@m.co",
+      "Gabe1@m.co"
+     ],
+     [
+      "Kevin",
+      "Kevin3@m.co",
+      "Kevin5@m.co",
+      "Kevin0@m.co"
+     ],
+     [
+      "Ethan",
+      "Ethan5@m.co",
+      "Ethan4@m.co",
+      "Ethan0@m.co"
+     ],
+     [
+      "Hanzo",
+      "Hanzo3@m.co",
+      "Hanzo1@m.co",
+      "Hanzo0@m.co"
+     ],
+     [
+      "Fern",
+      "Fern5@m.co",
+      "Fern1@m.co",
+      "Fern0@m.co"
+     ]
+    ]
+   },
+   "output": [
+    [
+     "Ethan",
+     "Ethan0@m.co",
+     "Ethan4@m.co",
+     "Ethan5@m.co"
+    ],
+    [
+     "Gabe",
+     "Gabe0@m.co",
+     "Gabe1@m.co",
+     "Gabe3@m.co"
+    ],
+    [
+     "Hanzo",
+     "Hanzo0@m.co",
+     "Hanzo1@m.co",
+     "Hanzo3@m.co"
+    ],
+    [
+     "Kevin",
+     "Kevin0@m.co",
+     "Kevin3@m.co",
+     "Kevin5@m.co"
+    ],
+    [
+     "Fern",
+     "Fern0@m.co",
+     "Fern1@m.co",
+     "Fern5@m.co"
+    ]
+   ],
+   "raw_input": "accounts = [[\"Gabe\",\"Gabe0@m.co\",\"Gabe3@m.co\",\"Gabe1@m.co\"],[\"Kevin\",\"Kevin3@m.co\",\"Kevin5@m.co\",\"Kevin0@m.co\"],[\"Ethan\",\"Ethan5@m.co\",\"Ethan4@m.co\",\"Ethan0@m.co\"],[\"Hanzo\",\"Hanzo3@m.co\",\"Hanzo1@m.co\",\"Hanzo0@m.co\"],[\"Fern\",\"Fern5@m.co\",\"Fern1@m.co\",\"Fern0@m.co\"]]",
+   "raw_output": "[[\"Ethan\",\"Ethan0@m.co\",\"Ethan4@m.co\",\"Ethan5@m.co\"],[\"Gabe\",\"Gabe0@m.co\",\"Gabe1@m.co\",\"Gabe3@m.co\"],[\"Hanzo\",\"Hanzo0@m.co\",\"Hanzo1@m.co\",\"Hanzo3@m.co\"],[\"Kevin\",\"Kevin0@m.co\",\"Kevin3@m.co\",\"Kevin5@m.co\"],[\"Fern\",\"Fern0@m.co\",\"Fern1@m.co\",\"Fern5@m.co\"]]"
+  }
+ ],
+ "724": [
+  {
+   "input": {
+    "nums": [
+     1,
+     7,
+     3,
+     6,
+     5,
+     6
+    ]
+   },
+   "output": 3,
+   "raw_input": "nums = [1,7,3,6,5,6]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": -1,
+   "raw_input": "nums = [1,2,3]",
+   "raw_output": "-1"
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     1,
+     -1
+    ]
+   },
+   "output": 0,
+   "raw_input": "nums = [2,1,-1]",
+   "raw_output": "0"
+  }
+ ],
+ "733": [
+  {
+   "input": {
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1
+     ]
+    ],
+    "sr": 1,
+    "sc": 1,
+    "color": 2
+   },
+   "output": [
+    [
+     2,
+     2,
+     2
+    ],
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "raw_input": "image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2",
+   "raw_output": "[[2,2,2],[2,2,0],[2,0,1]]"
+  },
+  {
+   "input": {
+    "image": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "sr": 0,
+    "sc": 0,
+    "color": 0
+   },
+   "output": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "raw_input": "image = [[0,0,0],[0,0,0]], sr = 0, sc = 0, color = 0",
+   "raw_output": "[[0,0,0],[0,0,0]]"
   }
  ],
  "739": [
@@ -2386,6 +8931,35 @@
    "raw_output": "[1,1,0]"
   }
  ],
+ "740": [
+  {
+   "input": {
+    "nums": [
+     3,
+     4,
+     2
+    ]
+   },
+   "output": 6,
+   "raw_input": "nums = [3,4,2]",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     2,
+     3,
+     3,
+     3,
+     4
+    ]
+   },
+   "output": 9,
+   "raw_input": "nums = [2,2,3,3,3,4]",
+   "raw_output": "9"
+  }
+ ],
  "743": [
   {
    "input": {
@@ -2444,6 +9018,126 @@
    "output": -1,
    "raw_input": "times = [[1,2,1]], n = 2, k = 2",
    "raw_output": "-1"
+  }
+ ],
+ "746": [
+  {
+   "input": {
+    "cost": [
+     10,
+     15,
+     20
+    ]
+   },
+   "output": 15,
+   "raw_input": "cost = [10,15,20]",
+   "raw_output": "15"
+  },
+  {
+   "input": {
+    "cost": [
+     1,
+     100,
+     1,
+     1,
+     1,
+     100,
+     1,
+     1,
+     100,
+     1
+    ]
+   },
+   "output": 6,
+   "raw_input": "cost = [1,100,1,1,1,100,1,1,100,1]",
+   "raw_output": "6"
+  }
+ ],
+ "763": [
+  {
+   "input": {
+    "s": "ababcbacadefegdehijhklij"
+   },
+   "output": [
+    9,
+    7,
+    8
+   ],
+   "raw_input": "s = \"ababcbacadefegdehijhklij\"",
+   "raw_output": "[9,7,8]"
+  },
+  {
+   "input": {
+    "s": "eccbbbbdec"
+   },
+   "output": [
+    10
+   ],
+   "raw_input": "s = \"eccbbbbdec\"",
+   "raw_output": "[10]"
+  }
+ ],
+ "778": [
+  {
+   "input": {
+    "grid": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "output": 3,
+   "raw_input": "grid = [[0,2],[1,3]]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "grid": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     [
+      24,
+      23,
+      22,
+      21,
+      5
+     ],
+     [
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     [
+      11,
+      17,
+      18,
+      19,
+      20
+     ],
+     [
+      10,
+      9,
+      8,
+      7,
+      6
+     ]
+    ]
+   },
+   "output": 16,
+   "raw_input": "grid = [[0,1,2,3,4],[24,23,22,21,5],[12,13,14,15,16],[11,17,18,19,20],[10,9,8,7,6]]",
+   "raw_output": "16"
   }
  ],
  "787": [
@@ -2542,6 +9236,161 @@
    "raw_output": "500"
   }
  ],
+ "802": [
+  {
+   "input": {
+    "graph": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      5
+     ],
+     [
+      0
+     ],
+     [
+      5
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "raw_input": "graph = [[1,2],[2,3],[5],[0],[5],[],[]]",
+   "raw_output": "[2,4,5,6]"
+  },
+  {
+   "input": {
+    "graph": [
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     []
+    ]
+   },
+   "output": [
+    4
+   ],
+   "raw_input": "graph = [[1,2,3,4],[1,2],[3,4],[0,4],[]]",
+   "raw_output": "[4]"
+  }
+ ],
+ "846": [
+  {
+   "input": {
+    "hand": [
+     1,
+     2,
+     3,
+     6,
+     2,
+     3,
+     4,
+     7,
+     8
+    ],
+    "groupSize": 3
+   },
+   "output": true,
+   "raw_input": "hand = [1,2,3,6,2,3,4,7,8], groupSize = 3",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "hand": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "groupSize": 4
+   },
+   "output": false,
+   "raw_input": "hand = [1,2,3,4,5], groupSize = 4",
+   "raw_output": "false"
+  }
+ ],
+ "847": [
+  {
+   "input": {
+    "graph": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      0
+     ],
+     [
+      0
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "output": 4,
+   "raw_input": "graph = [[1,2,3],[0],[0],[0]]",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "graph": [
+     [
+      1
+     ],
+     [
+      0,
+      2,
+      4
+     ],
+     [
+      1,
+      3,
+      4
+     ],
+     [
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "output": 4,
+   "raw_input": "graph = [[1],[0,2,4],[1,3,4],[2],[1,2]]",
+   "raw_output": "4"
+  }
+ ],
  "875": [
   {
    "input": {
@@ -2586,6 +9435,410 @@
    "output": 23,
    "raw_input": "piles = [30,11,23,4,20], h = 6",
    "raw_output": "23"
+  }
+ ],
+ "876": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "output": [
+    3,
+    4,
+    5
+   ],
+   "raw_input": "head = [1,2,3,4,5]",
+   "raw_output": "[3,4,5]"
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "output": [
+    4,
+    5,
+    6
+   ],
+   "raw_input": "head = [1,2,3,4,5,6]",
+   "raw_output": "[4,5,6]"
+  }
+ ],
+ "901": [
+  {
+   "design": true,
+   "ops": [
+    "StockSpanner",
+    "next",
+    "next",
+    "next",
+    "next",
+    "next",
+    "next",
+    "next"
+   ],
+   "args": [
+    [],
+    [
+     100
+    ],
+    [
+     80
+    ],
+    [
+     60
+    ],
+    [
+     70
+    ],
+    [
+     60
+    ],
+    [
+     75
+    ],
+    [
+     85
+    ]
+   ],
+   "output": [
+    null,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    6
+   ],
+   "raw_input": "[\"StockSpanner\", \"next\", \"next\", \"next\", \"next\", \"next\", \"next\", \"next\"] [[], [100], [80], [60], [70], [60], [75], [85]]",
+   "raw_output": "[null, 1, 1, 1, 2, 1, 4, 6]"
+  }
+ ],
+ "912": [
+  {
+   "input": {
+    "nums": [
+     5,
+     2,
+     3,
+     1
+    ]
+   },
+   "output": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "raw_input": "nums = [5,2,3,1]",
+   "raw_output": "[1,2,3,5]"
+  },
+  {
+   "input": {
+    "nums": [
+     5,
+     1,
+     1,
+     2,
+     0,
+     0
+    ]
+   },
+   "output": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    5
+   ],
+   "raw_input": "nums = [5,1,1,2,0,0]",
+   "raw_output": "[0,0,1,1,2,5]"
+  }
+ ],
+ "918": [
+  {
+   "input": {
+    "nums": [
+     1,
+     -2,
+     3,
+     -2
+    ]
+   },
+   "output": 3,
+   "raw_input": "nums = [1,-2,3,-2]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "nums": [
+     5,
+     -3,
+     5
+    ]
+   },
+   "output": 10,
+   "raw_input": "nums = [5,-3,5]",
+   "raw_output": "10"
+  },
+  {
+   "input": {
+    "nums": [
+     -3,
+     -2,
+     -3
+    ]
+   },
+   "output": -2,
+   "raw_input": "nums = [-3,-2,-3]",
+   "raw_output": "-2"
+  }
+ ],
+ "933": [
+  {
+   "design": true,
+   "ops": [
+    "RecentCounter",
+    "ping",
+    "ping",
+    "ping",
+    "ping"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     100
+    ],
+    [
+     3001
+    ],
+    [
+     3002
+    ]
+   ],
+   "output": [
+    null,
+    1,
+    2,
+    3,
+    3
+   ],
+   "raw_input": "[\"RecentCounter\", \"ping\", \"ping\", \"ping\", \"ping\"] [[], [1], [100], [3001], [3002]]",
+   "raw_output": "[null, 1, 2, 3, 3]"
+  }
+ ],
+ "973": [
+  {
+   "input": {
+    "points": [
+     [
+      1,
+      3
+     ],
+     [
+      -2,
+      2
+     ]
+    ],
+    "k": 1
+   },
+   "output": [
+    [
+     -2,
+     2
+    ]
+   ],
+   "raw_input": "points = [[1,3],[-2,2]], k = 1",
+   "raw_output": "[[-2,2]]"
+  },
+  {
+   "input": {
+    "points": [
+     [
+      3,
+      3
+     ],
+     [
+      5,
+      -1
+     ],
+     [
+      -2,
+      4
+     ]
+    ],
+    "k": 2
+   },
+   "output": [
+    [
+     3,
+     3
+    ],
+    [
+     -2,
+     4
+    ]
+   ],
+   "raw_input": "points = [[3,3],[5,-1],[-2,4]], k = 2",
+   "raw_output": "[[3,3],[-2,4]]"
+  }
+ ],
+ "974": [
+  {
+   "input": {
+    "nums": [
+     4,
+     5,
+     0,
+     -2,
+     -3,
+     1
+    ],
+    "k": 5
+   },
+   "output": 7,
+   "raw_input": "nums = [4,5,0,-2,-3,1], k = 5",
+   "raw_output": "7"
+  },
+  {
+   "input": {
+    "nums": [
+     5
+    ],
+    "k": 9
+   },
+   "output": 0,
+   "raw_input": "nums = [5], k = 9",
+   "raw_output": "0"
+  }
+ ],
+ "986": [
+  {
+   "input": {
+    "firstList": [
+     [
+      0,
+      2
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      13,
+      23
+     ],
+     [
+      24,
+      25
+     ]
+    ],
+    "secondList": [
+     [
+      1,
+      5
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      15,
+      24
+     ],
+     [
+      25,
+      26
+     ]
+    ]
+   },
+   "output": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     15,
+     23
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     25,
+     25
+    ]
+   ],
+   "raw_input": "firstList = [[0,2],[5,10],[13,23],[24,25]], secondList = [[1,5],[8,12],[15,24],[25,26]]",
+   "raw_output": "[[1,2],[5,5],[8,10],[15,23],[24,24],[25,25]]"
+  },
+  {
+   "input": {
+    "firstList": [
+     [
+      1,
+      3
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    "secondList": []
+   },
+   "output": [],
+   "raw_input": "firstList = [[1,3],[5,9]], secondList = []",
+   "raw_output": "[]"
+  }
+ ],
+ "990": [
+  {
+   "input": {
+    "equations": [
+     "a==b",
+     "b!=a"
+    ]
+   },
+   "output": false,
+   "raw_input": "equations = [\"a==b\",\"b!=a\"]",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "equations": [
+     "b==a",
+     "a==b"
+    ]
+   },
+   "output": true,
+   "raw_input": "equations = [\"b==a\",\"a==b\"]",
+   "raw_output": "true"
   }
  ],
  "994": [
@@ -2649,6 +9902,373 @@
    "output": 0,
    "raw_input": "grid = [[0,2]]",
    "raw_output": "0"
+  }
+ ],
+ "1004": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "k": 2
+   },
+   "output": 6,
+   "raw_input": "nums = [1,1,1,0,0,0,1,1,1,1,0], k = 2",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "k": 3
+   },
+   "output": 10,
+   "raw_input": "nums = [0,0,1,1,0,0,1,1,1,0,1,1,0,0,0,1,1,1,1], k = 3",
+   "raw_output": "10"
+  }
+ ],
+ "1011": [
+  {
+   "input": {
+    "weights": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "days": 5
+   },
+   "output": 15,
+   "raw_input": "weights = [1,2,3,4,5,6,7,8,9,10], days = 5",
+   "raw_output": "15"
+  },
+  {
+   "input": {
+    "weights": [
+     3,
+     2,
+     2,
+     4,
+     1,
+     4
+    ],
+    "days": 3
+   },
+   "output": 6,
+   "raw_input": "weights = [3,2,2,4,1,4], days = 3",
+   "raw_output": "6"
+  },
+  {
+   "input": {
+    "weights": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "days": 4
+   },
+   "output": 3,
+   "raw_input": "weights = [1,2,3,1,1], days = 4",
+   "raw_output": "3"
+  }
+ ],
+ "1044": [
+  {
+   "input": {
+    "s": "banana"
+   },
+   "output": "ana",
+   "raw_input": "s = \"banana\"",
+   "raw_output": "\"ana\""
+  },
+  {
+   "input": {
+    "s": "abcd"
+   },
+   "output": "",
+   "raw_input": "s = \"abcd\"",
+   "raw_output": "\"\""
+  }
+ ],
+ "1046": [
+  {
+   "input": {
+    "stones": [
+     2,
+     7,
+     4,
+     1,
+     8,
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "stones = [2,7,4,1,8,1]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "stones": [
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "stones = [1]",
+   "raw_output": "1"
+  }
+ ],
+ "1049": [
+  {
+   "input": {
+    "stones": [
+     2,
+     7,
+     4,
+     1,
+     8,
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "stones = [2,7,4,1,8,1]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "stones": [
+     31,
+     26,
+     33,
+     21,
+     40
+    ]
+   },
+   "output": 5,
+   "raw_input": "stones = [31,26,33,21,40]",
+   "raw_output": "5"
+  }
+ ],
+ "1094": [
+  {
+   "input": {
+    "trips": [
+     [
+      2,
+      1,
+      5
+     ],
+     [
+      3,
+      3,
+      7
+     ]
+    ],
+    "capacity": 4
+   },
+   "output": false,
+   "raw_input": "trips = [[2,1,5],[3,3,7]], capacity = 4",
+   "raw_output": "false"
+  },
+  {
+   "input": {
+    "trips": [
+     [
+      2,
+      1,
+      5
+     ],
+     [
+      3,
+      3,
+      7
+     ]
+    ],
+    "capacity": 5
+   },
+   "output": true,
+   "raw_input": "trips = [[2,1,5],[3,3,7]], capacity = 5",
+   "raw_output": "true"
+  }
+ ],
+ "1109": [
+  {
+   "input": {
+    "bookings": [
+     [
+      1,
+      2,
+      10
+     ],
+     [
+      2,
+      3,
+      20
+     ],
+     [
+      2,
+      5,
+      25
+     ]
+    ],
+    "n": 5
+   },
+   "output": [
+    10,
+    55,
+    45,
+    25,
+    25
+   ],
+   "raw_input": "bookings = [[1,2,10],[2,3,20],[2,5,25]], n = 5",
+   "raw_output": "[10,55,45,25,25]"
+  },
+  {
+   "input": {
+    "bookings": [
+     [
+      1,
+      2,
+      10
+     ],
+     [
+      2,
+      2,
+      15
+     ]
+    ],
+    "n": 2
+   },
+   "output": [
+    10,
+    25
+   ],
+   "raw_input": "bookings = [[1,2,10],[2,2,15]], n = 2",
+   "raw_output": "[10,25]"
+  }
+ ],
+ "1122": [
+  {
+   "input": {
+    "arr1": [
+     2,
+     3,
+     1,
+     3,
+     2,
+     4,
+     6,
+     7,
+     9,
+     2,
+     19
+    ],
+    "arr2": [
+     2,
+     1,
+     4,
+     3,
+     9,
+     6
+    ]
+   },
+   "output": [
+    2,
+    2,
+    2,
+    1,
+    4,
+    3,
+    3,
+    9,
+    6,
+    7,
+    19
+   ],
+   "raw_input": "arr1 = [2,3,1,3,2,4,6,7,9,2,19], arr2 = [2,1,4,3,9,6]",
+   "raw_output": "[2,2,2,1,4,3,3,9,6,7,19]"
+  },
+  {
+   "input": {
+    "arr1": [
+     28,
+     6,
+     22,
+     8,
+     44,
+     17
+    ],
+    "arr2": [
+     22,
+     28,
+     8,
+     6
+    ]
+   },
+   "output": [
+    22,
+    28,
+    8,
+    6,
+    17,
+    44
+   ],
+   "raw_input": "arr1 = [28,6,22,8,44,17], arr2 = [22,28,8,6]",
+   "raw_output": "[22,28,8,6,17,44]"
+  }
+ ],
+ "1137": [
+  {
+   "input": {
+    "n": 4
+   },
+   "output": 4,
+   "raw_input": "n = 4",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "n": 25
+   },
+   "output": 1389537,
+   "raw_input": "n = 25",
+   "raw_output": "1389537"
   }
  ],
  "1143": [
@@ -2732,6 +10352,83 @@
    "raw_output": "[[0,1]]"
   }
  ],
+ "1200": [
+  {
+   "input": {
+    "arr": [
+     4,
+     2,
+     1,
+     3
+    ]
+   },
+   "output": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "raw_input": "arr = [4,2,1,3]",
+   "raw_output": "[[1,2],[2,3],[3,4]]"
+  },
+  {
+   "input": {
+    "arr": [
+     1,
+     3,
+     6,
+     10,
+     15
+    ]
+   },
+   "output": [
+    [
+     1,
+     3
+    ]
+   ],
+   "raw_input": "arr = [1,3,6,10,15]",
+   "raw_output": "[[1,3]]"
+  },
+  {
+   "input": {
+    "arr": [
+     3,
+     8,
+     -10,
+     23,
+     19,
+     -4,
+     -14,
+     27
+    ]
+   },
+   "output": [
+    [
+     -14,
+     -10
+    ],
+    [
+     19,
+     23
+    ],
+    [
+     23,
+     27
+    ]
+   ],
+   "raw_input": "arr = [3,8,-10,23,19,-4,-14,27]",
+   "raw_output": "[[-14,-10],[19,23],[23,27]]"
+  }
+ ],
  "1235": [
   {
    "input": {
@@ -2809,6 +10506,609 @@
    "raw_output": "6"
   }
  ],
+ "1268": [
+  {
+   "input": {
+    "products": [
+     "mobile",
+     "mouse",
+     "moneypot",
+     "monitor",
+     "mousepad"
+    ],
+    "searchWord": "mouse"
+   },
+   "output": [
+    [
+     "mobile",
+     "moneypot",
+     "monitor"
+    ],
+    [
+     "mobile",
+     "moneypot",
+     "monitor"
+    ],
+    [
+     "mouse",
+     "mousepad"
+    ],
+    [
+     "mouse",
+     "mousepad"
+    ],
+    [
+     "mouse",
+     "mousepad"
+    ]
+   ],
+   "raw_input": "products = [\"mobile\",\"mouse\",\"moneypot\",\"monitor\",\"mousepad\"], searchWord = \"mouse\"",
+   "raw_output": "[[\"mobile\",\"moneypot\",\"monitor\"],[\"mobile\",\"moneypot\",\"monitor\"],[\"mouse\",\"mousepad\"],[\"mouse\",\"mousepad\"],[\"mouse\",\"mousepad\"]]"
+  },
+  {
+   "input": {
+    "products": [
+     "havana"
+    ],
+    "searchWord": "havana"
+   },
+   "output": [
+    [
+     "havana"
+    ],
+    [
+     "havana"
+    ],
+    [
+     "havana"
+    ],
+    [
+     "havana"
+    ],
+    [
+     "havana"
+    ],
+    [
+     "havana"
+    ]
+   ],
+   "raw_input": "products = [\"havana\"], searchWord = \"havana\"",
+   "raw_output": "[[\"havana\"],[\"havana\"],[\"havana\"],[\"havana\"],[\"havana\"],[\"havana\"]]"
+  }
+ ],
+ "1334": [
+  {
+   "input": {
+    "n": 4,
+    "edges": [
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      1,
+      3,
+      4
+     ],
+     [
+      2,
+      3,
+      1
+     ]
+    ],
+    "distanceThreshold": 4
+   },
+   "output": 3,
+   "raw_input": "n = 4, edges = [[0,1,3],[1,2,1],[1,3,4],[2,3,1]], distanceThreshold = 4",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "n": 5,
+    "edges": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      4,
+      8
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      4,
+      2
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ]
+    ],
+    "distanceThreshold": 2
+   },
+   "output": 0,
+   "raw_input": "n = 5, edges = [[0,1,2],[0,4,8],[1,2,3],[1,4,2],[2,3,1],[3,4,1]], distanceThreshold = 2",
+   "raw_output": "0"
+  }
+ ],
+ "1343": [
+  {
+   "input": {
+    "arr": [
+     2,
+     2,
+     2,
+     2,
+     5,
+     5,
+     5,
+     8
+    ],
+    "k": 3,
+    "threshold": 4
+   },
+   "output": 3,
+   "raw_input": "arr = [2,2,2,2,5,5,5,8], k = 3, threshold = 4",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "arr": [
+     11,
+     13,
+     17,
+     23,
+     29,
+     31,
+     7,
+     5,
+     2,
+     3
+    ],
+    "k": 3,
+    "threshold": 5
+   },
+   "output": 6,
+   "raw_input": "arr = [11,13,17,23,29,31,7,5,2,3], k = 3, threshold = 5",
+   "raw_output": "6"
+  }
+ ],
+ "1368": [
+  {
+   "input": {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      2,
+      2
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      2,
+      2
+     ]
+    ]
+   },
+   "output": 3,
+   "raw_input": "grid = [[1,1,1,1],[2,2,2,2],[1,1,1,1],[2,2,2,2]]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "grid": [
+     [
+      1,
+      1,
+      3
+     ],
+     [
+      3,
+      2,
+      2
+     ],
+     [
+      1,
+      1,
+      4
+     ]
+    ]
+   },
+   "output": 0,
+   "raw_input": "grid = [[1,1,3],[3,2,2],[1,1,4]]",
+   "raw_output": "0"
+  },
+  {
+   "input": {
+    "grid": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      3
+     ]
+    ]
+   },
+   "output": 1,
+   "raw_input": "grid = [[1,2],[4,3]]",
+   "raw_output": "1"
+  }
+ ],
+ "1396": [
+  {
+   "design": true,
+   "ops": [
+    "UndergroundSystem",
+    "checkIn",
+    "checkIn",
+    "checkIn",
+    "checkOut",
+    "checkOut",
+    "checkOut",
+    "getAverageTime",
+    "getAverageTime",
+    "checkIn",
+    "getAverageTime",
+    "checkOut",
+    "getAverageTime"
+   ],
+   "args": [
+    [],
+    [
+     45,
+     "Leyton",
+     3
+    ],
+    [
+     32,
+     "Paradise",
+     8
+    ],
+    [
+     27,
+     "Leyton",
+     10
+    ],
+    [
+     45,
+     "Waterloo",
+     15
+    ],
+    [
+     27,
+     "Waterloo",
+     20
+    ],
+    [
+     32,
+     "Cambridge",
+     22
+    ],
+    [
+     "Paradise",
+     "Cambridge"
+    ],
+    [
+     "Leyton",
+     "Waterloo"
+    ],
+    [
+     10,
+     "Leyton",
+     24
+    ],
+    [
+     "Leyton",
+     "Waterloo"
+    ],
+    [
+     10,
+     "Waterloo",
+     38
+    ],
+    [
+     "Leyton",
+     "Waterloo"
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    14.0,
+    11.0,
+    null,
+    11.0,
+    null,
+    12.0
+   ],
+   "raw_input": "[\"UndergroundSystem\",\"checkIn\",\"checkIn\",\"checkIn\",\"checkOut\",\"checkOut\",\"checkOut\",\"getAverageTime\",\"getAverageTime\",\"checkIn\",\"getAverageTime\",\"checkOut\",\"getAverageTime\"] [[],[45,\"Leyton\",3],[32,\"Paradise\",8],[27,\"Leyton\",10],[45,\"Waterloo\",15],[27,\"Waterloo\",20],[32,\"Cambridge\",22],[\"Paradise\",\"Cambridge\"],[\"Leyton\",\"Waterloo\"],[10,\"Leyton\",24],[\"Leyton\",\"Waterloo\"],[10,\"Waterloo\",38],[\"Leyton\",\"Waterloo\"]]",
+   "raw_output": "[null,null,null,null,null,null,null,14.00000,11.00000,null,11.00000,null,12.00000]"
+  },
+  {
+   "design": true,
+   "ops": [
+    "UndergroundSystem",
+    "checkIn",
+    "checkOut",
+    "getAverageTime",
+    "checkIn",
+    "checkOut",
+    "getAverageTime",
+    "checkIn",
+    "checkOut",
+    "getAverageTime"
+   ],
+   "args": [
+    [],
+    [
+     10,
+     "Leyton",
+     3
+    ],
+    [
+     10,
+     "Paradise",
+     8
+    ],
+    [
+     "Leyton",
+     "Paradise"
+    ],
+    [
+     5,
+     "Leyton",
+     10
+    ],
+    [
+     5,
+     "Paradise",
+     16
+    ],
+    [
+     "Leyton",
+     "Paradise"
+    ],
+    [
+     2,
+     "Leyton",
+     21
+    ],
+    [
+     2,
+     "Paradise",
+     30
+    ],
+    [
+     "Leyton",
+     "Paradise"
+    ]
+   ],
+   "output": [
+    null,
+    null,
+    null,
+    5.0,
+    null,
+    null,
+    5.5,
+    null,
+    null,
+    6.66667
+   ],
+   "raw_input": "[\"UndergroundSystem\",\"checkIn\",\"checkOut\",\"getAverageTime\",\"checkIn\",\"checkOut\",\"getAverageTime\",\"checkIn\",\"checkOut\",\"getAverageTime\"] [[],[10,\"Leyton\",3],[10,\"Paradise\",8],[\"Leyton\",\"Paradise\"],[5,\"Leyton\",10],[5,\"Paradise\",16],[\"Leyton\",\"Paradise\"],[2,\"Leyton\",21],[2,\"Paradise\",30],[\"Leyton\",\"Paradise\"]]",
+   "raw_output": "[null,null,null,5.00000,null,null,5.50000,null,null,6.66667]"
+  }
+ ],
+ "1438": [
+  {
+   "input": {
+    "nums": [
+     8,
+     2,
+     4,
+     7
+    ],
+    "limit": 4
+   },
+   "output": 2,
+   "raw_input": "nums = [8,2,4,7], limit = 4",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     10,
+     1,
+     2,
+     4,
+     7,
+     2
+    ],
+    "limit": 5
+   },
+   "output": 4,
+   "raw_input": "nums = [10,1,2,4,7,2], limit = 5",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "nums": [
+     4,
+     2,
+     2,
+     2,
+     4,
+     4,
+     2,
+     2
+    ],
+    "limit": 0
+   },
+   "output": 3,
+   "raw_input": "nums = [4,2,2,2,4,4,2,2], limit = 0",
+   "raw_output": "3"
+  }
+ ],
+ "1448": [
+  {
+   "input": {
+    "root": [
+     3,
+     1,
+     4,
+     3,
+     null,
+     1,
+     5
+    ]
+   },
+   "output": 4,
+   "raw_input": "root = [3,1,4,3,null,1,5]",
+   "raw_output": "4"
+  },
+  {
+   "input": {
+    "root": [
+     3,
+     3,
+     null,
+     4,
+     2
+    ]
+   },
+   "output": 3,
+   "raw_input": "root = [3,3,null,4,2]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "root": [
+     1
+    ]
+   },
+   "output": 1,
+   "raw_input": "root = [1]",
+   "raw_output": "1"
+  }
+ ],
+ "1514": [
+  {
+   "input": {
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "succProb": [
+     0.5,
+     0.5,
+     0.2
+    ],
+    "start": 0,
+    "end": 2
+   },
+   "output": 0.25,
+   "raw_input": "n = 3, edges = [[0,1],[1,2],[0,2]], succProb = [0.5,0.5,0.2], start = 0, end = 2",
+   "raw_output": "0.25000"
+  },
+  {
+   "input": {
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "succProb": [
+     0.5,
+     0.5,
+     0.3
+    ],
+    "start": 0,
+    "end": 2
+   },
+   "output": 0.3,
+   "raw_input": "n = 3, edges = [[0,1],[1,2],[0,2]], succProb = [0.5,0.5,0.3], start = 0, end = 2",
+   "raw_output": "0.30000"
+  },
+  {
+   "input": {
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ]
+    ],
+    "succProb": [
+     0.5
+    ],
+    "start": 0,
+    "end": 2
+   },
+   "output": 0.0,
+   "raw_input": "n = 3, edges = [[0,1]], succProb = [0.5], start = 0, end = 2",
+   "raw_output": "0.00000"
+  }
+ ],
  "1584": [
   {
    "input": {
@@ -2859,6 +11159,678 @@
    "output": 18,
    "raw_input": "points = [[3,12],[-2,5],[-4,1]]",
    "raw_output": "18"
+  }
+ ],
+ "1631": [
+  {
+   "input": {
+    "heights": [
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      3,
+      8,
+      2
+     ],
+     [
+      5,
+      3,
+      5
+     ]
+    ]
+   },
+   "output": 2,
+   "raw_input": "heights = [[1,2,2],[3,8,2],[5,3,5]]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "heights": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      3,
+      8,
+      4
+     ],
+     [
+      5,
+      3,
+      5
+     ]
+    ]
+   },
+   "output": 1,
+   "raw_input": "heights = [[1,2,3],[3,8,4],[5,3,5]]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "heights": [
+     [
+      1,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   "output": 0,
+   "raw_input": "heights = [[1,2,1,1,1],[1,2,1,2,1],[1,2,1,2,1],[1,2,1,2,1],[1,1,1,2,1]]",
+   "raw_output": "0"
+  }
+ ],
+ "1636": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     3
+    ]
+   },
+   "output": [
+    3,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   "raw_input": "nums = [1,1,2,2,2,3]",
+   "raw_output": "[3,1,1,2,2,2]"
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     3,
+     1,
+     3,
+     2
+    ]
+   },
+   "output": [
+    1,
+    3,
+    3,
+    2,
+    2
+   ],
+   "raw_input": "nums = [2,3,1,3,2]",
+   "raw_output": "[1,3,3,2,2]"
+  },
+  {
+   "input": {
+    "nums": [
+     -1,
+     1,
+     -6,
+     4,
+     5,
+     -6,
+     1,
+     4,
+     1
+    ]
+   },
+   "output": [
+    5,
+    -1,
+    4,
+    4,
+    -6,
+    -6,
+    1,
+    1,
+    1
+   ],
+   "raw_input": "nums = [-1,1,-6,4,5,-6,1,4,1]",
+   "raw_output": "[5,-1,4,4,-6,-6,1,1,1]"
+  }
+ ],
+ "1649": [
+  {
+   "input": {
+    "instructions": [
+     1,
+     5,
+     6,
+     2
+    ]
+   },
+   "output": 1,
+   "raw_input": "instructions = [1,5,6,2]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "instructions": [
+     1,
+     2,
+     3,
+     6,
+     5,
+     4
+    ]
+   },
+   "output": 3,
+   "raw_input": "instructions = [1,2,3,6,5,4]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "instructions": [
+     1,
+     3,
+     3,
+     3,
+     2,
+     4,
+     2,
+     1,
+     2
+    ]
+   },
+   "output": 4,
+   "raw_input": "instructions = [1,3,3,3,2,4,2,1,2]",
+   "raw_output": "4"
+  }
+ ],
+ "1971": [
+  {
+   "input": {
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "source": 0,
+    "destination": 2
+   },
+   "output": true,
+   "raw_input": "n = 3, edges = [[0,1],[1,2],[2,0]], source = 0, destination = 2",
+   "raw_output": "true"
+  },
+  {
+   "input": {
+    "n": 6,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "source": 0,
+    "destination": 5
+   },
+   "output": false,
+   "raw_input": "n = 6, edges = [[0,1],[0,2],[3,5],[5,4],[4,3]], source = 0, destination = 5",
+   "raw_output": "false"
+  }
+ ],
+ "1979": [
+  {
+   "input": {
+    "nums": [
+     2,
+     5,
+     6,
+     9,
+     10
+    ]
+   },
+   "output": 2,
+   "raw_input": "nums = [2,5,6,9,10]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "nums": [
+     7,
+     5,
+     6,
+     8,
+     3
+    ]
+   },
+   "output": 1,
+   "raw_input": "nums = [7,5,6,8,3]",
+   "raw_output": "1"
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     3
+    ]
+   },
+   "output": 3,
+   "raw_input": "nums = [3,3]",
+   "raw_output": "3"
+  }
+ ],
+ "1986": [
+  {
+   "input": {
+    "tasks": [
+     1,
+     2,
+     3
+    ],
+    "sessionTime": 3
+   },
+   "output": 2,
+   "raw_input": "tasks = [1,2,3], sessionTime = 3",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "tasks": [
+     3,
+     1,
+     3,
+     1,
+     1
+    ],
+    "sessionTime": 8
+   },
+   "output": 2,
+   "raw_input": "tasks = [3,1,3,1,1], sessionTime = 8",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "tasks": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "sessionTime": 15
+   },
+   "output": 1,
+   "raw_input": "tasks = [1,2,3,4,5], sessionTime = 15",
+   "raw_output": "1"
+  }
+ ],
+ "2097": [
+  {
+   "input": {
+    "pairs": [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      11,
+      9
+     ],
+     [
+      9,
+      4
+     ]
+    ]
+   },
+   "output": [
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "raw_input": "pairs = [[5,1],[4,5],[11,9],[9,4]]",
+   "raw_output": "[[11,9],[9,4],[4,5],[5,1]]"
+  },
+  {
+   "input": {
+    "pairs": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   "output": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "raw_input": "pairs = [[1,3],[3,2],[2,1]]",
+   "raw_output": "[[1,3],[3,2],[2,1]]"
+  },
+  {
+   "input": {
+    "pairs": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   "output": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "raw_input": "pairs = [[1,2],[1,3],[2,1]]",
+   "raw_output": "[[1,2],[2,1],[1,3]]"
+  }
+ ],
+ "2115": [
+  {
+   "input": {
+    "recipes": [
+     "bread"
+    ],
+    "ingredients": [
+     [
+      "yeast",
+      "flour"
+     ]
+    ],
+    "supplies": [
+     "yeast",
+     "flour",
+     "corn"
+    ]
+   },
+   "output": [
+    "bread"
+   ],
+   "raw_input": "recipes = [\"bread\"], ingredients = [[\"yeast\",\"flour\"]], supplies = [\"yeast\",\"flour\",\"corn\"]",
+   "raw_output": "[\"bread\"]"
+  },
+  {
+   "input": {
+    "recipes": [
+     "bread",
+     "sandwich"
+    ],
+    "ingredients": [
+     [
+      "yeast",
+      "flour"
+     ],
+     [
+      "bread",
+      "meat"
+     ]
+    ],
+    "supplies": [
+     "yeast",
+     "flour",
+     "meat"
+    ]
+   },
+   "output": [
+    "bread",
+    "sandwich"
+   ],
+   "raw_input": "recipes = [\"bread\",\"sandwich\"], ingredients = [[\"yeast\",\"flour\"],[\"bread\",\"meat\"]], supplies = [\"yeast\",\"flour\",\"meat\"]",
+   "raw_output": "[\"bread\",\"sandwich\"]"
+  },
+  {
+   "input": {
+    "recipes": [
+     "bread",
+     "sandwich",
+     "burger"
+    ],
+    "ingredients": [
+     [
+      "yeast",
+      "flour"
+     ],
+     [
+      "bread",
+      "meat"
+     ],
+     [
+      "sandwich",
+      "meat",
+      "bread"
+     ]
+    ],
+    "supplies": [
+     "yeast",
+     "flour",
+     "meat"
+    ]
+   },
+   "output": [
+    "bread",
+    "sandwich",
+    "burger"
+   ],
+   "raw_input": "recipes = [\"bread\",\"sandwich\",\"burger\"], ingredients = [[\"yeast\",\"flour\"],[\"bread\",\"meat\"],[\"sandwich\",\"meat\",\"bread\"]], supplies = [\"yeast\",\"flour\",\"meat\"]",
+   "raw_output": "[\"bread\",\"sandwich\",\"burger\"]"
+  }
+ ],
+ "2290": [
+  {
+   "input": {
+    "grid": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0
+     ]
+    ]
+   },
+   "output": 2,
+   "raw_input": "grid = [[0,1,1],[1,1,0],[1,1,0]]",
+   "raw_output": "2"
+  },
+  {
+   "input": {
+    "grid": [
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "output": 0,
+   "raw_input": "grid = [[0,1,0,0,0],[0,1,0,1,0],[0,0,0,1,0]]",
+   "raw_output": "0"
+  }
+ ],
+ "2406": [
+  {
+   "input": {
+    "intervals": [
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      10
+     ]
+    ]
+   },
+   "output": 3,
+   "raw_input": "intervals = [[5,10],[6,8],[1,5],[2,3],[1,10]]",
+   "raw_output": "3"
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      3
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      11,
+      13
+     ]
+    ]
+   },
+   "output": 1,
+   "raw_input": "intervals = [[1,3],[5,6],[8,10],[11,13]]",
+   "raw_output": "1"
   }
  ]
 }

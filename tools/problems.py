@@ -155,8 +155,18 @@ def check() -> int:
     return 0
 
 
+def worked_ids() -> dict[str, set[int]]:
+    """Lesson -> problem numbers solved in full in that lesson (src/dsa/worked/lXX_Y.py, @lc(NNN ...))."""
+    out: dict[str, set[int]] = {}
+    for f in (ROOT / "src" / "dsa" / "worked").glob("l*_*.py"):
+        unit, part = f.stem[1:].split("_")
+        out[f"{int(unit)}.{int(part)}"] = {int(x) for x in re.findall(r"^@?lc\((\d+)", f.read_text(), re.M)}
+    return out
+
+
 def generate() -> int:
     problems = load()
+    worked = worked_ids()
     GEN.mkdir(exist_ok=True)
     by_lesson: dict[str, list[dict]] = {}
     for p in problems:
@@ -166,7 +176,8 @@ def generate() -> int:
         lines = []
         for n, p in enumerate(items, 1):
             lock = " (LeetCode Premium)" if p.get("premium") else ""
-            lines.append(f"{n}. **[{p['id']}. {p['title']}]({url(p)})** · {p['difficulty']}{lock}  ")
+            done = " · *solved in full above*" if p["id"] in worked.get(lesson, ()) else ""
+            lines.append(f"{n}. **[{p['id']}. {p['title']}]({url(p)})** · {p['difficulty']}{lock}{done}  ")
             if lesson.endswith(".R"):  # review: the technique stays hidden until the reader asks
                 lines.append(f"    *What it asks:* {p['summary']}")
                 lines.append("")

@@ -13,3 +13,11 @@ Decisions (7 Dec 2026, by the site owner):
 
 Order of work: lessons are written strictly in `CURRICULUM.md` order, each one tested before the next starts.
 Every Part ends with a mixed review page. The interview layer (Part VIII) comes after Part VI.
+
+## Decision, 8 Dec 2026: deeper lessons in a book voice
+
+The user asked for more depth (the full picture of each topic, its categories, and how it connects to LeetCode
+problems) and for language that reads like a book rather than a form. Every lesson was rewritten accordingly, and each
+lesson with a practice list now solves several of its problems in full. Worked solutions are tested against the
+statements' examples and brute forces (`tests/test_worked.py`). Delivered as one update rather than part by part, at
+the user's request.

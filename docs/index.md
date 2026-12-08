@@ -5,16 +5,17 @@ until you can sit down with a problem you've never seen, work out a solution, an
 
 ## How it works
 
-- **There's one path.** Lessons are numbered, and each one only uses what came before it. The first time through,
-  read them in order.
-- **One new idea per lesson.** Each lesson starts by reminding you what you already know, and ends with one new thing
-  you can do.
-- **We always start with the slow way.** Every technique shows up as the fix for something wasteful in the obvious
-  solution, so you see *why* it exists, not just *what* it is.
-- **Practice comes in a ladder.** Each lesson ends with a short list of LeetCode problems. Each one changes one thing
-  from the one before, so the steps stay small.
-- **All the code is tested.** Every piece of Python you see is copied from a file that's checked automatically,
-  including tricky inputs and comparisons with a simple slow version on thousands of random cases.
+There's one path. The lessons are numbered, and each one uses only what came before it, so the first time through, read them in order.
+Every technique appears as the fix for something wasteful in the obvious solution, so you see *why* it exists, not just what it is.
+
+Each lesson gives you the full picture of its topic: the idea worked through by hand, the families of problems it solves, the signs that
+point to it in a problem statement, and the argument for why it's correct and what it costs. Then it solves several real LeetCode problems
+in full, including the first idea most people try and why it fails, and ends with a practice list ordered from easy to interview level.
+
+All the code is tested. Every piece of Python on these pages is included from a file that's checked automatically. The worked LeetCode
+solutions are run against the examples printed in each problem statement, and, wherever possible, against a slow but plainly correct
+version on hundreds of random inputs. Graph algorithms are also compared with the independent NetworkX library, and many classic algorithms
+with the open-source TheAlgorithms collection.
 
 ## The path
 
@@ -32,7 +33,7 @@ until you can sit down with a problem you've never seen, work out a solution, an
 
 Do Part VIII before Part VII: the interview lessons only need Parts II to VI, and Part VII is for later.
 
-**Tiers.** *Core* lessons cover what most coding interviews expect. *Extended* lessons are for harder rounds, once
+The lessons come in tiers. *Core* lessons cover what most coding interviews expect. *Extended* lessons are for harder rounds, once
 you're comfortable with Core. *Reference* notes briefly describe topics that rarely come up.
 
 ## Where to start

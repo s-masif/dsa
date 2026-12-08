@@ -2,70 +2,75 @@
 
 *Core · about 15 minutes · no earlier lessons needed*
 
-**After this lesson you'll be able to** use each part of a lesson, work through a practice ladder, and plan your
-reviews.
+This handbook is meant to be read in order, a lesson at a time, with a pencil nearby. Each lesson takes one idea, shows where it comes
+from, explains why it works, and then puts it to use on real interview problems. The ideas build on each other, so a lesson near the end
+leans on many before it, and the links at the top of every lesson tell you which ones. This short first lesson explains how the lessons are
+put together and how to get the most out of them, because the way you study matters at least as much as how much you read.
 
-## What every lesson looks like
+## What a lesson looks like
 
-Every lesson has the same parts in the same order, so you always know where to look.
+Every lesson follows the same shape, so after a few you'll know where to look for what.
 
-| Part | What it does for you |
-| --- | --- |
-| *You already know* | Reminds you which earlier ideas this lesson uses, with links. If one feels shaky, revisit it first. |
-| The problem | A real task and the obvious way to solve it, so you can see what's slow or wasteful about it. |
-| The idea | The fix, in plain words, often with an everyday comparison. |
-| See it work | A small example you can step through, showing every variable at every step. |
-| Why it works | A short reason the idea is always right. It's what you'll say in an interview. |
-| The code | Tested Python. First written by hand, then with Python's standard library where that's better. |
-| Time and memory | How fast it runs and how much memory it needs, worked out step by step rather than just stated. |
-| Common mistakes | The bugs people really write, and the inputs that catch them. |
-| When to reach for it | The clues in a problem that point to this idea, and the ones that point away from it. |
-| Practice | LeetCode problems in a deliberate order. |
-| Quick check | One or two questions. If you can answer them without looking back, move on. |
+It opens without a heading, with a situation and the obvious way to handle it, and shows what goes wrong with the obvious way: too slow, too
+much memory, or simply incorrect. Then comes *the idea*, usually worked through by hand on a small example before any general rule is stated,
+because a rule is much easier to remember once you've seen it happen. Many lessons include a small step-through visual: press *Step* and watch
+every variable change.
+
+After the idea comes the tested code, and then the two questions every interviewer will ask: *why does it work?* and *what does it cost?* The
+answers are argued, not just stated, because the argument is what you'll need when a problem doesn't quite match anything you've seen.
+
+Next, the lesson maps out *the kinds* of problems the idea solves. Techniques come in families, and recognising which family a problem belongs to is
+often the whole difficulty. A section called *spotting it in a problem* lists the words and constraints that point to the technique, and the
+look-alikes that point away from it.
+
+Then come the *worked problems*: two to five real LeetCode problems, each solved in full. You'll see what the problem asks, in plain words; the first
+idea most people try and why it fails; the idea that works; the code; its cost; and the edge cases worth testing. Every one of these solutions is
+checked automatically against the examples printed in the problem statement and, wherever possible, against a slow but obviously correct brute force on
+hundreds of random inputs.
+
+Finally, *mistakes people make* lists the bugs that really happen, the *practice* list gives more problems in a deliberate order (problems solved in the
+lesson are marked), and *check yourself* asks a few questions with hidden answers. If you can answer them without looking back, you're ready to move on.
 
 ## How to read a lesson
 
-1. **Read the problem, then stop.** Before reading the idea, spend two minutes thinking how you would solve it.
-   Even a wrong guess makes the explanation stick better.
-2. **Open every "Try it first" box only after trying.** These boxes hide the next step on purpose.
-3. **Step through the visual yourself.** Before pressing *Step*, say what you expect the next state to be.
-4. **Type the code, don't copy it.** Then change one thing (a `<` to `<=`, say) and predict what breaks.
+Read the opening problem, then stop and spend two minutes thinking about how you'd solve it. Even a wrong guess makes the explanation stick far better
+than reading straight through. Treat the worked problems the same way: read what the problem asks, close the page, and try for ten minutes before reading
+the solution.
 
-## How to use a practice ladder
+When a lesson has a step-through visual, say out loud what you expect the next step to be before you press the button. When it has code, type it rather
+than copying it, then change one thing, a `<` to a `<=`, say, and predict what breaks. These small habits turn reading into understanding.
 
-Each lesson's practice list is ordered:
+## How to use a practice list
 
-| Step | Purpose |
-| --- | --- |
-| foundation | The technique in its plainest form. Solve this first. |
-| practice | The same idea with a small twist. |
-| variation | One assumption changes; you must adapt the idea. |
-| combine | Needs this idea plus an earlier one. |
-| stretch | Harder reasoning or a tighter limit. |
-| interview | A problem typical of a real interview round. |
+Each lesson's practice problems are ordered by purpose. A *foundation* problem uses the technique in its plainest form, and it's the one to solve first.
+*Practice* problems add a small twist. A *variation* changes one assumption, so you have to adapt the idea. *Combine* problems need this lesson's idea plus
+an earlier one. *Stretch* problems need harder reasoning or meet a tighter limit, and *interview* problems are typical of a real interview round.
 
-For each problem:
+For each problem, give yourself about 25 minutes. Start by writing down the brute-force idea and its cost, even if it's obviously too slow, because it gives
+you something to improve. If you're stuck, reread the lesson's *spotting it* section and try for ten more minutes. If you're still stuck, read one hint or the
+start of a published solution, close it, and finish on your own. After solving, write *one sentence* about what made it work. That sentence is what you'll
+review later.
 
-1. Give yourself **25 minutes**. Write down your brute-force idea and its cost first.
-2. If stuck, reread the lesson's *When to reach for it* section, then try 10 more minutes.
-3. Still stuck: read one hint or the start of a solution, close it, and finish on your own.
-4. After solving, write **one sentence** about what made it work. That sentence is what you review later.
-
-You don't need to finish every problem in a ladder before moving on. The first three are the minimum; come back for the
-rest during review.
+You don't have to finish every problem before moving on. The worked problems plus the first two or three practice problems are a good minimum; come back for
+the rest during review.
 
 ## How to review
 
-Forgetting is normal; planned review fixes it.
-
-- **Next day:** re-solve the *foundation* problem from memory, without the lesson open.
-- **One week later:** re-solve one *practice* or *variation* problem.
-- **End of each part:** do the part review. Its problems don't say which technique to use, which is exactly the skill
-  interviews test.
+Forgetting is normal, and planned review is the fix. The day after a lesson, re-solve one of its worked problems from memory, without the lesson open. A week
+later, re-solve a practice or variation problem. At the end of each part, do the part review. Its problems don't say which technique to use, which is exactly
+the skill interviews test: recognising the idea when nobody names it.
 
 ## A realistic pace
 
-At one lesson every one or two days, plus practice, the Core path takes a few months. Going faster rarely helps: the
-goal is to be able to *derive* solutions, which takes repetition, not speed.
+At one lesson every day or two, plus practice, the core path takes a few months. Going faster rarely helps. The goal isn't to have seen every technique, but to
+be able to *work out* a solution in front of someone, and that comes from repetition and from explaining things to yourself, not from speed.
+
+## Check yourself
+
+??? question "What should you do before reading a worked problem's solution?"
+    Read what it asks, close the page, and try it yourself for about ten minutes, starting with a brute-force idea and its cost.
+
+??? question "What's the point of writing one sentence after solving a problem?"
+    It captures what made the solution work, and it's what you review later, much faster than re-reading the whole solution.
 
 <div class="done-box" data-lesson="0.1"></div>

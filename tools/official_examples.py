@@ -56,21 +56,54 @@ def examples_for(pid: int, dirs: dict) -> list[dict]:
     text = _fetch(dirs[pid] + "/README_EN.md", full=True)
     text = html.unescape(re.sub(r"<[^>]+>", "", text))
     found = []
-    for m in re.finditer(r"Input:\s*(.+?)\n\s*Output:\s*(.+?)\n", text):
+    pattern = r"Input:\s*(.+?)\n\s*Output:\s*(.+?)\n"
+    # a value spread over several lines (grids): "board = " then lines starting with "[" or ",[" -> one line
+    text = re.sub(r"(Input:[^\n]*=[ \t]*\[?)[ \t]*\n((?:[ \t]*[\[\],].*\n)+)", lambda m: m.group(1) + " " +
+                  "".join(x.strip() for x in m.group(2).splitlines()) + "\n", text)
+    text = re.sub(r"(Output:)[ \t]*\n((?:[ \t]*[\[\],].*\n)+)", lambda m: m.group(1) + " " +
+                  "".join(x.strip() for x in m.group(2).splitlines()) + "\n", text)
+    for m in re.finditer(pattern, text):
         raw_in, raw_out = m.group(1).strip(), m.group(2).strip()
         try:
             args = split_args(raw_in) if "=" in raw_in else {"input": parse_value(raw_in)}
-            expected = parse_value(raw_out)
         except (json.JSONDecodeError, ValueError):
             continue  # design-style examples (lists of calls) are skipped
+        try:
+            expected = parse_value(raw_out)
+        except (json.JSONDecodeError, ValueError):
+            # in-place problems print "5, nums = [1,1,2,_,_]": a count k and the first k cells ("_" = don't care)
+            m2 = re.fullmatch(r"(\d+), \w+ = \[(.*)\]", raw_out)
+            if not m2:
+                continue
+            cells = [c.strip() for c in m2.group(2).split(",") if c.strip()]
+            expected = {"k": int(m2.group(1)), "prefix": [parse_value(c) for c in cells if c != "_"]}
         found.append({"input": args, "output": expected, "raw_input": raw_in, "raw_output": raw_out})
+    # design problems: a list of operation names, a list of argument lists, and a list of results
+    for m in re.finditer(r"Input:?\s*\n\s*(\[.*\])\s*\n\s*(\[.*\])\s*\n\s*Output:?\s*(\[.*\])", text):
+        try:
+            ops, args, out = (parse_value(m.group(k).replace("null", "null")) for k in (1, 2, 3))
+        except (json.JSONDecodeError, ValueError):
+            continue
+        found.append({"design": True, "ops": ops, "args": args, "output": out,
+                      "raw_input": m.group(1) + " " + m.group(2), "raw_output": m.group(3)})
     return found
+
+
+def all_ids() -> list[int]:
+    """The fixed list above plus every problem solved in src/dsa/worked."""
+    sys.path.insert(0, str(ROOT / "src"))
+    from dsa.worked import load_all
+    return sorted(set(IDS) | set(load_all()))
 
 
 if __name__ == "__main__":
     dirs = _doocs_dirs()
+    old = json.loads((ROOT / "data" / "official_examples.json").read_text(encoding="utf-8"))
     data = {}
-    for pid in IDS:
+    for pid in all_ids():
+        if old.get(str(pid)):  # keep what we have; retry problems with no examples yet
+            data[str(pid)] = old[str(pid)]
+            continue
         ex = examples_for(pid, dirs)
         data[str(pid)] = ex
         print(pid, len(ex))

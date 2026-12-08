@@ -1,15 +1,15 @@
 # 1.1 Python values, names and references
 
-*Core · about 25 minutes · builds on basic Python*
+*Core · about 30 minutes · builds on basic Python*
 
-**You already know** how to write variables, lists, loops and functions in Python.
+You already know how to write variables, lists, loops and functions in Python. This lesson is about something underneath all of them that
+most tutorials skip: what a variable actually *is*. Getting this picture right prevents a whole class of bugs that show up again and again in
+algorithm code, from grids where changing one cell changes a whole column, to backtracking searches where every saved answer mysteriously turns
+out the same. By the end you'll be able to look at a line of code and say which objects are shared, and which changes will be visible elsewhere.
 
-**After this lesson you'll be able to** predict when two variables share the same object, which changes are visible
-through both, and avoid the three bugs this causes most often in algorithm code.
+## A surprising grid
 
-## The problem
-
-Here's a classic first attempt at making a 3 × 3 grid of zeros and setting one cell:
+Here's a natural first attempt at making a 3 × 3 grid of zeros and setting one cell:
 
 ```pycon
 >>> grid = [[0] * 3] * 3
@@ -18,13 +18,14 @@ Here's a classic first attempt at making a 3 × 3 grid of zeros and setting one 
 [[1, 0, 0], [1, 0, 0], [1, 0, 0]]
 ```
 
-One assignment changed three rows. To see why, you need one idea: **a Python variable is a name attached to an
-object, not a box that holds a value.**
+One assignment changed three rows. To understand why, you need a single idea: a Python variable is a *name attached to an object*, not a box
+that holds a value.
 
 ## The idea: names point at objects
 
-Think of objects as things on a table and names as sticky labels. `a = [1, 2]` creates a list object and sticks the
-label `a` on it. `b = a` does **not** copy the list; it sticks a second label, `b`, on the same object.
+Picture the objects as things on a table, and names as sticky labels. `a = [1, 2]` creates a list object and sticks the label `a` on it. Then
+`b = a` does *not* copy the list. It sticks a second label, `b`, on the same object. Change the object through one label, and you'll see the
+change through the other:
 
 ```pycon
 >>> a = [1, 2]
@@ -36,7 +37,8 @@ label `a` on it. `b = a` does **not** copy the list; it sticks a second label, `
 True
 ```
 
-`is` asks "are these the same object?", while `==` asks "do these have equal contents?".
+Python has two different questions for comparing things. `is` asks "are these the same object?", and `==` asks "do these have equal contents?".
+Two separate lists can be equal without being the same object:
 
 ```pycon
 >>> c = [1, 2, 3]
@@ -46,11 +48,9 @@ True
 
 ### Changing an object versus moving a label
 
-There are two very different things a line of code can do:
-
-- **Mutate** an object: change it in place, such as `lst.append(x)`, `lst[i] = x`, `d[key] = v`, `s.add(x)`. Every
-  name attached to that object sees the change.
-- **Rebind** a name: `x = something`. This moves one label to another object. No other name is affected.
+A line of code can do one of two very different things. It can *mutate* an object, changing it in place: `lst.append(x)`, `lst[i] = x`,
+`d[key] = v`, `s.add(x)`. Every name attached to that object sees the change. Or it can *rebind* a name, with `x = something`, which moves one
+label onto another object and affects no other name.
 
 ```pycon
 >>> a = [1, 2]
@@ -64,16 +64,13 @@ There are two very different things a line of code can do:
 [1, 2, 3]
 ```
 
-The last case surprises many people: for lists, `b += [3]` changes the list in place, so `a` sees it, while
-`b = b + [3]` creates a new list.
+The last case surprises many people. For lists, `b += [3]` changes the list in place, so `a` sees it, while `b = b + [3]` builds a new list. They
+look almost the same and behave differently.
 
-### Mutable and immutable types
+### Objects that can't change
 
-Some objects can't be changed at all; every "change" builds a new object.
-
-| Immutable (can't change) | Mutable (can change in place) |
-| --- | --- |
-| `int`, `float`, `bool`, `str`, `tuple`, `frozenset`, `None` | `list`, `dict`, `set`, `collections.deque`, your own class instances |
+Some objects can't be changed at all, and every "change" to them builds a new object. Numbers, strings, tuples, `frozenset` and `None` are like
+this; they're called *immutable*. Lists, dictionaries, sets, deques and instances of your own classes can be changed in place; they're *mutable*.
 
 With immutable objects, sharing is never a problem, because nobody can change the shared object:
 
@@ -85,12 +82,13 @@ With immutable objects, sharing is never a problem, because nobody can change th
 ('abc', 'abcd')
 ```
 
-Dict keys and set members must be *hashable*, which for built-in types means immutable (lesson 5.1 explains why).
-That's why a tuple can be a dict key but a list can't.
+This distinction also decides what can be a dictionary key or a set member. Keys must be *hashable*, which for built-in types means immutable.
+Lesson 5.1 explains why: a hash map finds a key by a number computed from its contents, and if the contents could change, the key would be lost.
+That's why a tuple can be a key and a list can't.
 
 ## Why the grid went wrong
 
-`[0] * 3` makes one list `[0, 0, 0]`. Then `[row] * 3` makes a list holding **three references to that one row**.
+Now the grid makes sense. `[0] * 3` makes one list, `[0, 0, 0]`. Then `[row] * 3` makes a list holding three references to *that one row*:
 
 ```mermaid
 flowchart TB
@@ -100,7 +98,7 @@ flowchart TB
   L --> R
 ```
 
-Setting `grid[0][0]` mutates that single row, which all three positions share. The fix builds a new row each time:
+Setting `grid[0][0]` mutates that single row, which all three positions share. The fix builds a fresh row each time, with a comprehension:
 
 ```pycon
 >>> grid = [[0] * 3 for _ in range(3)]
@@ -109,12 +107,12 @@ Setting `grid[0][0]` mutates that single row, which all three positions share. T
 [[1, 0, 0], [0, 0, 0], [0, 0, 0]]
 ```
 
-The inner `[0] * 3` is fine because integers are immutable: sharing the same `0` object is harmless.
+The inner `[0] * 3` is fine. It also shares objects, three references to the same `0`, but integers are immutable, so sharing them is harmless.
 
 ## Passing objects to functions
 
-A function parameter is just another name attached to the caller's object. So a function **can mutate** what you pass
-in, but **rebinding** the parameter has no effect outside.
+A function's parameter is just another name attached to the caller's object. So a function *can* mutate what you pass in, and the caller will see
+the change, but *rebinding* the parameter has no effect outside the function:
 
 ```pycon
 >>> def add_one(items):
@@ -129,11 +127,9 @@ in, but **rebinding** the parameter has no effect outside.
 [1]
 ```
 
-In algorithm code this matters in two places:
-
-1. **Backtracking** (lesson 16.1) builds one list step by step. When you save it as an answer, save a **copy**
-   (`path[:]` or `list(path)`), or every saved answer will change when `path` changes later.
-2. **Functions that "return a new list"** shouldn't secretly modify their input. Say in a comment if they do.
+In algorithm code this matters in two places. The first is backtracking (lesson 16.1), which builds one list step by step and saves it whenever it's a
+complete answer. If you save the list itself, every saved answer is the same object, and they'll all change as the search goes on. Save a *copy*,
+with `path[:]` or `list(path)`:
 
 ```pycon
 >>> answers, path = [], []
@@ -152,11 +148,14 @@ In algorithm code this matters in two places:
 [[1], [1, 2]]
 ```
 
+The second is functions that are supposed to return a new list. If they change their input along the way, the caller gets a surprise. When a function
+does change its input on purpose, say so in a comment.
+
 ## Copies: shallow and deep
 
-- `lst[:]`, `list(lst)`, `lst.copy()`, `dict(d)`, `set(s)` make a **shallow copy**: a new outer object whose items are
-  the same objects as before.
-- `copy.deepcopy(x)` copies all the way down.
+`lst[:]`, `list(lst)`, `lst.copy()`, `dict(d)` and `set(s)` all make a *shallow* copy: a new outer object, whose items are the same objects as before. For a
+list of numbers, that's a complete copy. For a list of lists, the outer list is new but the inner lists are shared. `copy.deepcopy(x)` copies all the way
+down.
 
 ```pycon
 >>> import copy
@@ -168,19 +167,17 @@ In algorithm code this matters in two places:
 (9, 1)
 ```
 
-For a grid of numbers, `[row[:] for row in grid]` is the usual way to copy it: new rows, and the numbers inside are
-immutable so sharing them is safe.
+For a grid of numbers, `[row[:] for row in grid]` is the usual way to copy: new rows, and the numbers inside are immutable, so sharing them is safe.
+`deepcopy` works too, but it's slower and rarely needed.
 
-## Common mistakes
+## Mistakes people make
 
-| Mistake | What happens | Fix |
-| --- | --- | --- |
-| `[[0] * m] * n` | All rows are the same row | `[[0] * m for _ in range(n)]` |
-| Saving `path` instead of `path[:]` | All saved answers change later | Save a copy |
-| `def f(x, seen=[])` | The default list is created once and shared by every call | Use `seen=None`, then `if seen is None: seen = []` |
-| `if x is 5` or `if s is "abc"` | May work by accident, fails elsewhere | Use `==` for values; `is` only for `None` |
+Four mistakes cover most of the trouble. Writing `[[0] * m] * n` makes every row the same row; use a comprehension. Saving `path` instead of `path[:]`
+makes every saved answer change later. Writing a function with a mutable default, like `def f(x, seen=[])`, creates the default list *once*, when the
+function is defined, and shares it between every call; use `seen=None` and create the list inside. And comparing values with `is`, as in `if x is 5`,
+sometimes works by accident and fails elsewhere; use `==` for values and keep `is` for `None`.
 
-The mutable default is worth seeing once:
+The mutable default is worth seeing once, because it looks so innocent:
 
 ```pycon
 >>> def remember(x, seen=[]):
@@ -193,19 +190,19 @@ The mutable default is worth seeing once:
 [1, 2]
 ```
 
-## When this matters
+## Where this matters
 
-Every time you see a **nested list**, a **list saved inside a loop**, a **default argument**, or a function that
-**receives a list and changes it**, stop and ask: *which objects are shared here?*
+Whenever you see a **nested list**, a **list saved inside a loop**, a **default argument**, or a function that **receives a list and changes it**, stop and
+ask: *which objects are shared here?* That one question prevents most of the bugs in this lesson.
 
-## Quick check
+## Check yourself
 
 ??? question "After `a = [1, 2]; b = a; a = a + [3]`, what's `b`?"
     `[1, 2]`. `a + [3]` builds a new list and moves the label `a` to it; `b` still points at the old list.
 
 ??? question "After `t = (1, [2]); t[1].append(3)`, what's `t`? Is that allowed if tuples are immutable?"
-    `(1, [2, 3])`. The tuple can't change *which* objects it holds, but the list it holds is mutable and can change.
-    (Such a tuple also can't be a dict key, because its contents could change.)
+    `(1, [2, 3])`. The tuple can't change *which* objects it holds, but the list it holds is mutable and can change. (Such a tuple also can't be a dictionary
+    key, because its contents could change.)
 
 ```pycon
 >>> t = (1, [2])

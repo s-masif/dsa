@@ -2,9 +2,9 @@
 
 *Core · several sessions · builds on Parts II to V*
 
-**After this review you'll be able to** recognise a graph inside a problem and pick the right search.
-
-Work as in the [Part II review](../core/part-2-review.md): routine first, technique and reason second, hint last.
+The problems here don't say "graph". Recognising the graph inside a problem, deciding what the nodes and edges are, and then picking the
+right search is the skill this review practises. Work as in the [Part II review](../core/part-2-review.md): the routine first, then the
+technique and the reason it fits, and only then the hint.
 
 ## From clues to techniques
 
@@ -21,9 +21,9 @@ Work as in the [Part II review](../core/part-2-review.md): routine first, techni
 
 ### Questions that separate look-alikes
 
-- **What are the nodes?** Often not given: cells, words, states. Decide nodes and edges before choosing an algorithm.
-- **BFS or Dijkstra?** Are all steps equally expensive? BFS. Different costs? Dijkstra.
-- **Union-Find or DFS for components?** Edges arriving over time, or only connectivity questions: Union-Find. Need the
+- *What are the nodes?* Often not given: cells, words, states. Decide nodes and edges before choosing an algorithm.
+- *BFS or Dijkstra?* Are all steps equally expensive? BFS. Different costs? Dijkstra.
+- *Union-Find or DFS for components?* Edges arriving over time, or only connectivity questions: Union-Find. Need the
   actual paths or distances: DFS/BFS.
 
 ## Mixed practice

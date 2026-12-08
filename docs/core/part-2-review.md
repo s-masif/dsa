@@ -2,14 +2,13 @@
 
 *Core · several sessions · builds on all of Part II*
 
-**You already know** a dozen techniques, each learned in a lesson that told you which one to use.
-
-**After this review you'll be able to** choose the technique yourself from the problem statement, which is the skill an
-interview actually tests.
+Every lesson in Part II told you which technique it was about, so every problem in it came with a big hint. Real interviews don't. The
+problems on this page are a mix from the whole part, and the skill they practise is choosing the technique yourself from the problem
+statement, which is exactly what an interview tests.
 
 ## How to use this page
 
-1. Read only the problem's one-line summary below and the full statement on LeetCode. **Don't open the hint.**
+1. Read only the problem's one-line summary below and the full statement on LeetCode. Don't open the hint.
 2. Follow the routine from [lesson 0.2](../start/solving-unseen-problems.md): examples, brute force, find the waste.
 3. Use the clue table below to pick a technique, and say *why* it fits.
 4. Only then open the hint and compare.
@@ -45,12 +44,12 @@ These are starting points, not rules. Several techniques often work; compare the
 
 ### Questions that separate look-alikes
 
-- **Sliding window or prefix sums + hash map?** Can numbers be negative (or zero, for "at least" rules)? Then the
+- *Sliding window or prefix sums + hash map?* Can numbers be negative (or zero, for "at least" rules)? Then the
   window rule isn't monotonic: use prefix sums.
-- **Hash map or two pointers for a pair?** Is the input sorted, or is O(1) extra space required? Two pointers.
+- *Hash map or two pointers for a pair?* Is the input sorted, or is O(1) extra space required? Two pointers.
   Must original indices be returned from unsorted input? Hash map.
-- **Monotonic stack or deque?** Do items also expire from the old end (a window)? Deque.
-- **Binary search on an array or on the answer?** Are you looking for a position in given data, or for the smallest
+- *Monotonic stack or deque?* Do items also expire from the old end (a window)? Deque.
+- *Binary search on an array or on the answer?* Are you looking for a position in given data, or for the smallest
   number that makes a check succeed?
 
 ## Mixed practice
@@ -59,7 +58,7 @@ These are starting points, not rules. Several techniques often work; compare the
 
 Also revisit any **stretch** or **interview** problem from Part II lessons that you skipped.
 
-## Quick check
+## Check yourself
 
 ??? question "A problem asks for the longest subarray with sum at most k; values can be negative. Which technique, and why not the other obvious one?"
     Not a sliding window: with negative values, removing an item can increase the sum, so shrinking isn't safe.

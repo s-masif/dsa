@@ -28,6 +28,11 @@ python -m zensical serve            # preview at http://localhost:8000
 
 Planted-bug check (slow, optional): `python tools/mutation_check.py`.
 
+Worked solutions: `src/dsa/worked/lUU_L.py` holds the LeetCode problems solved in lesson UU.L, each registered with
+`@lc(...)` (or `lc(...)(fn)`). After adding one, run `python tools/official_examples.py` (needs network) to store the
+problem statement's examples, then `python -m pytest tests/test_worked.py`. Read an established solution first with
+`python tools/ref_solution.py <number>`.
+
 Adding problems: edit `data/problems.yaml`, then `bash tools/fetch_index.sh && python tools/problems.py verify`
 (needs network) and commit `data/problem_checks.json`.
 
@@ -37,9 +42,10 @@ Adding problems: edit `data/problems.yaml`, then `bash tools/fetch_index.sh && p
 | --- | --- |
 | `docs/` | Lessons (Markdown). Code is included from `src/` with `--8<--` markers, never pasted. |
 | `src/dsa/` | Tested Python for every lesson, plus `TRACES` used by the step-through visuals |
+| `src/dsa/worked/` | The LeetCode problems solved in full in each lesson, registered for `tests/test_worked.py` |
 | `tests/` | pytest suite, including a runner for every `>>>` example in `docs/` |
 | `data/problems.yaml` | Practice problems: number, title, difficulty, ladder step, our own summary |
-| `tools/` | Problem verification, list generation, trace generation |
+| `tools/` | Problem verification, list generation, trace generation, statement examples, reading reference solutions |
 | `CURRICULUM.md` | The learning order (source of truth) |
 
 Fallback: if Zensical causes trouble, `pip install mkdocs-material` and convert `zensical.toml` to `mkdocs.yml`

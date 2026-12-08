@@ -2,10 +2,9 @@
 
 *Core · about 30 minutes · builds on [36.1](routine.md)*
 
-**You already know** how to find a solution and argue its correctness on paper.
-
-**After this lesson you'll be able to** explain an algorithm in a way an interviewer can follow, justify why it's
-correct, and defend its complexity, including the parts that look worse than they're.
+Finding a solution is half of a coding interview. The other half is explaining it so that the interviewer can follow, believes it's correct, and
+agrees with your cost analysis, including the parts that look more expensive than they are. This lesson is about that explanation: what to say, in
+what order, and how to defend it when questioned.
 
 ## Explain the idea before the code
 
@@ -40,10 +39,10 @@ handbook has a one-sentence reason; these are worth memorising as reasoning, not
 State time and **extra** space separately, and say which variable is which ("n is the number of words, L the longest
 word"). Expect challenges on three things:
 
-- **A nested loop that's actually linear.** Explain with the total count: "left only moves forward, so across the
+- A nested loop that's actually linear. Explain with the total count: "left only moves forward, so across the
   whole run the inner loop runs at most n times" (lessons 7.2, 10.3).
-- **Hidden costs.** Slicing, `in` on a list, string `+=`, sorting inside a loop. Mention them before you're asked.
-- **Average versus worst case.** "Hash lookups are O(1) on average; in the worst case O(n)" (lesson 5.1).
+- Hidden costs. Slicing, `in` on a list, string `+=`, sorting inside a loop. Mention them before you're asked.
+- Average versus worst case. "Hash lookups are O(1) on average; in the worst case O(n)" (lesson 5.1).
   "Quickselect is O(n) expected with a random pivot" (lesson 15.3).
 
 ## Talking while coding
@@ -53,7 +52,7 @@ word"). Expect challenges on three things:
 - When you write something subtle, flag it: "Checking before storing, so an item doesn't pair with itself."
 - If you go quiet to think, say so: "Let me think about the edge case for a moment."
 
-## Quick check
+## Check yourself
 
 ??? question "Give the three-sentence explanation for Two Sum with a hash map."
     Observation: for each number, the partner it needs is target − number. Method: walk the list, and for each number

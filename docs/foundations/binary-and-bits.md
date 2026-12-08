@@ -2,10 +2,9 @@
 
 *Core · about 30 minutes · builds on [3.1](logs-and-powers.md)*
 
-**You already know** powers of two and that log₂ n counts halvings.
-
-**After this lesson you'll be able to** read and write small binary numbers and use the six bitwise operators on
-them. You need this for subset enumeration (lesson 16.1), bitmask DP (lesson 29.1) and bit tricks (lesson 30.1).
+Computers store whole numbers in binary, as strings of 0s and 1s, and Python lets you work on those bits directly with six operators. You
+don't need this for most problems, but a few families depend on it: listing every subset of a set, dynamic programming over subsets, and a set of
+classic bit tricks. This lesson covers reading and writing small binary numbers and what each operator does, with the facts the later lessons rely on.
 
 ## Binary is base 2
 
@@ -97,7 +96,7 @@ from 0 to 2ⁿ − 1 visits every subset exactly once.
 (`mask >> i & 1` works because `>>` binds more tightly than `&`. But `==`, `<` and the other comparisons bind
 *more* tightly than `&`, `|` and `^`, so always write `(x & 1) == 0`, never `x & 1 == 0`.)
 
-## Quick check
+## Check yourself
 
 ??? question "What does `x & (x - 1)` do? Try x = 12."
     It clears the lowest set bit. 12 = 1100, 11 = 1011, AND gives 1000 = 8. A loop that repeats it until x is 0

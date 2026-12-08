@@ -2,12 +2,12 @@
 
 *Core · about 35 minutes · builds on [2.1](counting-steps.md)*
 
-**You already know** how to count the steps of a loop as a formula such as n² + n or n(n − 1)/2.
+The last lesson produced formulas like n² + n or n(n − 1)/2. Exact formulas are more detail than we usually want: what matters is how
+the cost *grows* as the input grows, whether doubling n doubles the work, quadruples it, or barely changes it. Big-O notation keeps exactly
+that and throws the rest away. This lesson shows how to simplify a formula correctly, what O, Ω and Θ each mean, and how to use them to
+predict, before writing any code, whether a solution will be fast enough.
 
-**After this lesson you'll be able to** simplify such formulas into O(...) form correctly, explain what O, Ω and Θ
-mean, and use them to predict whether a solution is fast enough.
-
-## The problem
+## Where it starts
 
 Exact step counts are fussy. Is `count_pairs` n(n − 1)/2 or n²/2? Does one extra comparison per loop matter? For
 deciding whether a solution is fast enough, these details don't matter. What matters is **the shape of the growth**:
@@ -45,9 +45,9 @@ When you state a cost, give the tightest bound you can justify.
 
 ### Omega and Theta
 
-- **Ω (Omega)** is the matching lower bound: f(n) is Ω(g(n)) if, from some size on, f(n) ≥ c · g(n) for a constant
+- Ω (Omega) is the matching lower bound: f(n) is Ω(g(n)) if, from some size on, f(n) ≥ c · g(n) for a constant
   c > 0. "Grows at least as fast as."
-- **Θ (Theta)** means both: f(n) is Θ(g(n)) if it's O(g(n)) and Ω(g(n)). "Grows exactly like, up to constants."
+- Θ (Theta) means both: f(n) is Θ(g(n)) if it's O(g(n)) and Ω(g(n)). "Grows exactly like, up to constants."
 
 n(n − 1)/2 is Θ(n²): for n ≥ 2 it lies between n²/4 and n²/2. In interviews people say "O(n²)" when they mean
 Θ(n²); that's fine as long as you know the bound is tight.
@@ -89,9 +89,9 @@ will probably be too slow and you need O(n log n) or better.
 
 ## Combining costs
 
-- **Sequence adds:** O(n) then O(n²) is O(n + n²) = O(n²).
-- **Nesting multiplies:** an O(n) loop whose body is O(log n) costs O(n log n).
-- **Several inputs keep their own letters:** looping over a list of size n and, inside, a list of size m is
+- Sequence adds: O(n) then O(n²) is O(n + n²) = O(n²).
+- Nesting multiplies: an O(n) loop whose body is O(log n) costs O(n log n).
+- Several inputs keep their own letters: looping over a list of size n and, inside, a list of size m is
   O(n · m), not O(n²).
 
 ## Space complexity
@@ -100,17 +100,14 @@ The same notation measures **extra memory**. The [running-minimum solution](../s
 two variables whatever the input size: **O(1) extra space**. Building a set of all items uses **O(n)** extra space. We
 usually don't count the input itself, and we say "extra" or "auxiliary" to make that clear.
 
-## Common mistakes
+## Mistakes people make
 
-| Mistake | Correction |
-| --- | --- |
-| "Two loops, so O(n²)" | Count what the inner loop really does (lesson 2.1, pattern 6) |
-| Writing O(2n) or O(n² + n) | Simplify: O(n), O(n²) |
-| Forgetting hidden loops (`in` on a list, slicing, `sum`) | Count them as O(n) each |
-| Calling everything with a log "fast" | O(n log n) is fine; O(n² log n) usually isn't for n = 10⁵ |
-| Merging different sizes into one n | Keep n and m separate |
+The most common mistake is to see two nested loops and say O(n²) without counting what the inner loop really does; lesson 2.1's
+sixth pattern shows a nested loop that's linear. Writing O(2n) or O(n² + n) is the next one: simplify to O(n) and O(n²). Forgetting hidden
+loops, such as `in` on a list, slicing or `sum`, undercounts; each is O(n). Treating everything with a log in it as fast is risky: O(n log n)
+is fine, but O(n² log n) usually isn't for n = 10⁵. And merging two different sizes into one n hides the real cost; keep n and m separate.
 
-## Quick check
+## Check yourself
 
 ??? question "Simplify 5n log n + 100n + 7."
     O(n log n). For large n, n log n grows faster than n, and constants are dropped.

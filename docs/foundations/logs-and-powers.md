@@ -2,10 +2,9 @@
 
 *Core · about 20 minutes · builds on [2.2](big-o.md)*
 
-**You already know** that halving a number until it reaches 0 takes about log₂ n steps.
-
-**After this lesson you'll be able to** say what a logarithm counts, estimate log₂ of any number quickly, and
-recognise the code shapes that produce O(log n).
+Logarithms have a reputation for being difficult, but in algorithms they mean one simple thing: how many times you can halve a number
+before it reaches 1. That count turns up whenever an algorithm throws away half of what's left, which is why binary search, balanced trees and
+heaps are so fast. This lesson explains what a logarithm counts, how to estimate one in your head, and which code shapes produce O(log n).
 
 ## The idea: a logarithm counts halvings
 
@@ -53,7 +52,7 @@ log₃ n, log₂ n and log₁₀ n differ only by a constant factor (for example
 | 2^(h+1) − 1 | Most nodes in a binary tree of height h | Trees (lesson 17.1) |
 | 1 + 2 + 4 + … + 2ᵏ = 2^(k+1) − 1 | Doubling sums | Lesson 3.2 |
 
-## Quick check
+## Check yourself
 
 ??? question "Roughly how many steps does binary search need on a sorted list of 4 billion items?"
     About 32, because 4 billion ≈ 2³². Each step halves the range.

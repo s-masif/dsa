@@ -2,10 +2,9 @@
 
 *Core · about 25 minutes · builds on [2.1](counting-steps.md)*
 
-**You already know** that a loop whose inner part runs 0, 1, 2, … times adds those counts up.
-
-**After this lesson you'll be able to** evaluate the three sums that cover most loop analysis, and see why each one
-is true.
+When the inner loop of a program runs a different number of times on each pass of the outer loop, the total work is a sum: 1 + 2 + 3 + …,
+or 1 + 2 + 4 + 8 + …, or something similar. Three sums cover almost every loop you'll analyse in this handbook. This lesson shows each one, why
+it's true (with a picture rather than a formula to memorise), and the kind of code that produces it.
 
 ## Sum 1: 1 + 2 + … + n = n(n + 1)/2
 
@@ -67,7 +66,7 @@ The difference approaches a constant (about 0.577), so the growth is logarithmic
 | `size = 1; while size <= n: (size steps); size *= 2` | 1 + 2 + 4 + … | under 2n, Θ(n) |
 | `for d in range(1, n+1): for m in range(d, n+1, d): ...` | n/1 + n/2 + … + n/n | about n ln n, Θ(n log n) |
 
-## Quick check
+## Check yourself
 
 ??? question "What's 2 + 4 + 6 + … + 2n?"
     2(1 + 2 + … + n) = n(n + 1).

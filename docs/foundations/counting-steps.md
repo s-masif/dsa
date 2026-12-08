@@ -2,12 +2,12 @@
 
 *Core · about 30 minutes · builds on [1.2](python-containers.md)*
 
-**You already know** that some container operations are "constant" and others "linear" in the container's size.
+Before you can say whether a solution is fast enough, you need a way to measure it that doesn't depend on your laptop, your
+Python version or the weather. The measure this handbook uses is simple: count how many times the innermost line of the code runs, as a
+formula in n, the size of the input. This lesson teaches that counting on the handful of loop shapes that make up nearly all algorithm
+code. The next lesson turns the formulas into the O(...) notation you'll see everywhere.
 
-**After this lesson you'll be able to** look at a loop, or loops inside loops, and write down how many times the
-innermost line runs as a formula in *n*, the size of the input.
-
-## The problem
+## Where it starts
 
 Two solutions to the same task both pass your three test cases. Which one should you submit? Timing them on your laptop
 is unreliable: the answer changes with the machine and the input you happened to try. Instead we ask a question that
@@ -112,7 +112,7 @@ def has_duplicate(items):
     return False
 ```
 
-## Quick check
+## Check yourself
 
 ??? question "How many times does the body run? `for i in range(n): for j in range(i): ...`"
     0 + 1 + 2 + … + (n − 1) = n(n − 1)/2. Same as pattern 3, counted from the other side.

@@ -12,8 +12,8 @@ import dsa  # noqa: E402
 out = ROOT / "docs" / "traces"
 out.mkdir(parents=True, exist_ok=True)
 names = set()
-for mod in pkgutil.iter_modules(dsa.__path__):
-    m = importlib.import_module(f"dsa.{mod.name}")
+for mod in pkgutil.walk_packages(dsa.__path__, "dsa."):
+    m = importlib.import_module(mod.name)
     for name, make in getattr(m, "TRACES", {}).items():
         if name in names:
             raise SystemExit(f"duplicate trace name {name}")

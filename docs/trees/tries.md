@@ -1,21 +1,20 @@
 # 20.1 Tries
 
-*Core · about 30 minutes · builds on [17.1](binary-trees.md), [5.1](../core/hash-maps.md)*
+*Core · about 60 minutes · builds on [5.1](../core/hash-maps.md), [16.2](../recursion/backtracking-permutations.md), [17.1](binary-trees.md)*
 
-**You already know** trees and hash maps.
+A set of words answers "is this exactly a word?" instantly. But a lot of questions about words are about *beginnings*. Does any word
+start with `pre`? What are the first three products that begin with what the user has typed so far? Which words from a dictionary can be
+traced through a grid of letters, where every path you explore is a prefix of something? For these questions a plain set is little help:
+to answer "does any word start with `pre`?" you'd have to check every word.
 
-**After this lesson you'll be able to** store a set of words so that "is this a word?" and "does any word start with this?" are
-quick, however many words you store.
-
-## The problem
-
-You have 100,000 words and must answer many "does any word start with `pre`?" questions. A set answers "is `pre` a
-word?" quickly, but not prefix questions; scanning all words for each query is slow.
+A *trie* (usually pronounced "try", from re*trie*val) stores words in a way that makes prefixes the natural unit. Words that begin the same
+way share the same path from the root, so following a prefix is a walk of a few steps, however many words are stored. It's the structure
+behind autocomplete, spell checkers and many word-search puzzles.
 
 ## The idea: share common prefixes
 
-A **trie** (prefix tree) stores words as paths from the root, one character per edge. Words with a common prefix share
-the start of their path. A marker on a node says "a word ends here".
+A trie stores each word as a path from the root, one character per step. Words with a common beginning share the start of their path.
+Because a word can end in the middle of another (`car` inside `cart`), each node also needs a marker that says "a word ends here".
 
 ```mermaid
 flowchart TB
@@ -24,36 +23,124 @@ flowchart TB
   R --> D["d"] --> O["o"] --> G["g ($)"]
 ```
 
-(The words are cat, car, dog.) Here each node is simply a dict from character to child, and the key `"$"` marks the
-end of a word:
+These are the words cat, car and dog. In Python, the simplest way to build a node is a dictionary from character to child node, with a
+special key, here `"$"`, marking the end of a word.
 
 ```python
 --8<-- "dsa/u19_heaps.py:trie"
 ```
 
-**Time and memory:** insert, search and prefix check are **O(L)** for a word or prefix of length L, independent of how many words
-are stored. Space is O(total characters inserted) in the worst case, less when prefixes are shared. We compared
-it with a set of words and `str.startswith` on 1,000 random queries.
+Insert walks down the word, creating missing nodes along the way, and marks the last one. Search walks down the word and then checks the
+marker, because a path can exist without a word ending there: after inserting only `car`, the path `c → a` exists, but `ca` is not a word.
+A prefix check walks down the prefix and doesn't care about the marker.
 
-## Where tries help
+Each operation is **O(L)** for a word or prefix of length L, *independent of how many words are stored*. That's the trie's selling point.
+The memory is at most the total number of characters inserted, and less when words share prefixes. The tests compare this class with a set
+of words and `str.startswith` on 1,000 random queries.
 
-- **Prefix queries**, autocomplete, "word starts with".
-- **Searching many words at once** in a grid (Word Search II): walk the trie and the grid together, so all words
-  sharing a prefix are explored once.
-- **Wildcard search** such as `b.d`: at a `.`, try every child.
+## The kinds of trie problems
 
-## Common mistakes
+**Prefix questions.** "Does any word start with p?", "how many words start with p?", autocomplete. Store extra information in each node,
+such as a count or the first few words that pass through it, and a prefix query becomes a walk plus a lookup. Search Suggestions System
+below stores the first three words at each node.
 
-- Treating "the path exists" as "the word exists": `search` must check the end marker.
-- Forgetting that the end marker `"$"` isn't a real character (choose a key that can't appear in words).
+**Wildcard search.** Patterns like `b.d`, where `.` matches any letter. At a normal letter, follow one child; at a `.`, try every child.
+That's backtracking (lesson 16.1) over the trie. Add and Search Words below is this kind.
+
+**Searching for many words at once.** When you need to find many words in the same text or grid, put all of them in one trie and walk the
+trie and the text together. Every prefix shared by several words is explored only once, and paths that don't begin any word are abandoned
+immediately. Word Search II below is the classic, and it's one of the problems where a trie turns an impossibly slow solution into a fast one.
+
+**Bitwise tries.** A trie over the binary digits of numbers, one bit per level, answers questions like "which number in this set gives the
+largest XOR with x?" by walking down and preferring the opposite bit at each step. It's a specialised trick, but the same idea.
+
+## Spotting it in a problem
+
+The words are "**prefix**", "**starts with**", "**autocomplete**", "**suggestions**", "**dictionary of words**" together with lots of
+queries, and **wildcards** like `.` in search patterns. The strongest signal is a problem that asks you to look for **many words at once** in
+a grid or in a long text. If you only ever ask "is this exact word present?", a set is simpler and just as fast.
+
+## Worked problems
+
+### LeetCode 208 · Implement Trie (Prefix Tree) (Medium)
+
+Implement `insert`, `search` and `startsWith`. That's the class above. (Ours calls the last one `starts_with`, in Python style.) The detail to
+get right is the difference between `search` and `startsWith`: both walk the path, but only `search` checks the end-of-word marker. The tests
+replay the problem's example and compare with a plain set on random operations.
+
+### LeetCode 1268 · Search Suggestions System (Medium)
+
+You get a list of `products` and a `searchWord`. After each character of `searchWord` is typed, return up to three products that start with what
+has been typed so far, choosing the three that come first alphabetically.
+
+The trie version stores, at every node, the first three products (alphabetically) that pass through it. If we insert the products in sorted order,
+"the first three to pass through" are automatically the three alphabetically smallest, so each node just keeps a list and stops adding once it has
+three. Then answering is a walk: for each typed character, step to the child and report its list. If a character has no child, that prefix matches
+nothing, and neither does any longer one, so every remaining answer is empty.
+
+```python
+--8<-- "dsa/worked/l20_1.py:lc1268"
+```
+
+Sorting costs O(n log n) string comparisons, building the trie O(total characters), and answering O(length of `searchWord`). There's a neat
+alternative without a trie: sort the products, and for each prefix use binary search (lesson 12.2) to find the first product at least as large as the
+prefix, then take up to three products from there that start with it. That's what our tests use as the independent check.
+
+### LeetCode 211 · Design Add and Search Words Data Structure (Medium)
+
+Design a `WordDictionary` with `addWord(word)` and `search(word)`, where the search word may contain `.`, which matches any single letter.
+
+Adding is ordinary trie insertion. Searching becomes a small recursive function over positions in the word and nodes in the trie. At an ordinary
+letter, follow that one child, if it exists. At a `.`, try every child (skipping the end marker), and succeed if any of them leads to a match. At the
+end of the word, succeed only if the node marks the end of a word.
+
+```python
+--8<-- "dsa/worked/l20_1.py:lc211"
+```
+
+Without dots, a search is O(L). With dots, each `.` can branch into up to 26 children, so the worst case grows quickly with the number of dots;
+LeetCode limits searches to at most two dots, which keeps it fast. The tests compare the class with checking every stored word letter by letter.
+
+### LeetCode 212 · Word Search II (Hard)
+
+Given a grid of letters and a list of words, return every word that can be traced through the grid by moving between neighbouring cells, without
+reusing a cell within one word.
+
+Running the Word Search of lesson 16.2 once for each word works, but it's far too slow when there are thousands of words, because it explores the
+same paths again and again. Put all the words into one trie instead. Then do a single backtracking search from each cell, walking the grid and the
+trie together: only step to a neighbouring cell if its letter is a child of the current trie node. Every path explored is a prefix of at least one
+word, and every prefix shared by several words is explored once for all of them.
+
+```python
+--8<-- "dsa/worked/l20_1.py:lc212"
+```
+
+Three details make it fast and correct. Storing the whole word at its end node means we don't have to rebuild it from the path. Removing it with
+`pop` when found reports each word once, even if it can be traced in several ways. And when a trie node has nothing left below it, it is removed
+from its parent, so later searches don't wander into branches where every word has already been found. The cell marking and unmarking is the same
+as in Word Search. The worst case is still exponential in the word length, but in practice the trie cuts the search down enormously. The tests
+compare it with a brute force that tries every path of cells for every word on small grids.
+
+## Mistakes people make
+
+Treating "the path exists" as "the word exists" makes `search("ca")` return true after inserting `car`; check the end marker. Choosing an end marker
+that can appear as a character breaks the trie for words containing it. In wildcard search, forgetting to skip the end marker when trying every child
+treats it as a letter. In Word Search II, forgetting to unmark the cell, or reporting the same word twice, are the usual bugs, along with running a
+separate search per word.
 
 ## Practice
 
 --8<-- "practice-20.1.md"
 
-## Quick check
+## Check yourself
 
 ??? question "After inserting 'car' only, what do `search('ca')` and `starts_with('ca')` return?"
-    False and True: the path exists, but no word ends at 'a'.
+    False and True: the path exists, but no word ends at the 'a'.
+
+??? question "Why is a trie lookup O(L) regardless of the number of stored words?"
+    It follows one child per character of the query, and finding a child in a dictionary is O(1) on average.
+
+??? question "In Word Search II, why does removing finished branches of the trie speed things up?"
+    Later searches no longer explore paths that can only lead to words already found.
 
 <div class="done-box" data-lesson="20.1"></div>

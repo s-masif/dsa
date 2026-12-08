@@ -2,10 +2,9 @@
 
 *Core · about 30 minutes · builds on [0.2](../start/solving-unseen-problems.md) and practice from Parts II to VI*
 
-**You already know** the six-step routine and many techniques.
-
-**After this lesson you'll be able to** run the routine **aloud, against a clock**, in the way a typical 45-minute
-coding round expects, and you have a plan for practising it.
+By now you know the six-step routine of lesson 0.2 and many techniques. A coding round asks for something more: running the routine *aloud*, against a
+clock, while someone watches. That's a separate skill, and like any skill it improves with deliberate practice. This lesson describes how a typical
+45-minute round goes, what to do in each part of it, and a plan for practising.
 
 ## What the interviewer is scoring
 
@@ -52,14 +51,14 @@ Two rules matter most:
 
 ## How to practise
 
-- **Timed sessions:** pick a problem from a part review, set a 35-minute timer, talk aloud (record yourself, or practise
+- Timed sessions: pick a problem from a part review, set a 35-minute timer, talk aloud (record yourself, or practise
   with a friend).
-- **Afterwards,** write down: where did the time go, what did you say that was unclear, which bug did you miss in
+- Afterwards, write down: where did the time go, what did you say that was unclear, which bug did you miss in
   testing?
-- **Spread topics:** mixed sets from the reviews are closer to real interviews than finishing one topic at a time.
-- **Re-solve, don't re-read.** A problem you solved two weeks ago is excellent practice; solve it again from scratch.
+- Spread topics: mixed sets from the reviews are closer to real interviews than finishing one topic at a time.
+- Re-solve, don't re-read. A problem you solved two weeks ago is excellent practice; solve it again from scratch.
 
-## Quick check
+## Check yourself
 
 ??? question "You're 15 minutes in with no optimal idea. What do you do?"
     Say so briefly, then code the brute force cleanly and test it. Then look for the waste in the working code, or ask

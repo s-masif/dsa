@@ -2,12 +2,12 @@
 
 *Core · about 30 minutes · builds on [2.2](big-o.md)*
 
-**You already know** how to describe growth with O, Ω and Θ.
+The same algorithm can be fast on one input and slow on another. Searching a list for a value is instant if the value is first and
+slow if it's last or missing. So when we say how fast an algorithm is, we have to say *which* input we mean. This lesson separates the best,
+worst and average cases, and then explains *amortized* cost, the idea behind a fact you've relied on since lesson 1.2: `list.append` is O(1)
+even though, now and then, it copies the whole list.
 
-**After this lesson you'll be able to** say which input makes an algorithm fastest or slowest, explain what "average
-case" assumes, and explain why `list.append` is O(1) even though it sometimes copies the whole list.
-
-## The problem
+## Where it starts
 
 How long does it take to find a value in an unsorted list by checking items left to right?
 
@@ -82,8 +82,8 @@ roughly 1.125) each time. Any growth by a constant
 
 ### Amortized isn't average
 
-"Average case" averages over **possible inputs** and needs an assumption about them. "Amortized" averages over a
-**sequence of operations** on one input and is a guarantee: no matter what you append, n appends cost O(n) in total.
+"Average case" averages over *possible inputs* and needs an assumption about them. "Amortized" averages over a
+*sequence of operations* on one input and is a guarantee: no matter what you append, n appends cost O(n) in total.
 
 ## Where these ideas reappear
 
@@ -93,7 +93,7 @@ roughly 1.125) each time. Any growth by a constant
 | Average case under an assumption | Hash table lookups (lesson 5.1) |
 | Amortized analysis | Sliding window pointers (7.2), monotonic stack (10.3), Union-Find (23.1) |
 
-## Quick check
+## Check yourself
 
 ??? question "What's the worst case of `x in my_set`, and why do we still call it O(1)?"
     The worst case is O(n), if many items collide in the hash table. We call it average O(1) because with built-in

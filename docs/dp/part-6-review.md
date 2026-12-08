@@ -2,11 +2,9 @@
 
 *Core · several sessions · builds on Parts II to VI*
 
-**After this review you'll be able to** decide between greedy and DP yourself, and write the state and recurrence before
-any code.
-
-For every problem below, write these four lines **before** coding: what a state means, the last decision, the base
-cases, and the fill order (lesson 27.3). Then the routine from the [Part II review](../core/part-2-review.md).
+This review mixes greedy and dynamic programming problems, so the first decision is which of the two a problem needs. For every problem
+below, write these four lines *before* coding: what a state means, what the last decision is, the base cases, and the fill order (lesson
+27.3). Then follow the routine from the [Part II review](../core/part-2-review.md).
 
 ## From clues to techniques
 
@@ -22,9 +20,9 @@ cases, and the fill order (lesson 27.3). Then the routine from the [Part II revi
 
 ### Questions that separate look-alikes
 
-- **Greedy or DP?** Try to break the greedy rule on a tiny input. If you can, use DP.
-- **DP or backtracking?** Need every solution listed: backtracking. Need a count or a best value: DP.
-- **Combinations or sequences?** Does the order of choices matter? It decides the loop order (lesson 27.3).
+- *Greedy or DP?* Try to break the greedy rule on a tiny input. If you can, use DP.
+- *DP or backtracking?* Need every solution listed: backtracking. Need a count or a best value: DP.
+- *Combinations or sequences?* Does the order of choices matter? It decides the loop order (lesson 27.3).
 
 ## Mixed practice
 

@@ -2,10 +2,9 @@
 
 *Core · about 30 minutes · builds on [36.2](explaining.md)*
 
-**You already know** how to run the routine and explain a solution.
-
-**After this lesson you'll be able to** use a hint well, get unstuck with a short list of prompts, and adapt calmly when
-the interviewer changes the problem.
+Interviews rarely go in a straight line. You get stuck, or the interviewer gives you a hint, or, just as you finish, they change the problem: what
+if the input were sorted, what if it didn't fit in memory, what if there were negative numbers? This lesson is about handling all of that calmly: how
+to use a hint well, a short list of prompts for getting unstuck, and how to adapt when the problem changes.
 
 ## When you're stuck: prompts to try, in order
 
@@ -24,10 +23,10 @@ Saying which of these you're trying is itself good communication.
 
 Hints are normal and don't end your chances; ignoring them often does.
 
-- **Take it seriously:** repeat it in your own words and connect it to your approach. "So if I sort first, equal
+- Take it seriously: repeat it in your own words and connect it to your approach. "So if I sort first, equal
   values are adjacent, which means…"
-- **Don't ask for the full solution.** Ask a narrow question: "Is there a property of the input I'm not using?"
-- **Move faster after a hint:** show that a small nudge is enough for you to finish.
+- Don't ask for the full solution. Ask a narrow question: "Is there a property of the input I'm not using?"
+- Move faster after a hint: show that a small nudge is enough for you to finish.
 
 ## Follow-ups and changed constraints
 
@@ -52,7 +51,7 @@ memorisation.
 If testing reveals a bug: say so, explain the cause, fix the smallest thing, and re-run the example. Finding your own
 bug calmly scores better than code that only looked right.
 
-## Quick check
+## Check yourself
 
 ??? question "Your sliding-window solution works for positive numbers. The interviewer allows negatives. What do you say?"
     The window relied on sums growing as it grows; with negatives that fails, so shrinking could skip answers. Switch
