@@ -167,7 +167,7 @@ def all_files() -> dict[str, str]:
         problems.setdefault(p["id"], p)
     pages = lesson_pages()
     worked_in = {}
-    for f in (ROOT / "src" / "dsa" / "worked").glob("l*_*.py"):
+    for f in sorted((ROOT / "src" / "dsa" / "worked").glob("l*_*.py")):  # sorted: glob order differs between machines
         unit, part = f.stem[1:].split("_")
         for pid in re.findall(r"^@?lc\((\d+)", f.read_text(encoding="utf-8"), re.M):
             worked_in.setdefault(int(pid), f"{int(unit)}.{int(part)}")
