@@ -139,4 +139,15 @@ checking inequalities before all the equalities are merged gives wrong answers. 
 ??? question "How would you count components as edges arrive?"
     Start the count at n, and subtract one for every union that returns True, because only those merge two groups.
 
+## Follow-ups interviewers ask
+
+??? question "Why do you need both path compression and union by size?"
+    Each one alone keeps trees short in practice, but together they make each operation nearly O(1) (the inverse Ackermann function), which is the
+    guarantee usually quoted.
+
+??? question "Can Union-Find handle removing an edge?"
+    No; it only merges. If edges are removed, process the operations in reverse, so removals become additions, or use a different structure.
+
+??? question "How do you count the components at the end?"
+    Keep a counter that starts at n and drops by one on every union that actually merges two different groups.
 <div class="done-box" data-lesson="23.1"></div>

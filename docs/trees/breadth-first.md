@@ -150,4 +150,15 @@ child as a leaf gives an answer that's too small.
 ??? question "What memory does breadth-first traversal need for a perfect binary tree of 15 nodes?"
     Room for the widest level, the bottom row of 8 nodes.
 
+## Follow-ups interviewers ask
+
+??? question "How do you know where one level ends in BFS?"
+    Read the queue's length at the start of each level and process exactly that many nodes; anything added during that loop belongs to the next level.
+
+??? question "Right Side View with DFS instead of BFS?"
+    Visit the right child before the left and record the first node you see at each depth. O(n) time, O(height) memory.
+
+??? question "When is BFS's memory worse than DFS's?"
+    BFS holds a whole level, up to about n/2 nodes in a full tree. DFS holds one path, the height. For wide, shallow trees DFS uses less; for very deep,
+    thin ones BFS does.
 <div class="done-box" data-lesson="17.2"></div>

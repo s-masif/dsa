@@ -244,4 +244,17 @@ in Isomorphic Strings, is a bug that passes most simple tests.
     One dict checks that each letter of `s` maps to only one letter. The second checks that no two letters of `s` map
     to the same letter of `t`, as with `"ab"` and `"aa"`.
 
+## Follow-ups interviewers ask
+
+??? question "What's the worst case of a hash map lookup, and when does it happen?"
+    O(n), when many keys land in the same bucket. Good hash functions and resizing make that very unlikely in practice, which is why we say O(1) on
+    average.
+
+??? question "Can you solve Two Sum without extra memory?"
+    Sort the values with their original indices and use two pointers from both ends (lesson 6.1). That's O(n log n) time and O(1) extra memory apart from
+    the sort.
+
+??? question "Why can't a list be a dictionary key?"
+    A key must not change while it's in the map, or its hash would change and it couldn't be found. Lists can change, so they aren't hashable; use a tuple
+    instead.
 <div class="done-box" data-lesson="5.1"></div>

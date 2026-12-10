@@ -144,4 +144,16 @@ found, instead of resetting, overcounts. And in two-dimensional problems, sortin
 ??? question "In Russian Doll Envelopes, why sort equal widths by height descending?"
     So that an increasing run of heights can include at most one envelope of each width, since equal widths can't nest.
 
+## Follow-ups interviewers ask
+
+??? question "Why is the tails list in the O(n log n) method not itself an increasing subsequence of the input?"
+    tails[k] is only the smallest possible ending value of an increasing subsequence of length k + 1. Different entries can come from different
+    subsequences, so its length is right but its contents may not be a real answer.
+
+??? question "How do you recover an actual LIS in O(n log n)?"
+    Store, for each element, the index of the previous element in its chain when it's placed, plus the index stored at each tails position. Walk back from
+    the last tail.
+
+??? question "Russian Doll Envelopes: why sort equal widths by height descending?"
+    So two envelopes with the same width can't both be used in an increasing run of heights, since one can't fit inside the other.
 <div class="done-box" data-lesson="28.3"></div>

@@ -180,4 +180,15 @@ ones that check ties, so read the tie rule twice.
     Sort by the word with `reverse=True` first, then sort by `len`. Stability keeps the reverse alphabetical order
     among words of equal length. (A reverse sort in Python also keeps equal items in their original order.)
 
+## Follow-ups interviewers ask
+
+??? question "Sort by frequency, then by value descending. How do you write the key?"
+    key=lambda x: (count[x], -x). Tuples compare item by item, and negating a number reverses its order.
+
+??? question "What if the items can't be negated, like strings, for a descending tie-break?"
+    Sort twice, using stability: first by the secondary key in the desired order, then by the primary key. Or use functools.cmp_to_key with a comparison
+    function.
+
+??? question "Why might sorting be the wrong first step?"
+    It costs O(n log n) and loses the original positions. If the problem needs indices, keep them with the values, or look for a hash-based O(n) method.
 <div class="done-box" data-lesson="13.1"></div>

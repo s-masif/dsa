@@ -162,4 +162,16 @@ index errors. And trying greedy, by value per weight or largest first, gives pla
 ??? question "Why does Last Stone Weight II reduce to splitting into two groups?"
     Every smash subtracts one weight from another, so the last stone is one group's total minus the other's, and any split can be reached by some order.
 
+## Follow-ups interviewers ask
+
+??? question "Why does Target Sum turn into a subset-sum count?"
+    If P is the set given a plus sign and N the rest, sum(P) − sum(N) = target and sum(P) + sum(N) = total, so sum(P) = (target + total) / 2. Count
+    subsets with that sum.
+
+??? question "What if the capacity is huge but the values are small?"
+    Swap the roles: DP over value instead of weight, storing the minimum weight that achieves each value.
+
+??? question "Why does the one-row 0/1 knapsack loop capacities downwards?"
+    So each item is used at most once. Going upwards lets an item added at a small capacity be added again at a larger one in the same pass, which solves
+    the unlimited version instead.
 <div class="done-box" data-lesson="28.2"></div>

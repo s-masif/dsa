@@ -143,4 +143,16 @@ separate search per word.
 ??? question "In Word Search II, why does removing finished branches of the trie speed things up?"
     Later searches no longer explore paths that can only lead to words already found.
 
+## Follow-ups interviewers ask
+
+??? question "What's the memory cost of a trie, and how can you reduce it?"
+    Up to one node per character of every word. Using dictionaries for children instead of 26-slot lists saves space for sparse alphabets; compressing
+    chains of single children (a radix tree) saves more.
+
+??? question "How would you return the top 3 suggestions by popularity, not alphabetically?"
+    Store at each node a small list of the best few words under it, updated on insert, so a query just walks the prefix and reads the list.
+
+??? question "Why use a trie instead of a set of all prefixes?"
+    Storing every prefix of a word of length L as a separate string costs about L²/2 characters, so long words get expensive. A trie shares common
+    prefixes and also supports walking character by character, which Word Search II needs.
 <div class="done-box" data-lesson="20.1"></div>

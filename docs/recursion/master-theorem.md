@@ -127,4 +127,15 @@ yardstick; it's n^(log_b a).
 ??? question "Why is quickselect's average recurrence T(n) = T(n/2) + n only O(n)?"
     The level sums are n, n/2, n/4, …, a shrinking geometric series that adds up to less than 2n.
 
+## Follow-ups interviewers ask
+
+??? question "What's the cost of T(n) = 2T(n/2) + O(1)?"
+    O(n): the leaves dominate. There are about n leaves and the work above them shrinks geometrically going up.
+
+??? question "When doesn't the Master theorem apply?"
+    When the pieces aren't equal fractions of n, like T(n) = T(n − 1) + n, which is O(n²), or when the extra work isn't a polynomial. Then draw the
+    recursion tree.
+
+??? question "What's T(n) = T(n/2) + O(1), and where does it appear?"
+    O(log n). It's binary search: one half is discarded each time with constant work.
 <div class="done-box" data-lesson="15.2"></div>

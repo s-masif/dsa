@@ -160,4 +160,15 @@ when questions arrive between updates, which forces a rebuild every time.
 ??? question "When would you use a Fenwick tree instead of a difference array?"
     When questions about the current values arrive between updates, so you can't wait until the end to do one pass.
 
+## Follow-ups interviewers ask
+
+??? question "What if questions about the values come between the updates?"
+    A difference array only rebuilds the values at the end. For updates and questions mixed together, use a Fenwick tree over the differences or a lazy
+    segment tree (lesson 32.2).
+
+??? question "Can you do range additions on a 2D grid the same way?"
+    Yes: add v at (r1, c1), subtract it at (r1, c2 + 1) and (r2 + 1, c1), and add it back at (r2 + 1, c2 + 1). A 2D prefix sum then rebuilds the grid.
+
+??? question "Car Pooling with stops up to 10⁹?"
+    The array would be too big. Sort the pick-up and drop-off events instead and sweep through them in order, which is the same idea without the array.
 <div class="done-box" data-lesson="8.3"></div>

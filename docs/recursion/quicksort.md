@@ -149,4 +149,15 @@ problem needs the top k in *sorted* order means you still have to sort those k a
     Squaring keeps the order of non-negative distances, so the same points are closest, and it avoids square roots and
     floating-point error.
 
+## Follow-ups interviewers ask
+
+??? question "What's quicksort's worst case, and how do you avoid it?"
+    O(n²), when the pivot is always the smallest or largest, as with sorted input and a first-element pivot. A random pivot makes that extremely unlikely.
+
+??? question "How does quicksort handle many equal values?"
+    Badly with a two-way partition, since equal items all go to one side. A three-way partition (less, equal, greater) groups them and makes the run fast.
+
+??? question "Quickselect or a heap for the k-th largest?"
+    Quickselect is O(n) on average but changes the list and has an O(n²) worst case. A heap of size k is O(n log k), doesn't change the input, and works
+    on a stream.
 <div class="done-box" data-lesson="15.3"></div>

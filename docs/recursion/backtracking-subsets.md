@@ -189,4 +189,15 @@ case gives `[""]` where `[]` is expected.
     It has exactly n opening brackets, so n closing ones too, and the closing rule means no prefix ever has more closing than
     opening brackets.
 
+## Follow-ups interviewers ask
+
+??? question "Can you generate subsets without recursion?"
+    Yes: each number from 0 to 2ⁿ − 1 is a bitmask that says which items are in, or build them by doubling a list (start with the empty subset and add
+    each item to copies of all existing ones).
+
+??? question "How do you avoid duplicate subsets when the input has repeated values?"
+    Sort, and at each level skip a value that equals the previous one at the same level. That's Subsets II.
+
+??? question "What's the cost of listing all subsets?"
+    There are 2ⁿ subsets and copying each one costs up to n, so O(n · 2ⁿ). No method can beat the size of the output.
 <div class="done-box" data-lesson="16.1"></div>

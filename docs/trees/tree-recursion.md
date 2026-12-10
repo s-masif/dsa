@@ -200,4 +200,16 @@ the wrong roots from the preorder list.
 ??? question "Which shape does Count Good Nodes use?"
     Both: the running maximum is passed down, and the counts are added up on the way back.
 
+## Follow-ups interviewers ask
+
+??? question "Your diameter solution returns height but records the diameter on the side. Why both?"
+    The parent needs a height to compute its own values, but the diameter through a node combines both children's heights, which can't be passed up as a
+    single path. So one value is returned and the other is a running best.
+
+??? question "Lowest Common Ancestor when one of the nodes might not be in the tree?"
+    The usual solution assumes both exist. Track whether each target was actually found during the walk, and return None if either is missing.
+
+??? question "How would you find the LCA with parent pointers?"
+    Walk up from one node, putting its ancestors in a set, then walk up from the other until you hit one in the set. Or equalise depths and step both up
+    together, O(height) and O(1) memory.
 <div class="done-box" data-lesson="17.3"></div>

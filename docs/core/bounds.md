@@ -185,4 +185,15 @@ because `mid` equals `lo`.
     Walking right from `mid`, the values either keep rising to the end, making the last item a peak, or they fall at
     some point, and the item just before the fall is a peak.
 
+## Follow-ups interviewers ask
+
+??? question "How do you count how many times x appears in a sorted list?"
+    bisect_right(x) − bisect_left(x), two binary searches, O(log n).
+
+??? question "Find Peak Element works on unsorted data. Why is binary search allowed?"
+    If the middle is lower than its right neighbour, the values climb to the right, so a peak must exist on that side (the edges count as −∞). Each
+    comparison safely discards half.
+
+??? question "What's the loop invariant in your lower-bound search?"
+    Everything before lo is less than x, and everything from hi on is at least x. When lo meets hi, that's the first position with a value at least x.
 <div class="done-box" data-lesson="12.2"></div>

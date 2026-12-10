@@ -255,4 +255,14 @@ flood-fill style problems, forgetting the "new colour equals old colour" case lo
     Two searches from the ocean edges find every cell that can drain to each ocean, at O(rows × columns) each. Searching from every cell repeats the same exploration for
     each one.
 
+## Follow-ups interviewers ask
+
+??? question "Number of Islands without changing the grid?"
+    Keep a separate visited set (or a boolean grid) instead of overwriting cells. Same O(rows × cols) time, extra memory for the set.
+
+??? question "What if the grid is too big for recursion?"
+    Use BFS with a deque, or DFS with an explicit stack. Recursion depth can reach the number of cells.
+
+??? question "Number of Islands when land is added one cell at a time, with the count after each addition?"
+    Union-Find (lesson 23.1): each new land cell starts as its own island and is merged with land neighbours, adjusting the count as you go.
 <div class="done-box" data-lesson="21.2"></div>

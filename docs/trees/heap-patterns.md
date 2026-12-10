@@ -140,6 +140,22 @@ to the `RunningMedian` class above. What to rehearse is the explanation: two hea
 extra item, the "push into lower, move lower's largest up, rebalance" trick that keeps the halves in order, and the costs, O(log n) per add and O(1)
 per median. The tests replay the problem's example and compare with sorting after every operation.
 
+### LeetCode 1851 · Minimum Interval to Include Each Query (Hard)
+
+For each query point q, return the size (right − left + 1) of the smallest interval that contains q, or −1 if none does.
+
+Answering each query by scanning all intervals is O(n × q), too slow for 10⁵ of each. The trick is to answer the queries *offline*, in sorted order, not in the order
+given. Sort the intervals by left end and walk through the queries from smallest to largest. Before answering q, push every interval that starts at or before q into a
+min-heap keyed by size. Intervals at the top of the heap that ended before q can never help this query or any later one (the later ones are even larger), so pop them for
+good. Then the top of the heap is the answer.
+
+```python
+--8<-- "dsa/worked/l19_2.py:lc1851"
+```
+
+Every interval is pushed and popped at most once, so it's O((n + q) log n) plus the two sorts. Answers are written to `answer[idx]`, the query's original position. The tests
+compare it with checking every interval for every query.
+
 ## Mistakes people make
 
 Using a max-heap of everything for "k largest" costs O(n) memory and O(n log n) time where a min-heap of size k does better. Pushing tuples whose
@@ -163,4 +179,14 @@ the heap size N instead of k.
     Moving the lower half's largest up afterwards makes sure the right value crosses over, whatever the new number was, so the halves stay in
     order with no special cases.
 
+## Follow-ups interviewers ask
+
+??? question "Find Median from Data Stream if all numbers are between 0 and 100?"
+    Keep 101 counts and walk them to find the middle, O(100) per query and O(1) per insert, simpler than two heaps.
+
+??? question "Task Scheduler without a heap?"
+    There's a counting formula: (highest count − 1) × (n + 1) + (number of tasks with that highest count), or the total number of tasks if that's larger.
+
+??? question "Merge k sorted lists by pairs instead of a heap?"
+    Merging pairs round by round (like merge sort's levels) is also O(N log k) for N total nodes, and uses no heap.
 <div class="done-box" data-lesson="19.2"></div>

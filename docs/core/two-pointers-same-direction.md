@@ -192,4 +192,17 @@ doesn't run (or runs once) and the answer comes out right, but you should know t
 ??? question "In Sort Colors, why doesn't `mid` move after swapping with `high`?"
     The value that came from position `high` hasn't been examined. It might be a 0 or a 2 that still has to move.
 
+## Follow-ups interviewers ask
+
+??? question "Your Move Zeroes swaps a lot. Can you reduce the number of writes?"
+    Copy the non-zero values forward with a write pointer, then fill the rest with zeros. Or swap only when the read and write pointers differ. Both keep
+    O(n) time.
+
+??? question "Does your removal keep the original order of the kept items?"
+    Yes. The write pointer only moves forward and items are written in the order they're read, so relative order is preserved. That's why this pattern is
+    used when order matters.
+
+??? question "Sort Colors in one pass. Why must mid not move after swapping with high?"
+    The value swapped in from the high end hasn't been looked at yet, so it must be checked before moving on. The value swapped in from low has already
+    been seen, so mid can move after that swap.
 <div class="done-box" data-lesson="6.2"></div>

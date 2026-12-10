@@ -126,4 +126,16 @@ recurrence. And in circular problems, forgetting the single-house case returns 0
 ??? question "How does Delete and Earn become the house robber?"
     Taking a value takes all its copies and forbids the values one above and one below, so the values 0..max are houses with the "no neighbours" rule.
 
+## Follow-ups interviewers ask
+
+??? question "How do you decide the order to fill the table?"
+    Every entry must be filled after the entries it reads. Look at the recurrence: if f[i] uses f[i − 1] and f[i − 2], go up in i; if it uses f[i + 1], go
+    down.
+
+??? question "Can you always shrink the table to a few variables?"
+    When each entry depends only on a fixed number of previous ones, yes. If the answer needs the whole table (for reconstructing a path), keep it, or
+    store the decisions.
+
+??? question "How would you return the actual choices, not just the best value?"
+    Store which option won at each state, or recompute it from the finished table, then walk back from the final state.
 <div class="done-box" data-lesson="27.2"></div>

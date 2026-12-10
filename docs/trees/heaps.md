@@ -162,4 +162,14 @@ time.
     It holds the k largest values, and the one we need to see and, when a larger value arrives, to throw out is the smallest of them, which a
     min-heap keeps on top.
 
+## Follow-ups interviewers ask
+
+??? question "Why is building a heap with heapify O(n) and not O(n log n)?"
+    Most nodes are near the bottom and only sift down a short distance. Adding up the work level by level gives a sum that's O(n).
+
+??? question "How do you change the priority of an item already in a heap?"
+    heapq has no decrease-key. The usual trick is to push a new entry and ignore stale ones when they're popped (lazy deletion), as Dijkstra does.
+
+??? question "Kth Largest Element in a Stream: why a min-heap of size k?"
+    Its top is the smallest of the k largest seen so far, which is exactly the k-th largest. Each new value is compared with the top in O(log k).
 <div class="done-box" data-lesson="19.1"></div>

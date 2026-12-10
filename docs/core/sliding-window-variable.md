@@ -211,4 +211,17 @@ and is wrong.
     Run the longest-window loop, and at each `right` add `right − left + 1`: every window ending at `right` that
     starts between `left` and `right` has at most k zeros.
 
+## Follow-ups interviewers ask
+
+??? question "Why does the window fail when numbers can be negative?"
+    The window relies on growing making things worse and shrinking making them better. With negative numbers, shrinking can increase the sum, so you can't
+    tell which way to move. Use prefix sums with a hash map (lesson 8.2).
+
+??? question "Can you count the subarrays instead of finding the longest?"
+    Yes, for 'at most' conditions: every time the window is valid with right end r, the subarrays ending at r and starting anywhere from left to r all
+    qualify, so add r − left + 1. 'Exactly k' is then 'at most k' minus 'at most k − 1'.
+
+??? question "Minimum Window Substring is O(n) even with the inner while loop. Why?"
+    The left pointer only moves forward and never passes the right pointer, so across the whole run it moves at most n times. Together with the right
+    pointer's n moves, that's O(n) steps.
 <div class="done-box" data-lesson="7.2"></div>

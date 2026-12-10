@@ -122,6 +122,22 @@ number's bit. Put those bits together and you have the number.
 answers come out negative in Python. A cleverer solution keeps two variables, `ones` and `twos`, that track the count modulo 3 for all bits at once; it's worth
 looking up once you understand this version. The tests compare it with counting, on lists with negative numbers.
 
+### LeetCode 7 · Reverse Integer (Medium)
+
+Reverse the digits of a signed 32-bit integer. If the reversed value falls outside the 32-bit range, return 0. The statement adds that you should assume the machine can't
+store 64-bit integers.
+
+In Python you *could* reverse the string, convert it, and compare with the limits afterwards, because Python's integers don't overflow. That answers the question but ignores
+the 64-bit rule, which is the whole point of the problem. The interview answer builds the result one digit at a time and checks, *before* each step, that
+result × 10 + digit can't exceed the limit. Rearranged so nothing large is ever computed, the condition is result ≤ (limit − digit) // 10.
+
+```python
+--8<-- "dsa/worked/l30_1.py:lc7"
+```
+
+At most 10 digits: O(1). Working with the absolute value and a limit chosen by sign (2³¹ − 1 for positive results, 2³¹ for negative ones) handles both signs with one check.
+The tests compare it with a digit-by-digit reversal checked against the range at the end, on random values and on values just inside and just outside the limit.
+
 ## Mistakes people make
 
 Operator precedence catches almost everyone: in Python, `x & 1 == 0` means `x & (1 == 0)`, so write `(x & 1) == 0`. Forgetting Python's unlimited integers makes
@@ -143,4 +159,14 @@ Bits. And forgetting to convert a 32-bit result back to a signed number returns 
 ??? question "Why does Single Number II take each bit count modulo 3?"
     The numbers that appear three times add a multiple of 3 to every bit count, so what's left over is the single number's bit.
 
+## Follow-ups interviewers ask
+
+??? question "Count the set bits of every number from 0 to n in O(n)."
+    bits[i] = bits[i >> 1] + (i & 1): dropping the last bit gives a smaller number already computed. Or bits[i] = bits[i & (i − 1)] + 1.
+
+??? question "How do you check whether a number is a power of two?"
+    n > 0 and n & (n − 1) == 0: a power of two has exactly one set bit, and n − 1 flips it and everything below.
+
+??? question "Single Number when every other value appears three times?"
+    Count each bit position over all numbers modulo 3; the bits left over form the single number. Watch the sign bit in Python, which has no fixed width.
 <div class="done-box" data-lesson="30.1"></div>

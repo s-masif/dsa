@@ -126,4 +126,15 @@ direction of a prerequisite edge (a → b versus b → a) produces orders that a
 ??? question "How many edges does a tree with 50 nodes have?"
     49. A connected graph with no cycles on n nodes always has n − 1 edges.
 
+## Follow-ups interviewers ask
+
+??? question "Adjacency list or adjacency matrix?"
+    A list uses O(V + E) memory and is the default. A matrix uses O(V²) but answers 'is there an edge between u and v?' in O(1), which suits small dense
+    graphs.
+
+??? question "How do you store a grid as a graph without building it?"
+    Don't build it: treat each cell as a node and compute its neighbours on the fly from the four directions, checking bounds.
+
+??? question "The graph is given as a list of edges. What's the first thing you do?"
+    Build an adjacency list with a defaultdict(list), adding both directions for an undirected graph.
 <div class="done-box" data-lesson="21.1"></div>

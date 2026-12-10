@@ -169,4 +169,16 @@ And using a sliding window for sums with negative numbers gives answers that loo
     Count a vowel as +1 and a consonant as −1, then find the longest range with sum 0, storing the first position of
     each running sum.
 
+## Follow-ups interviewers ask
+
+??? question "Why must the map start with {0: 1}?"
+    It stands for the empty prefix before the list starts. Without it, subarrays that begin at index 0 are never counted.
+
+??? question "How do you return the longest such subarray instead of the count?"
+    Store the first index where each prefix sum appears, not a count. When the same target is found later, the distance between the indices is a candidate
+    length.
+
+??? question "Why take the remainder carefully in Subarray Sums Divisible by K?"
+    In Python, % with a positive k is never negative, so remainders already line up. In Java or C++, a negative sum gives a negative remainder, and you
+    must add k to fix it.
 <div class="done-box" data-lesson="8.2"></div>

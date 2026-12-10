@@ -160,3 +160,110 @@ def _reorder_brute(head):
 
 lc(143, args={"head": "list_node"}, result="arg:head", brute=_reorder_brute,
    gen=lambda rng: _gen_head(rng, min_len=1))(reorder_list)
+
+
+class RandomNode:
+    def __init__(self, x: int, next=None, random=None) -> None:  # noqa: A002
+        self.val, self.next, self.random = x, next, random
+
+
+# --8<-- [start:lc138]
+def copy_random_list(head: RandomNode | None) -> RandomNode | None:
+    # 1. put a copy right after every node: A -> A' -> B -> B' -> ...
+    node = head
+    while node:
+        node.next = RandomNode(node.val, node.next)
+        node = node.next.next
+    # 2. each copy's random is the node right after the original's random
+    node = head
+    while node:
+        if node.random:
+            node.next.random = node.random.next
+        node = node.next.next
+    # 3. unzip the two lists, restoring the original
+    dummy = tail = RandomNode(0)
+    node = head
+    while node:
+        copy = node.next
+        node.next = copy.next
+        tail.next = tail = copy
+        node = node.next
+    return dummy.next
+# --8<-- [end:lc138]
+
+
+def copy_from_pairs(head: list) -> list:
+    """Test adapter: LeetCode writes the list as [value, index of random node or None] pairs."""
+    nodes = [RandomNode(v) for v, _ in head]
+    for i, (_, r) in enumerate(head):
+        if i + 1 < len(nodes):
+            nodes[i].next = nodes[i + 1]
+        nodes[i].random = nodes[r] if r is not None else None
+    before = [(n.val, n.next, n.random) for n in nodes]
+    copy = copy_random_list(nodes[0] if nodes else None)
+    assert [(n.val, n.next, n.random) for n in nodes] == before, "the original list must be restored"
+    out, where, node = [], {}, copy
+    while node:
+        assert all(node is not o for o in nodes), "copies must be new nodes"
+        where[id(node)] = len(out)
+        out.append(node)
+        node = node.next
+    return [[n.val, where[id(n.random)] if n.random else None] for n in out]
+
+
+lc(138, brute=lambda head: head,
+   gen=lambda rng: (lambda n: {"head": [[rng.randint(-5, 5), rng.choice([None] + list(range(n)))] for _ in range(n)]})(
+       rng.randint(0, 7)))(copy_from_pairs)
+
+
+# --8<-- [start:lc25]
+def reverse_k_group(head: ListNode | None, k: int) -> ListNode | None:
+    dummy = ListNode(0, head)
+    before = dummy                           # the node just before the next group
+    while True:
+        end = before
+        for _ in range(k):                   # is there a full group of k left?
+            end = end.next
+            if end is None:
+                return dummy.next
+        first, after = before.next, end.next
+        prev, node = after, first            # reverse the group, pointing its last node at `after`
+        while node is not after:
+            node.next, prev, node = prev, node, node.next
+        before.next = end                    # the old end is the group's new front
+        before = first                       # the old front is now the group's last node
+# --8<-- [end:lc25]
+
+
+def _k_group_brute(head, k):
+    v = to_list(head)
+    for i in range(0, len(v) - len(v) % k, k):
+        v[i:i + k] = v[i:i + k][::-1]
+    return from_list(v)
+
+
+lc(25, args={"head": "list_node"}, result="list_node", brute=_k_group_brute,
+   gen=lambda rng: (lambda v: {"head": v, "k": rng.randint(1, max(1, len(v)))})(
+       [rng.randint(0, 9) for _ in range(rng.randint(1, 9))]))(reverse_k_group)
+
+
+# --8<-- [start:lc202]
+def is_happy(n: int) -> bool:
+    def step(x: int) -> int:
+        return sum(int(d) ** 2 for d in str(x))
+    slow, fast = n, step(n)
+    while fast != 1 and slow != fast:        # the numbers either reach 1 or go round a cycle
+        slow, fast = step(slow), step(step(fast))
+    return fast == 1
+# --8<-- [end:lc202]
+
+
+def _happy_brute(n):
+    seen = set()
+    while n != 1 and n not in seen:
+        seen.add(n)
+        n = sum(int(d) ** 2 for d in str(n))
+    return n == 1
+
+
+lc(202, brute=_happy_brute, gen=lambda rng: {"n": rng.randint(1, 10**6)})(is_happy)

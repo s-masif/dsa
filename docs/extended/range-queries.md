@@ -150,4 +150,15 @@ values twice. And using value-indexed Fenwick trees without compressing large or
 ??? question "Why does a sparse table answer range minimum in O(1) but not range sum?"
     It covers a range with two overlapping blocks. Overlap doesn't change a minimum but would count values twice in a sum.
 
+## Follow-ups interviewers ask
+
+??? question "Fenwick tree or segment tree?"
+    For sums with point updates, a Fenwick tree is shorter. For minimum, maximum or range updates, a segment tree.
+
+??? question "How do you build a Fenwick tree in O(n)?"
+    Copy the values in, then for each i add tree[i] into tree[i + (i & −i)] once, going up. Each value is pushed to its parent block exactly once.
+
+??? question "What if the values are up to 10⁹ in Count of Smaller Numbers After Self?"
+    Compress them: replace each value by its rank among the sorted distinct values, so the Fenwick tree only needs as many positions as there are distinct
+    values.
 <div class="done-box" data-lesson="32.1"></div>

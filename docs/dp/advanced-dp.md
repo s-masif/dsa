@@ -212,4 +212,14 @@ stretches that aren't ready yet. In tree DPs, returning one number when the pare
 ??? question "What is the state in Shortest Path Visiting All Nodes, and how many are there?"
     (current node, set of visited nodes), so n × 2ⁿ states.
 
+## Follow-ups interviewers ask
+
+??? question "How do you recognise a bitmask DP?"
+    The state needs to remember which items from a small set (up to about 20) are used or visited. Then 2ⁿ subsets times n is small enough.
+
+??? question "Interval DP: what order do you fill it in?"
+    By interval length, from short to long, because each interval's answer depends on shorter intervals inside it.
+
+??? question "House Robber III: why return two values from each node?"
+    The parent needs both the best total if this node is robbed and if it isn't, since robbing the parent forbids robbing its children.
 <div class="done-box" data-lesson="29.1"></div>

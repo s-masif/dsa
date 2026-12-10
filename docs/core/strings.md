@@ -220,4 +220,17 @@ or a dictionary is the safer choice.
     the power (n − 1 − j). Their product stands for 10 to the power (m + n − 2 − i − j), which is position
     i + j + 1 in an answer of m + n digits.
 
+## Follow-ups interviewers ask
+
+??? question "Why not build the answer with += in a loop?"
+    Strings can't be changed, so each += may make a new string and copy the old one, which can add up to O(n²) for a long result. Collect the pieces in a
+    list and join them once, O(n).
+
+??? question "Your solution splits and joins strings. Can you do Reverse Words in place?"
+    Not with Python strings, which are immutable. With a list of characters you can: reverse the whole list, then reverse each word, and squeeze out extra
+    spaces with a read and a write pointer (lesson 6.2).
+
+??? question "How would you handle Unicode, not just ASCII?"
+    Python strings are already sequences of Unicode code points, so indexing and comparisons work. A fixed list of 26 counts won't, so use a Counter or
+    dict keyed by character.
 <div class="done-box" data-lesson="4.2"></div>

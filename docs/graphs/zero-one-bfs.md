@@ -104,4 +104,15 @@ enter, or the other way round) changes the answer, so decide what each move cost
 ??? question "In Minimum Cost to Make a Valid Path, which moves cost 0?"
     Only the move in the direction the current cell's sign points. The other three directions each cost one sign change.
 
+## Follow-ups interviewers ask
+
+??? question "Why can't plain BFS handle 0-cost edges?"
+    BFS assumes each step adds the same cost. A 0-cost edge reaches a node with the same distance, which plain BFS would put at the back and treat as
+    further away.
+
+??? question "What if edge weights are 0, 1 or 2?"
+    0-1 BFS doesn't apply directly. Use Dijkstra, or split each weight-2 edge into two weight-1 edges with a middle node.
+
+??? question "Can a node be taken from the deque more than once?"
+    It can be added more than once with different distances, so skip it when the popped distance is larger than its best known distance, as in Dijkstra.
 <div class="done-box" data-lesson="24.2"></div>

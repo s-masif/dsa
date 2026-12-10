@@ -178,4 +178,16 @@ String Match, checking only ⌈len(b) / len(a)⌉ copies misses matches that sta
 ??? question "In Longest Duplicate Substring, why does binary search on the length work?"
     If a length L repeats, every shorter length repeats too, so the lengths that work form a single block starting at 1.
 
+## Follow-ups interviewers ask
+
+??? question "KMP or rolling hash?"
+    KMP is guaranteed O(n + m) with no false matches. A rolling hash is simpler to adapt (searching for many patterns, binary search on length) but must
+    handle collisions by checking a match or using two hashes.
+
+??? question "What does the KMP failure table store?"
+    For each prefix of the pattern, the length of the longest proper prefix that is also a suffix. It tells you how far to fall back after a mismatch
+    without moving backwards in the text.
+
+??? question "How would you find the longest repeated substring?"
+    Binary search on the length, and for each length check with a rolling hash whether any substring of that length appears twice. O(n log n) expected.
 <div class="done-box" data-lesson="31.1"></div>

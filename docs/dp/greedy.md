@@ -177,6 +177,20 @@ The smallest card has no smaller card to follow, so it must *start* a group, and
 Sorting the distinct values costs O(k log k), and each group step is O(groupSize), so the total is O(n log n). Handling all `need` copies of the smallest value at once,
 instead of one group at a time, keeps it fast when values repeat a lot. The tests compare it with removing groups one by one, always starting from the smallest card.
 
+### LeetCode 1899 · Merge Triplets to Form Target Triplet (Medium)
+
+You have a list of triplets. An operation picks two of them and replaces one with their elementwise maximum. Can you make the target triplet appear?
+
+Merging only ever takes maximums, so any triplet with a value *above* the target in some position is poison: using it would push that position past the target forever.
+Throw those away. Every remaining triplet is safe to merge, because merging safe triplets never exceeds the target. So merge them all, in your head, and check whether each
+of the three positions reaches its target value in at least one safe triplet.
+
+```python
+--8<-- "dsa/worked/l26_1.py:lc1899"
+```
+
+One pass, O(n). The tests compare it with trying every subset of triplets and taking their maximum, on small random inputs.
+
 ## Mistakes people make
 
 Trusting a greedy rule without trying to break it is the big one. Sorting by the wrong key, such as start instead of end for meetings, is the usual form it takes. Mixing
@@ -199,4 +213,17 @@ coins gives too many coins.
     `low` is the fewest open brackets we could have. A negative number isn't possible, so choosing the `*`s differently keeps at least 0 open; we never need to rely on a
     state below 0.
 
+## Follow-ups interviewers ask
+
+??? question "How do you convince yourself a greedy rule is right before coding it?"
+    Try to break it on small inputs, ideally by comparing with a brute force, then sketch an exchange argument: take any optimal answer and show you can
+    swap in the greedy choice without making it worse.
+
+??? question "Jump Game II: why does counting how often you extend the reach give the fewest jumps?"
+    It's BFS by levels in disguise. Everything reachable with j jumps forms a range; the next range ends at the furthest point reachable from it, so each
+    extension is one more jump.
+
+??? question "Gas Station: why can you skip every station between the old start and the failure point?"
+    Each of them was reached with a non-negative tank from the old start, so starting at them with an empty tank can only be worse, and they'd fail at the
+    same point or earlier.
 <div class="done-box" data-lesson="26.1"></div>

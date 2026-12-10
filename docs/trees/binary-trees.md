@@ -203,4 +203,15 @@ And in comparisons, checking only values without checking shape says `[1,2]` and
 ??? question "Why does a preorder list need markers for missing children before it can be turned back into a tree?"
     Without them, different shapes give the same list. With them, every subtree's end is marked, so the shape is determined.
 
+## Follow-ups interviewers ask
+
+??? question "Can you do an in-order traversal without recursion?"
+    Yes, with an explicit stack: go left as far as possible pushing nodes, pop one, visit it, then move to its right child. O(n) time, O(height) memory.
+
+??? question "Can you traverse a tree in O(1) extra memory?"
+    Morris traversal does it by temporarily pointing each node's in-order predecessor back at it, then undoing the links. It's worth naming; few
+    interviews ask you to write it.
+
+??? question "How would you serialise a tree so it can be rebuilt exactly?"
+    Write a preorder (or level-order) list that includes a marker for every missing child. With the markers, one traversal is enough to rebuild the shape.
 <div class="done-box" data-lesson="17.1"></div>

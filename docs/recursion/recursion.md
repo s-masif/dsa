@@ -221,4 +221,15 @@ per call. And deep recursion over 100,000 items hits Python's limit; use a loop 
 ??? question "Why does `reversed_string` take O(n²) time even though it makes only n calls?"
     Each call slices `s[1:]`, which copies the rest of the string, so the calls copy n, n − 1, …, 1 characters.
 
+## Follow-ups interviewers ask
+
+??? question "What happens if the recursion is 100,000 levels deep in Python?"
+    It hits the recursion limit (1,000 by default) and raises RecursionError. Raise the limit carefully, or rewrite the recursion with an explicit stack
+    or a loop.
+
+??? question "Can every recursive function be written as a loop?"
+    Yes, by keeping your own stack of the work still to do. Tail-recursive functions, where the call is the last thing done, become simple loops.
+
+??? question "How does Pow(x, n) handle a negative n?"
+    x^(−n) = 1 / x^n, so compute the power for −n and take the reciprocal. The halving recursion stays O(log n).
 <div class="done-box" data-lesson="14.1"></div>

@@ -193,4 +193,17 @@ one variable for the minimum loses the previous minimum after a pop.
     The text built so far for the outer piece and the repeat count for the new inner piece. Both are needed again
     when the matching `]` arrives.
 
+## Follow-ups interviewers ask
+
+??? question "Can Valid Parentheses be done without a stack?"
+    With only one kind of bracket, a counter is enough. With several kinds, you need to know which kind is open most recently, which is exactly what a
+    stack stores.
+
+??? question "How would you design Min Stack with less memory?"
+    Push to the minimum stack only when the new value is less than or equal to the current minimum, and pop from it only when the popped value equals it.
+    Equal values must be pushed so duplicates are handled.
+
+??? question "How would you evaluate an expression with + and * and brackets, written normally?"
+    Turn it into postfix with a stack of operators (the shunting-yard method) and then evaluate the postfix, or evaluate directly with two stacks, one for
+    numbers and one for operators.
 <div class="done-box" data-lesson="10.1"></div>

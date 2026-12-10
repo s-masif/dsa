@@ -91,7 +91,8 @@ question that finds it is the same.
 Sometimes step 4 doesn't reveal anything. Then a few other questions help. Would sorting the input make it easier (lesson 13.1)? Is the input small enough, say 20 items, that
 trying every subset is acceptable (lesson 16.1)? Can you guess the answer and check it quickly, and does a bigger guess always work if a smaller one does (lesson 12.3)? Is there
 a hidden graph, where the items are places and the rules are roads (lesson 21.1)? The lessons that follow each add one more question to this list, and the reviews at the end of
-each part give you practice in choosing among them.
+each part give you practice in choosing among them. When you've finished Part II, read Part IX, [Recognising patterns](../patterns/reading-clues.md): it
+collects all of these questions in one place, and shows how to match a new problem to one you've already solved.
 
 ## Practice
 

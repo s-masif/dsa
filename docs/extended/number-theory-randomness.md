@@ -202,4 +202,14 @@ choosing a random point in [1, total] while using the wrong bisect function shif
 ??? question "How do you divide by 3 modulo the prime 10⁹ + 7?"
     Multiply by the inverse of 3, which is `pow(3, 10**9 + 5, 10**9 + 7)`, or `pow(3, -1, 10**9 + 7)` in Python 3.8+.
 
+## Follow-ups interviewers ask
+
+??? question "Count Primes for n = 10⁹?"
+    A full sieve needs 10⁹ entries, too much memory. A segmented sieve processes the range in blocks, using only the primes up to √n.
+
+??? question "How do you pick a random item from a stream of unknown length?"
+    Reservoir sampling: keep the i-th item with probability 1/i, replacing the current choice. Each item ends up chosen with probability 1/n.
+
+??? question "Random Pick with Weight if the weights change?"
+    Store the weights in a Fenwick tree, so both updating a weight and finding the item for a random number take O(log n).
 <div class="done-box" data-lesson="34.1"></div>

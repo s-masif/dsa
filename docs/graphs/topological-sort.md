@@ -27,6 +27,10 @@ This is a breadth-first search in which a node enters the queue only when *all* 
 nodes on the cycle all wait for each other, their counts never reach 0, and they never come out. So the check `len(order) == n` detects a
 cycle for free. Every node and edge is handled once: **O(V + E)**.
 
+Step through it on six nodes with edges 0→2, 1→2, 2→3, 2→4, 3→5 and 4→5:
+
+<div class="stepper" data-trace="kahn"></div>
+
 ## DFS colouring: is there an edge back into the current path?
 
 The second method uses depth-first search with three colours. A *white* node hasn't been visited. A *grey* node is on the current path:
@@ -162,4 +166,14 @@ turn a node black when its search finishes leaves it grey, so later branches rea
     Nodes on a cycle wait for each other, so their in-degree never reaches 0 and they never come out. Fewer than n nodes in the order means there is a
     cycle.
 
+## Follow-ups interviewers ask
+
+??? question "How do you detect a cycle with DFS instead of Kahn's algorithm?"
+    Colour nodes: unvisited, in progress, done. Reaching a node that's still in progress means a back edge, which is a cycle.
+
+??? question "The order isn't unique. How do you return the smallest one in alphabetical order?"
+    Use a min-heap instead of a queue in Kahn's algorithm, so the smallest available node is always taken next.
+
+??? question "How do you find the longest path in a DAG?"
+    Process nodes in topological order and relax each edge with max instead of min. It's O(V + E); in general graphs, longest path is hard.
 <div class="done-box" data-lesson="22.1"></div>

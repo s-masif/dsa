@@ -156,4 +156,15 @@ Dijkstra. And forgetting to negate when you want the largest value, as in the pr
 ??? question "Why does Dijkstra fail with a negative edge?"
     A settled node might later be reachable more cheaply through the negative edge, but Dijkstra never revisits settled nodes.
 
+## Follow-ups interviewers ask
+
+??? question "Why does Dijkstra fail with negative edges?"
+    It assumes that once a node is popped, no later path can be shorter. A negative edge found later can break that, so use Bellman–Ford instead.
+
+??? question "How do you return the path, not just the distance?"
+    Record each node's predecessor whenever its distance improves, then walk back from the target.
+
+??? question "Your heap can contain stale entries. Is that a problem?"
+    No, as long as you skip an entry whose distance is larger than the best known for that node. It adds at most O(E) extra entries, so the cost stays O(E
+    log E).
 <div class="done-box" data-lesson="24.1"></div>

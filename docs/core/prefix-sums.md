@@ -185,4 +185,16 @@ list changes between questions forces a rebuild after every update.
     Build prefix sums over a list with 1 for each vowel and 0 otherwise. The vowel count of any range is then one
     subtraction.
 
+## Follow-ups interviewers ask
+
+??? question "Product of Array Except Self without the extra arrays?"
+    Write the prefix products into the answer list, then sweep from the right with a single running suffix product, multiplying it in. That's O(1) extra
+    memory besides the output.
+
+??? question "What if the array changes between range-sum queries?"
+    Prefix sums need an O(n) rebuild after every change. Use a Fenwick tree or segment tree (lesson 32.1): O(log n) per update and per query.
+
+??? question "How do you get a 2D range sum in O(1)?"
+    Precompute P[r][c] = sum of the rectangle from (0, 0) to (r − 1, c − 1). Any rectangle's sum is P[r2][c2] − P[r1][c2] − P[r2][c1] + P[r1][c1], by
+    inclusion and exclusion.
 <div class="done-box" data-lesson="8.1"></div>

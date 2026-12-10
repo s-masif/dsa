@@ -5,8 +5,8 @@ All explanations are original. No text or code is copied from the sources below;
 | Source | Used for | Licence |
 | --- | --- | --- |
 | Python documentation, "Time complexity of operations on built-in types" (https://docs.python.org/3/library/time-complexity.html) | Costs in lesson 1.2 | PSF documentation licence |
-| doocs/leetcode (https://github.com/doocs/leetcode) | Independent check of LeetCode numbers, titles, URL slugs, difficulty; the examples printed in each problem statement (`data/official_examples.json`); and, read-only, its published Python solutions as a check on our approach before writing each worked solution (`tools/ref_solution.py`) | Metadata and examples; solutions read, not copied (repository licence CC BY-SA 4.0) |
-| NeetCode public site data (https://github.com/neetcode-gh/leetcode) | Second check of numbers and difficulty; list membership research | Metadata only |
+| doocs/leetcode (https://github.com/doocs/leetcode) | Independent check of LeetCode numbers, titles, URL slugs, difficulty; the examples printed in each problem statement (`data/official_examples.json`); LeetCode's method and parameter names, read as text from the starter code (`data/leetcode_signatures.json`, used to generate `leetcode/`); and, read-only, its published Python solutions as a check on our approach before writing each worked solution (`tools/ref_solution.py`) | Metadata, names and examples; solutions read, not copied or run (repository licence CC BY-SA 4.0) |
+| NeetCode public site data (https://github.com/neetcode-gh/leetcode, `.problemSiteData.json`) | Second check of numbers and difficulty; which problems are on the Blind 75 and NeetCode 150 lists (`data/public_lists.json`, shown as tags in the practice lists and problem index) | Metadata only |
 | LeetCode (https://leetcode.com) | Problem links | Links only |
 | Measured in CPython 3.13 with `sys.getsizeof` | List growth factor of about 1.125 (lesson 2.3) | Checked by a test |
 | leetcode.com problem page for 785 (via web search, 7 Dec 2026) | Exact title "Is Graph Bipartite?", where the reference index omits the question mark | Title only |
@@ -34,3 +34,10 @@ brute force. Where our method differs from the published one (for example a two-
 prefix arrays, Kahn's algorithm for Find Eventual Safe States, a deque simulation for Task Scheduler, or the
 (sessions, load) bitmask state for Minimum Work Sessions), the published method is mentioned in the lesson as an
 alternative where it helps. No published solution text was copied into the handbook.
+
+Round 3 (10 Dec 2026) followed the same rule for the 64 new worked solutions. Where our method differs from the
+published one: Copy List with Random Pointer interleaves copies instead of using a dictionary; Car Fleet compares exact
+fractions instead of floats; the lazy segment tree is one class with both 'set' and 'add' tags, shared by 732, 699 and
+715; Valid Square sorts the six squared distances; Max Points on a Line normalises the sign of each direction explicitly;
+Reverse Integer checks for overflow before each step rather than after. Rules of thumb in lesson 37.2 (roughly 10⁷ to 10⁸
+simple steps per second) are stated as approximations, not measured facts.

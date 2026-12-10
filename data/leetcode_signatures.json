@@ -1,0 +1,2352 @@
+{
+ "10": {
+  "kind": "function",
+  "method": "isMatch",
+  "params": [
+   "s",
+   "p"
+  ]
+ },
+ "100": {
+  "kind": "function",
+  "method": "isSameTree",
+  "params": [
+   "p",
+   "q"
+  ]
+ },
+ "1004": {
+  "kind": "function",
+  "method": "longestOnes",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "101": {
+  "kind": "function",
+  "method": "isSymmetric",
+  "params": [
+   "root"
+  ]
+ },
+ "1011": {
+  "kind": "function",
+  "method": "shipWithinDays",
+  "params": [
+   "weights",
+   "days"
+  ]
+ },
+ "102": {
+  "kind": "function",
+  "method": "levelOrder",
+  "params": [
+   "root"
+  ]
+ },
+ "103": {
+  "kind": "function",
+  "method": "zigzagLevelOrder",
+  "params": [
+   "root"
+  ]
+ },
+ "104": {
+  "kind": "function",
+  "method": "maxDepth",
+  "params": [
+   "root"
+  ]
+ },
+ "1044": {
+  "kind": "function",
+  "method": "longestDupSubstring",
+  "params": [
+   "s"
+  ]
+ },
+ "1046": {
+  "kind": "function",
+  "method": "lastStoneWeight",
+  "params": [
+   "stones"
+  ]
+ },
+ "1048": {
+  "kind": "function",
+  "method": "longestStrChain",
+  "params": [
+   "words"
+  ]
+ },
+ "1049": {
+  "kind": "function",
+  "method": "lastStoneWeightII",
+  "params": [
+   "stones"
+  ]
+ },
+ "105": {
+  "kind": "function",
+  "method": "buildTree",
+  "params": [
+   "preorder",
+   "inorder"
+  ]
+ },
+ "1094": {
+  "kind": "function",
+  "method": "carPooling",
+  "params": [
+   "trips",
+   "capacity"
+  ]
+ },
+ "110": {
+  "kind": "function",
+  "method": "isBalanced",
+  "params": [
+   "root"
+  ]
+ },
+ "1109": {
+  "kind": "function",
+  "method": "corpFlightBookings",
+  "params": [
+   "bookings",
+   "n"
+  ]
+ },
+ "111": {
+  "kind": "function",
+  "method": "minDepth",
+  "params": [
+   "root"
+  ]
+ },
+ "112": {
+  "kind": "function",
+  "method": "hasPathSum",
+  "params": [
+   "root",
+   "targetSum"
+  ]
+ },
+ "1122": {
+  "kind": "function",
+  "method": "relativeSortArray",
+  "params": [
+   "arr1",
+   "arr2"
+  ]
+ },
+ "1123": {
+  "kind": "function",
+  "method": "lcaDeepestLeaves",
+  "params": [
+   "root"
+  ]
+ },
+ "1137": {
+  "kind": "function",
+  "method": "tribonacci",
+  "params": [
+   "n"
+  ]
+ },
+ "1140": {
+  "kind": "function",
+  "method": "stoneGameII",
+  "params": [
+   "piles"
+  ]
+ },
+ "1143": {
+  "kind": "function",
+  "method": "longestCommonSubsequence",
+  "params": [
+   "text1",
+   "text2"
+  ]
+ },
+ "115": {
+  "kind": "function",
+  "method": "numDistinct",
+  "params": [
+   "s",
+   "t"
+  ]
+ },
+ "1192": {
+  "kind": "function",
+  "method": "criticalConnections",
+  "params": [
+   "n",
+   "connections"
+  ]
+ },
+ "1200": {
+  "kind": "function",
+  "method": "minimumAbsDifference",
+  "params": [
+   "arr"
+  ]
+ },
+ "121": {
+  "kind": "function",
+  "method": "maxProfit",
+  "params": [
+   "prices"
+  ]
+ },
+ "1232": {
+  "kind": "function",
+  "method": "checkStraightLine",
+  "params": [
+   "coordinates"
+  ]
+ },
+ "124": {
+  "kind": "function",
+  "method": "maxPathSum",
+  "params": [
+   "root"
+  ]
+ },
+ "1268": {
+  "kind": "function",
+  "method": "suggestedProducts",
+  "params": [
+   "products",
+   "searchWord"
+  ]
+ },
+ "127": {
+  "kind": "function",
+  "method": "ladderLength",
+  "params": [
+   "beginWord",
+   "endWord",
+   "wordList"
+  ]
+ },
+ "128": {
+  "kind": "function",
+  "method": "longestConsecutive",
+  "params": [
+   "nums"
+  ]
+ },
+ "1293": {
+  "kind": "function",
+  "method": "shortestPath",
+  "params": [
+   "grid",
+   "k"
+  ]
+ },
+ "130": {
+  "kind": "function",
+  "method": "solve",
+  "params": [
+   "board"
+  ]
+ },
+ "131": {
+  "kind": "function",
+  "method": "partition",
+  "params": [
+   "s"
+  ]
+ },
+ "133": {
+  "kind": "function",
+  "method": "cloneGraph",
+  "params": [
+   "node"
+  ]
+ },
+ "1334": {
+  "kind": "function",
+  "method": "findTheCity",
+  "params": [
+   "n",
+   "edges",
+   "distanceThreshold"
+  ]
+ },
+ "134": {
+  "kind": "function",
+  "method": "canCompleteCircuit",
+  "params": [
+   "gas",
+   "cost"
+  ]
+ },
+ "1343": {
+  "kind": "function",
+  "method": "numOfSubarrays",
+  "params": [
+   "arr",
+   "k",
+   "threshold"
+  ]
+ },
+ "135": {
+  "kind": "function",
+  "method": "candy",
+  "params": [
+   "ratings"
+  ]
+ },
+ "136": {
+  "kind": "function",
+  "method": "singleNumber",
+  "params": [
+   "nums"
+  ]
+ },
+ "1368": {
+  "kind": "function",
+  "method": "minCost",
+  "params": [
+   "grid"
+  ]
+ },
+ "137": {
+  "kind": "function",
+  "method": "singleNumber",
+  "params": [
+   "nums"
+  ]
+ },
+ "138": {
+  "kind": "function",
+  "method": "copyRandomList",
+  "params": [
+   "head"
+  ]
+ },
+ "139": {
+  "kind": "function",
+  "method": "wordBreak",
+  "params": [
+   "s",
+   "wordDict"
+  ]
+ },
+ "1396": {
+  "class": "UndergroundSystem",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "checkIn": [
+    "id",
+    "stationName",
+    "t"
+   ],
+   "checkOut": [
+    "id",
+    "stationName",
+    "t"
+   ],
+   "getAverageTime": [
+    "startStation",
+    "endStation"
+   ]
+  }
+ },
+ "14": {
+  "kind": "function",
+  "method": "longestCommonPrefix",
+  "params": [
+   "strs"
+  ]
+ },
+ "141": {
+  "kind": "function",
+  "method": "hasCycle",
+  "params": [
+   "head"
+  ]
+ },
+ "142": {
+  "kind": "function",
+  "method": "detectCycle",
+  "params": [
+   "head"
+  ]
+ },
+ "143": {
+  "kind": "function",
+  "method": "reorderList",
+  "params": [
+   "head"
+  ]
+ },
+ "1438": {
+  "kind": "function",
+  "method": "longestSubarray",
+  "params": [
+   "nums",
+   "limit"
+  ]
+ },
+ "144": {
+  "kind": "function",
+  "method": "preorderTraversal",
+  "params": [
+   "root"
+  ]
+ },
+ "1448": {
+  "kind": "function",
+  "method": "goodNodes",
+  "params": [
+   "root"
+  ]
+ },
+ "145": {
+  "kind": "function",
+  "method": "postorderTraversal",
+  "params": [
+   "root"
+  ]
+ },
+ "146": {
+  "class": "LRUCache",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "capacity"
+   ],
+   "add_to_head": [
+    "node"
+   ],
+   "get": [
+    "key"
+   ],
+   "put": [
+    "key",
+    "value"
+   ],
+   "remove_node": [
+    "node"
+   ]
+  }
+ },
+ "148": {
+  "kind": "function",
+  "method": "sortList",
+  "params": [
+   "head"
+  ]
+ },
+ "1483": {
+  "class": "TreeAncestor",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "n",
+    "parent"
+   ],
+   "getKthAncestor": [
+    "node",
+    "k"
+   ]
+  }
+ },
+ "149": {
+  "kind": "function",
+  "method": "maxPoints",
+  "params": [
+   "points"
+  ]
+ },
+ "150": {
+  "kind": "function",
+  "method": "evalRPN",
+  "params": [
+   "tokens"
+  ]
+ },
+ "151": {
+  "kind": "function",
+  "method": "reverseWords",
+  "params": [
+   "s"
+  ]
+ },
+ "1514": {
+  "kind": "function",
+  "method": "maxProbability",
+  "params": [
+   "n",
+   "edges",
+   "succProb",
+   "start_node",
+   "end_node"
+  ]
+ },
+ "152": {
+  "kind": "function",
+  "method": "maxProduct",
+  "params": [
+   "nums"
+  ]
+ },
+ "153": {
+  "kind": "function",
+  "method": "findMin",
+  "params": [
+   "nums"
+  ]
+ },
+ "155": {
+  "class": "MinStack",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "getMin": [],
+   "pop": [],
+   "push": [
+    "val"
+   ],
+   "top": []
+  }
+ },
+ "1584": {
+  "kind": "function",
+  "method": "minCostConnectPoints",
+  "params": [
+   "points"
+  ]
+ },
+ "162": {
+  "kind": "function",
+  "method": "findPeakElement",
+  "params": [
+   "nums"
+  ]
+ },
+ "1631": {
+  "kind": "function",
+  "method": "minimumEffortPath",
+  "params": [
+   "heights"
+  ]
+ },
+ "1636": {
+  "kind": "function",
+  "method": "frequencySort",
+  "params": [
+   "nums"
+  ]
+ },
+ "1649": {
+  "kind": "function",
+  "method": "createSortedArray",
+  "params": [
+   "instructions"
+  ]
+ },
+ "167": {
+  "kind": "function",
+  "method": "twoSum",
+  "params": [
+   "numbers",
+   "target"
+  ]
+ },
+ "17": {
+  "kind": "function",
+  "method": "letterCombinations",
+  "params": [
+   "digits"
+  ]
+ },
+ "1755": {
+  "kind": "function",
+  "method": "minAbsDifference",
+  "params": [
+   "nums",
+   "goal"
+  ]
+ },
+ "1851": {
+  "kind": "function",
+  "method": "minInterval",
+  "params": [
+   "intervals",
+   "queries"
+  ]
+ },
+ "189": {
+  "kind": "function",
+  "method": "rotate",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "1899": {
+  "kind": "function",
+  "method": "mergeTriplets",
+  "params": [
+   "triplets",
+   "target"
+  ]
+ },
+ "19": {
+  "kind": "function",
+  "method": "removeNthFromEnd",
+  "params": [
+   "head",
+   "n"
+  ]
+ },
+ "190": {
+  "kind": "function",
+  "method": "reverseBits",
+  "params": [
+   "n"
+  ]
+ },
+ "191": {
+  "kind": "function",
+  "method": "hammingWeight",
+  "params": [
+   "n"
+  ]
+ },
+ "1971": {
+  "kind": "function",
+  "method": "validPath",
+  "params": [
+   "n",
+   "edges",
+   "source",
+   "destination"
+  ]
+ },
+ "1979": {
+  "kind": "function",
+  "method": "findGCD",
+  "params": [
+   "nums"
+  ]
+ },
+ "198": {
+  "kind": "function",
+  "method": "rob",
+  "params": [
+   "nums"
+  ]
+ },
+ "1986": {
+  "kind": "function",
+  "method": "minSessions",
+  "params": [
+   "tasks",
+   "sessionTime"
+  ]
+ },
+ "199": {
+  "kind": "function",
+  "method": "rightSideView",
+  "params": [
+   "root"
+  ]
+ },
+ "20": {
+  "kind": "function",
+  "method": "isValid",
+  "params": [
+   "s"
+  ]
+ },
+ "200": {
+  "kind": "function",
+  "method": "numIslands",
+  "params": [
+   "grid"
+  ]
+ },
+ "2013": {
+  "class": "DetectSquares",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "add": [
+    "point"
+   ],
+   "count": [
+    "point"
+   ]
+  }
+ },
+ "202": {
+  "kind": "function",
+  "method": "isHappy",
+  "params": [
+   "n"
+  ]
+ },
+ "203": {
+  "kind": "function",
+  "method": "removeElements",
+  "params": [
+   "head",
+   "val"
+  ]
+ },
+ "2035": {
+  "kind": "function",
+  "method": "minimumDifference",
+  "params": [
+   "nums"
+  ]
+ },
+ "204": {
+  "kind": "function",
+  "method": "countPrimes",
+  "params": [
+   "n"
+  ]
+ },
+ "205": {
+  "kind": "function",
+  "method": "isIsomorphic",
+  "params": [
+   "s",
+   "t"
+  ]
+ },
+ "206": {
+  "kind": "function",
+  "method": "reverseList",
+  "params": [
+   "head"
+  ]
+ },
+ "207": {
+  "kind": "function",
+  "method": "canFinish",
+  "params": [
+   "numCourses",
+   "prerequisites"
+  ]
+ },
+ "208": {
+  "class": "Trie",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "_search_prefix": [
+    "prefix"
+   ],
+   "insert": [
+    "word"
+   ],
+   "search": [
+    "word"
+   ],
+   "startsWith": [
+    "prefix"
+   ]
+  }
+ },
+ "2097": {
+  "kind": "function",
+  "method": "validArrangement",
+  "params": [
+   "pairs"
+  ]
+ },
+ "21": {
+  "kind": "function",
+  "method": "mergeTwoLists",
+  "params": [
+   "list1",
+   "list2"
+  ]
+ },
+ "210": {
+  "kind": "function",
+  "method": "findOrder",
+  "params": [
+   "numCourses",
+   "prerequisites"
+  ]
+ },
+ "211": {
+  "class": "WordDictionary",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "addWord": [
+    "word"
+   ],
+   "search": [
+    "word"
+   ]
+  }
+ },
+ "2115": {
+  "kind": "function",
+  "method": "findAllRecipes",
+  "params": [
+   "recipes",
+   "ingredients",
+   "supplies"
+  ]
+ },
+ "212": {
+  "kind": "function",
+  "method": "findWords",
+  "params": [
+   "board",
+   "words"
+  ]
+ },
+ "213": {
+  "kind": "function",
+  "method": "rob",
+  "params": [
+   "nums"
+  ]
+ },
+ "214": {
+  "kind": "function",
+  "method": "shortestPalindrome",
+  "params": [
+   "s"
+  ]
+ },
+ "215": {
+  "kind": "function",
+  "method": "findKthLargest",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "216": {
+  "kind": "function",
+  "method": "combinationSum3",
+  "params": [
+   "k",
+   "n"
+  ]
+ },
+ "22": {
+  "kind": "function",
+  "method": "generateParenthesis",
+  "params": [
+   "n"
+  ]
+ },
+ "221": {
+  "kind": "function",
+  "method": "maximalSquare",
+  "params": [
+   "matrix"
+  ]
+ },
+ "223": {
+  "kind": "function",
+  "method": "computeArea",
+  "params": [
+   "ax1",
+   "ay1",
+   "ax2",
+   "ay2",
+   "bx1",
+   "by1",
+   "bx2",
+   "by2"
+  ]
+ },
+ "225": {
+  "class": "MyStack",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "empty": [],
+   "pop": [],
+   "push": [
+    "x"
+   ],
+   "top": []
+  }
+ },
+ "226": {
+  "kind": "function",
+  "method": "invertTree",
+  "params": [
+   "root"
+  ]
+ },
+ "2290": {
+  "kind": "function",
+  "method": "minimumObstacles",
+  "params": [
+   "grid"
+  ]
+ },
+ "23": {
+  "kind": "function",
+  "method": "mergeKLists",
+  "params": [
+   "lists"
+  ]
+ },
+ "230": {
+  "kind": "function",
+  "method": "kthSmallest",
+  "params": [
+   "root",
+   "k"
+  ]
+ },
+ "232": {
+  "class": "MyQueue",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "empty": [],
+   "move": [],
+   "peek": [],
+   "pop": [],
+   "push": [
+    "x"
+   ]
+  }
+ },
+ "233": {
+  "kind": "function",
+  "method": "countDigitOne",
+  "params": [
+   "n"
+  ]
+ },
+ "234": {
+  "kind": "function",
+  "method": "isPalindrome",
+  "params": [
+   "head"
+  ]
+ },
+ "235": {
+  "kind": "function",
+  "method": "lowestCommonAncestor",
+  "params": [
+   "root",
+   "p",
+   "q"
+  ]
+ },
+ "236": {
+  "kind": "function",
+  "method": "lowestCommonAncestor",
+  "params": [
+   "root",
+   "p",
+   "q"
+  ]
+ },
+ "238": {
+  "kind": "function",
+  "method": "productExceptSelf",
+  "params": [
+   "nums"
+  ]
+ },
+ "239": {
+  "kind": "function",
+  "method": "maxSlidingWindow",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "24": {
+  "kind": "function",
+  "method": "swapPairs",
+  "params": [
+   "head"
+  ]
+ },
+ "2406": {
+  "kind": "function",
+  "method": "minGroups",
+  "params": [
+   "intervals"
+  ]
+ },
+ "25": {
+  "kind": "function",
+  "method": "reverseKGroup",
+  "params": [
+   "head",
+   "k"
+  ]
+ },
+ "268": {
+  "kind": "function",
+  "method": "missingNumber",
+  "params": [
+   "nums"
+  ]
+ },
+ "274": {
+  "kind": "function",
+  "method": "hIndex",
+  "params": [
+   "citations"
+  ]
+ },
+ "278": {
+  "kind": "function",
+  "method": "firstBadVersion",
+  "params": [
+   "n"
+  ]
+ },
+ "279": {
+  "kind": "function",
+  "method": "numSquares",
+  "params": [
+   "n"
+  ]
+ },
+ "28": {
+  "kind": "function",
+  "method": "strStr",
+  "params": [
+   "haystack",
+   "needle"
+  ]
+ },
+ "2846": {
+  "kind": "function",
+  "method": "minOperationsQueries",
+  "params": [
+   "n",
+   "edges",
+   "queries"
+  ]
+ },
+ "287": {
+  "kind": "function",
+  "method": "findDuplicate",
+  "params": [
+   "nums"
+  ]
+ },
+ "292": {
+  "kind": "function",
+  "method": "canWinNim",
+  "params": [
+   "n"
+  ]
+ },
+ "295": {
+  "class": "MedianFinder",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "addNum": [
+    "num"
+   ],
+   "findMedian": []
+  }
+ },
+ "297": {
+  "class": "Codec",
+  "kind": "design",
+  "methods": {
+   "deserialize": [
+    "data"
+   ],
+   "serialize": [
+    "root"
+   ]
+  }
+ },
+ "3": {
+  "kind": "function",
+  "method": "lengthOfLongestSubstring",
+  "params": [
+   "s"
+  ]
+ },
+ "300": {
+  "kind": "function",
+  "method": "lengthOfLIS",
+  "params": [
+   "nums"
+  ]
+ },
+ "304": {
+  "class": "NumMatrix",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "matrix"
+   ],
+   "sumRegion": [
+    "row1",
+    "col1",
+    "row2",
+    "col2"
+   ]
+  }
+ },
+ "307": {
+  "class": "NumArray",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "nums"
+   ],
+   "sumRange": [
+    "left",
+    "right"
+   ],
+   "update": [
+    "index",
+    "val"
+   ]
+  }
+ },
+ "309": {
+  "kind": "function",
+  "method": "maxProfit",
+  "params": [
+   "prices"
+  ]
+ },
+ "312": {
+  "kind": "function",
+  "method": "maxCoins",
+  "params": [
+   "nums"
+  ]
+ },
+ "315": {
+  "kind": "function",
+  "method": "countSmaller",
+  "params": [
+   "nums"
+  ]
+ },
+ "322": {
+  "kind": "function",
+  "method": "coinChange",
+  "params": [
+   "coins",
+   "amount"
+  ]
+ },
+ "329": {
+  "kind": "function",
+  "method": "longestIncreasingPath",
+  "params": [
+   "matrix"
+  ]
+ },
+ "33": {
+  "kind": "function",
+  "method": "search",
+  "params": [
+   "nums",
+   "target"
+  ]
+ },
+ "332": {
+  "kind": "function",
+  "method": "findItinerary",
+  "params": [
+   "tickets"
+  ]
+ },
+ "337": {
+  "kind": "function",
+  "method": "rob",
+  "params": [
+   "root"
+  ]
+ },
+ "338": {
+  "kind": "function",
+  "method": "countBits",
+  "params": [
+   "n"
+  ]
+ },
+ "34": {
+  "kind": "function",
+  "method": "searchRange",
+  "params": [
+   "nums",
+   "target"
+  ]
+ },
+ "347": {
+  "kind": "function",
+  "method": "topKFrequent",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "35": {
+  "kind": "function",
+  "method": "searchInsert",
+  "params": [
+   "nums",
+   "target"
+  ]
+ },
+ "354": {
+  "kind": "function",
+  "method": "maxEnvelopes",
+  "params": [
+   "envelopes"
+  ]
+ },
+ "355": {
+  "class": "Twitter",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "follow": [
+    "followerId",
+    "followeeId"
+   ],
+   "getNewsFeed": [
+    "userId"
+   ],
+   "postTweet": [
+    "userId",
+    "tweetId"
+   ],
+   "unfollow": [
+    "followerId",
+    "followeeId"
+   ]
+  }
+ },
+ "357": {
+  "kind": "function",
+  "method": "countNumbersWithUniqueDigits",
+  "params": [
+   "n"
+  ]
+ },
+ "36": {
+  "kind": "function",
+  "method": "isValidSudoku",
+  "params": [
+   "board"
+  ]
+ },
+ "371": {
+  "kind": "function",
+  "method": "getSum",
+  "params": [
+   "a",
+   "b"
+  ]
+ },
+ "372": {
+  "kind": "function",
+  "method": "superPow",
+  "params": [
+   "a",
+   "b"
+  ]
+ },
+ "374": {
+  "kind": "function",
+  "method": "guessNumber",
+  "params": [
+   "n"
+  ]
+ },
+ "377": {
+  "kind": "function",
+  "method": "combinationSum4",
+  "params": [
+   "nums",
+   "target"
+  ]
+ },
+ "378": {
+  "kind": "function",
+  "method": "kthSmallest",
+  "params": [
+   "matrix",
+   "k"
+  ]
+ },
+ "380": {
+  "class": "RandomizedSet",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "getRandom": [],
+   "insert": [
+    "val"
+   ],
+   "remove": [
+    "val"
+   ]
+  }
+ },
+ "382": {
+  "class": "Solution",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "head"
+   ],
+   "getRandom": []
+  }
+ },
+ "383": {
+  "kind": "function",
+  "method": "canConstruct",
+  "params": [
+   "ransomNote",
+   "magazine"
+  ]
+ },
+ "39": {
+  "kind": "function",
+  "method": "combinationSum",
+  "params": [
+   "candidates",
+   "target"
+  ]
+ },
+ "392": {
+  "kind": "function",
+  "method": "isSubsequence",
+  "params": [
+   "s",
+   "t"
+  ]
+ },
+ "394": {
+  "kind": "function",
+  "method": "decodeString",
+  "params": [
+   "s"
+  ]
+ },
+ "398": {
+  "class": "Solution",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "nums"
+   ],
+   "pick": [
+    "target"
+   ]
+  }
+ },
+ "4": {
+  "kind": "function",
+  "method": "findMedianSortedArrays",
+  "params": [
+   "nums1",
+   "nums2"
+  ]
+ },
+ "40": {
+  "kind": "function",
+  "method": "combinationSum2",
+  "params": [
+   "candidates",
+   "target"
+  ]
+ },
+ "41": {
+  "kind": "function",
+  "method": "firstMissingPositive",
+  "params": [
+   "nums"
+  ]
+ },
+ "410": {
+  "kind": "function",
+  "method": "splitArray",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "416": {
+  "kind": "function",
+  "method": "canPartition",
+  "params": [
+   "nums"
+  ]
+ },
+ "417": {
+  "kind": "function",
+  "method": "pacificAtlantic",
+  "params": [
+   "heights"
+  ]
+ },
+ "42": {
+  "kind": "function",
+  "method": "trap",
+  "params": [
+   "height"
+  ]
+ },
+ "424": {
+  "kind": "function",
+  "method": "characterReplacement",
+  "params": [
+   "s",
+   "k"
+  ]
+ },
+ "43": {
+  "kind": "function",
+  "method": "multiply",
+  "params": [
+   "num1",
+   "num2"
+  ]
+ },
+ "435": {
+  "kind": "function",
+  "method": "eraseOverlapIntervals",
+  "params": [
+   "intervals"
+  ]
+ },
+ "438": {
+  "kind": "function",
+  "method": "findAnagrams",
+  "params": [
+   "s",
+   "p"
+  ]
+ },
+ "442": {
+  "kind": "function",
+  "method": "findDuplicates",
+  "params": [
+   "nums"
+  ]
+ },
+ "448": {
+  "kind": "function",
+  "method": "findDisappearedNumbers",
+  "params": [
+   "nums"
+  ]
+ },
+ "45": {
+  "kind": "function",
+  "method": "jump",
+  "params": [
+   "nums"
+  ]
+ },
+ "450": {
+  "kind": "function",
+  "method": "deleteNode",
+  "params": [
+   "root",
+   "key"
+  ]
+ },
+ "451": {
+  "kind": "function",
+  "method": "frequencySort",
+  "params": [
+   "s"
+  ]
+ },
+ "452": {
+  "kind": "function",
+  "method": "findMinArrowShots",
+  "params": [
+   "points"
+  ]
+ },
+ "455": {
+  "kind": "function",
+  "method": "findContentChildren",
+  "params": [
+   "g",
+   "s"
+  ]
+ },
+ "459": {
+  "kind": "function",
+  "method": "repeatedSubstringPattern",
+  "params": [
+   "s"
+  ]
+ },
+ "46": {
+  "kind": "function",
+  "method": "permute",
+  "params": [
+   "nums"
+  ]
+ },
+ "460": {
+  "class": "LFUCache",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "capacity"
+   ],
+   "add_node": [
+    "node"
+   ],
+   "get": [
+    "key"
+   ],
+   "incr_freq": [
+    "node"
+   ],
+   "put": [
+    "key",
+    "value"
+   ]
+  }
+ },
+ "464": {
+  "kind": "function",
+  "method": "canIWin",
+  "params": [
+   "maxChoosableInteger",
+   "desiredTotal"
+  ]
+ },
+ "47": {
+  "kind": "function",
+  "method": "permuteUnique",
+  "params": [
+   "nums"
+  ]
+ },
+ "474": {
+  "kind": "function",
+  "method": "findMaxForm",
+  "params": [
+   "strs",
+   "m",
+   "n"
+  ]
+ },
+ "48": {
+  "kind": "function",
+  "method": "rotate",
+  "params": [
+   "matrix"
+  ]
+ },
+ "486": {
+  "kind": "function",
+  "method": "predictTheWinner",
+  "params": [
+   "nums"
+  ]
+ },
+ "49": {
+  "kind": "function",
+  "method": "groupAnagrams",
+  "params": [
+   "strs"
+  ]
+ },
+ "494": {
+  "kind": "function",
+  "method": "findTargetSumWays",
+  "params": [
+   "nums",
+   "target"
+  ]
+ },
+ "5": {
+  "kind": "function",
+  "method": "longestPalindrome",
+  "params": [
+   "s"
+  ]
+ },
+ "50": {
+  "kind": "function",
+  "method": "myPow",
+  "params": [
+   "x",
+   "n"
+  ]
+ },
+ "503": {
+  "kind": "function",
+  "method": "nextGreaterElements",
+  "params": [
+   "nums"
+  ]
+ },
+ "509": {
+  "kind": "function",
+  "method": "fib",
+  "params": [
+   "n"
+  ]
+ },
+ "51": {
+  "kind": "function",
+  "method": "solveNQueens",
+  "params": [
+   "n"
+  ]
+ },
+ "518": {
+  "kind": "function",
+  "method": "change",
+  "params": [
+   "amount",
+   "coins"
+  ]
+ },
+ "523": {
+  "kind": "function",
+  "method": "checkSubarraySum",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "525": {
+  "kind": "function",
+  "method": "findMaxLength",
+  "params": [
+   "nums"
+  ]
+ },
+ "528": {
+  "class": "Solution",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "w"
+   ],
+   "pickIndex": []
+  }
+ },
+ "53": {
+  "kind": "function",
+  "method": "maxSubArray",
+  "params": [
+   "nums"
+  ]
+ },
+ "54": {
+  "kind": "function",
+  "method": "spiralOrder",
+  "params": [
+   "matrix"
+  ]
+ },
+ "542": {
+  "kind": "function",
+  "method": "updateMatrix",
+  "params": [
+   "mat"
+  ]
+ },
+ "543": {
+  "kind": "function",
+  "method": "diameterOfBinaryTree",
+  "params": [
+   "root"
+  ]
+ },
+ "547": {
+  "kind": "function",
+  "method": "findCircleNum",
+  "params": [
+   "isConnected"
+  ]
+ },
+ "55": {
+  "kind": "function",
+  "method": "canJump",
+  "params": [
+   "nums"
+  ]
+ },
+ "56": {
+  "kind": "function",
+  "method": "merge",
+  "params": [
+   "intervals"
+  ]
+ },
+ "560": {
+  "kind": "function",
+  "method": "subarraySum",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "57": {
+  "kind": "function",
+  "method": "insert",
+  "params": [
+   "intervals",
+   "newInterval"
+  ]
+ },
+ "593": {
+  "kind": "function",
+  "method": "validSquare",
+  "params": [
+   "p1",
+   "p2",
+   "p3",
+   "p4"
+  ]
+ },
+ "600": {
+  "kind": "function",
+  "method": "findIntegers",
+  "params": [
+   "n"
+  ]
+ },
+ "62": {
+  "kind": "function",
+  "method": "uniquePaths",
+  "params": [
+   "m",
+   "n"
+  ]
+ },
+ "621": {
+  "kind": "function",
+  "method": "leastInterval",
+  "params": [
+   "tasks",
+   "n"
+  ]
+ },
+ "63": {
+  "kind": "function",
+  "method": "uniquePathsWithObstacles",
+  "params": [
+   "obstacleGrid"
+  ]
+ },
+ "637": {
+  "kind": "function",
+  "method": "averageOfLevels",
+  "params": [
+   "root"
+  ]
+ },
+ "64": {
+  "kind": "function",
+  "method": "minPathSum",
+  "params": [
+   "grid"
+  ]
+ },
+ "643": {
+  "kind": "function",
+  "method": "findMaxAverage",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "645": {
+  "kind": "function",
+  "method": "findErrorNums",
+  "params": [
+   "nums"
+  ]
+ },
+ "647": {
+  "kind": "function",
+  "method": "countSubstrings",
+  "params": [
+   "s"
+  ]
+ },
+ "662": {
+  "kind": "function",
+  "method": "widthOfBinaryTree",
+  "params": [
+   "root"
+  ]
+ },
+ "673": {
+  "kind": "function",
+  "method": "findNumberOfLIS",
+  "params": [
+   "nums"
+  ]
+ },
+ "678": {
+  "kind": "function",
+  "method": "checkValidString",
+  "params": [
+   "s"
+  ]
+ },
+ "680": {
+  "kind": "function",
+  "method": "validPalindrome",
+  "params": [
+   "s"
+  ]
+ },
+ "684": {
+  "kind": "function",
+  "method": "findRedundantConnection",
+  "params": [
+   "edges"
+  ]
+ },
+ "686": {
+  "kind": "function",
+  "method": "repeatedStringMatch",
+  "params": [
+   "a",
+   "b"
+  ]
+ },
+ "695": {
+  "kind": "function",
+  "method": "maxAreaOfIsland",
+  "params": [
+   "grid"
+  ]
+ },
+ "698": {
+  "kind": "function",
+  "method": "canPartitionKSubsets",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "699": {
+  "kind": "function",
+  "method": "fallingSquares",
+  "params": [
+   "positions"
+  ]
+ },
+ "7": {
+  "kind": "function",
+  "method": "reverse",
+  "params": [
+   "x"
+  ]
+ },
+ "70": {
+  "kind": "function",
+  "method": "climbStairs",
+  "params": [
+   "n"
+  ]
+ },
+ "700": {
+  "kind": "function",
+  "method": "searchBST",
+  "params": [
+   "root",
+   "val"
+  ]
+ },
+ "701": {
+  "kind": "function",
+  "method": "insertIntoBST",
+  "params": [
+   "root",
+   "val"
+  ]
+ },
+ "703": {
+  "class": "KthLargest",
+  "kind": "design",
+  "methods": {
+   "__init__": [
+    "k",
+    "nums"
+   ],
+   "add": [
+    "val"
+   ]
+  }
+ },
+ "704": {
+  "kind": "function",
+  "method": "search",
+  "params": [
+   "nums",
+   "target"
+  ]
+ },
+ "706": {
+  "class": "MyHashMap",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "get": [
+    "key"
+   ],
+   "put": [
+    "key",
+    "value"
+   ],
+   "remove": [
+    "key"
+   ]
+  }
+ },
+ "707": {
+  "class": "MyLinkedList",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "addAtHead": [
+    "val"
+   ],
+   "addAtIndex": [
+    "index",
+    "val"
+   ],
+   "addAtTail": [
+    "val"
+   ],
+   "deleteAtIndex": [
+    "index"
+   ],
+   "get": [
+    "index"
+   ]
+  }
+ },
+ "71": {
+  "kind": "function",
+  "method": "simplifyPath",
+  "params": [
+   "path"
+  ]
+ },
+ "714": {
+  "kind": "function",
+  "method": "maxProfit",
+  "params": [
+   "prices",
+   "fee"
+  ]
+ },
+ "715": {
+  "class": "RangeModule",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "addRange": [
+    "left",
+    "right"
+   ],
+   "queryRange": [
+    "left",
+    "right"
+   ],
+   "removeRange": [
+    "left",
+    "right"
+   ]
+  }
+ },
+ "72": {
+  "kind": "function",
+  "method": "minDistance",
+  "params": [
+   "word1",
+   "word2"
+  ]
+ },
+ "721": {
+  "kind": "function",
+  "method": "accountsMerge",
+  "params": [
+   "accounts"
+  ]
+ },
+ "724": {
+  "kind": "function",
+  "method": "pivotIndex",
+  "params": [
+   "nums"
+  ]
+ },
+ "73": {
+  "kind": "function",
+  "method": "setZeroes",
+  "params": [
+   "matrix"
+  ]
+ },
+ "732": {
+  "class": "MyCalendarThree",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "book": [
+    "start",
+    "end"
+   ]
+  }
+ },
+ "733": {
+  "kind": "function",
+  "method": "floodFill",
+  "params": [
+   "image",
+   "sr",
+   "sc",
+   "color"
+  ]
+ },
+ "739": {
+  "kind": "function",
+  "method": "dailyTemperatures",
+  "params": [
+   "temperatures"
+  ]
+ },
+ "74": {
+  "kind": "function",
+  "method": "searchMatrix",
+  "params": [
+   "matrix",
+   "target"
+  ]
+ },
+ "740": {
+  "kind": "function",
+  "method": "deleteAndEarn",
+  "params": [
+   "nums"
+  ]
+ },
+ "743": {
+  "kind": "function",
+  "method": "networkDelayTime",
+  "params": [
+   "times",
+   "n",
+   "k"
+  ]
+ },
+ "746": {
+  "kind": "function",
+  "method": "minCostClimbingStairs",
+  "params": [
+   "cost"
+  ]
+ },
+ "75": {
+  "kind": "function",
+  "method": "sortColors",
+  "params": [
+   "nums"
+  ]
+ },
+ "76": {
+  "kind": "function",
+  "method": "minWindow",
+  "params": [
+   "s",
+   "t"
+  ]
+ },
+ "763": {
+  "kind": "function",
+  "method": "partitionLabels",
+  "params": [
+   "s"
+  ]
+ },
+ "77": {
+  "kind": "function",
+  "method": "combine",
+  "params": [
+   "n",
+   "k"
+  ]
+ },
+ "778": {
+  "kind": "function",
+  "method": "swimInWater",
+  "params": [
+   "grid"
+  ]
+ },
+ "78": {
+  "kind": "function",
+  "method": "subsets",
+  "params": [
+   "nums"
+  ]
+ },
+ "785": {
+  "kind": "function",
+  "method": "isBipartite",
+  "params": [
+   "graph"
+  ]
+ },
+ "787": {
+  "kind": "function",
+  "method": "findCheapestPrice",
+  "params": [
+   "n",
+   "flights",
+   "src",
+   "dst",
+   "k"
+  ]
+ },
+ "79": {
+  "kind": "function",
+  "method": "exist",
+  "params": [
+   "board",
+   "word"
+  ]
+ },
+ "80": {
+  "kind": "function",
+  "method": "removeDuplicates",
+  "params": [
+   "nums"
+  ]
+ },
+ "802": {
+  "kind": "function",
+  "method": "eventualSafeNodes",
+  "params": [
+   "graph"
+  ]
+ },
+ "83": {
+  "kind": "function",
+  "method": "deleteDuplicates",
+  "params": [
+   "head"
+  ]
+ },
+ "836": {
+  "kind": "function",
+  "method": "isRectangleOverlap",
+  "params": [
+   "rec1",
+   "rec2"
+  ]
+ },
+ "84": {
+  "kind": "function",
+  "method": "largestRectangleArea",
+  "params": [
+   "heights"
+  ]
+ },
+ "846": {
+  "kind": "function",
+  "method": "isNStraightHand",
+  "params": [
+   "hand",
+   "groupSize"
+  ]
+ },
+ "847": {
+  "kind": "function",
+  "method": "shortestPathLength",
+  "params": [
+   "graph"
+  ]
+ },
+ "853": {
+  "kind": "function",
+  "method": "carFleet",
+  "params": [
+   "target",
+   "position",
+   "speed"
+  ]
+ },
+ "875": {
+  "kind": "function",
+  "method": "minEatingSpeed",
+  "params": [
+   "piles",
+   "h"
+  ]
+ },
+ "876": {
+  "kind": "function",
+  "method": "middleNode",
+  "params": [
+   "head"
+  ]
+ },
+ "877": {
+  "kind": "function",
+  "method": "stoneGame",
+  "params": [
+   "piles"
+  ]
+ },
+ "88": {
+  "kind": "function",
+  "method": "merge",
+  "params": [
+   "nums1",
+   "m",
+   "nums2",
+   "n"
+  ]
+ },
+ "90": {
+  "kind": "function",
+  "method": "subsetsWithDup",
+  "params": [
+   "nums"
+  ]
+ },
+ "901": {
+  "class": "StockSpanner",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "next": [
+    "price"
+   ]
+  }
+ },
+ "902": {
+  "kind": "function",
+  "method": "atMostNGivenDigitSet",
+  "params": [
+   "digits",
+   "n"
+  ]
+ },
+ "91": {
+  "kind": "function",
+  "method": "numDecodings",
+  "params": [
+   "s"
+  ]
+ },
+ "912": {
+  "kind": "function",
+  "method": "sortArray",
+  "params": [
+   "nums"
+  ]
+ },
+ "918": {
+  "kind": "function",
+  "method": "maxSubarraySumCircular",
+  "params": [
+   "nums"
+  ]
+ },
+ "933": {
+  "class": "RecentCounter",
+  "kind": "design",
+  "methods": {
+   "__init__": [],
+   "ping": [
+    "t"
+   ]
+  }
+ },
+ "94": {
+  "kind": "function",
+  "method": "inorderTraversal",
+  "params": [
+   "root"
+  ]
+ },
+ "97": {
+  "kind": "function",
+  "method": "isInterleave",
+  "params": [
+   "s1",
+   "s2",
+   "s3"
+  ]
+ },
+ "973": {
+  "kind": "function",
+  "method": "kClosest",
+  "params": [
+   "points",
+   "k"
+  ]
+ },
+ "974": {
+  "kind": "function",
+  "method": "subarraysDivByK",
+  "params": [
+   "nums",
+   "k"
+  ]
+ },
+ "98": {
+  "kind": "function",
+  "method": "isValidBST",
+  "params": [
+   "root"
+  ]
+ },
+ "986": {
+  "kind": "function",
+  "method": "intervalIntersection",
+  "params": [
+   "firstList",
+   "secondList"
+  ]
+ },
+ "990": {
+  "kind": "function",
+  "method": "equationsPossible",
+  "params": [
+   "equations"
+  ]
+ },
+ "994": {
+  "kind": "function",
+  "method": "orangesRotting",
+  "params": [
+   "grid"
+  ]
+ }
+}

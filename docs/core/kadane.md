@@ -181,4 +181,16 @@ version, forgetting the all-negative case returns 0.
     The smallest run is then the whole list, so "total minus smallest run" describes taking nothing, which gives 0
     and isn't allowed.
 
+## Follow-ups interviewers ask
+
+??? question "Return the subarray itself, not just the sum."
+    Track where the current run started; when the best sum improves, record that start and the current index as the best range.
+
+??? question "Why does Maximum Product Subarray keep both a maximum and a minimum?"
+    A negative number turns the smallest product into the largest. So at each step the new best can come from the old maximum or the old minimum times the
+    current value.
+
+??? question "What if the array is circular?"
+    The best circular subarray either doesn't wrap (normal Kadane) or wraps, which equals the total minus the minimum subarray. Take the larger, except
+    when every number is negative.
 <div class="done-box" data-lesson="9.1"></div>

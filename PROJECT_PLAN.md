@@ -21,3 +21,11 @@ problems) and for language that reads like a book rather than a form. Every less
 lesson with a practice list now solves several of its problems in full. Worked solutions are tested against the
 statements' examples and brute forces (`tests/test_worked.py`). Delivered as one update rather than part by part, at
 the user's request.
+
+## Decision, 10 Dec 2026: from beginner to mastery
+
+The user asked to make the handbook more complete, more in-depth, clearer for beginners and stronger for FAANG-level
+interviews, with special attention to recognising patterns and matching new problems to familiar ones. Chosen scope
+(all four options): missing topics, judge-ready solutions, a mastery layer, and a beginner on-ramp, plus Blind 75 /
+NeetCode 150 tags. Delivered in one update. Part IX (Recognising patterns) comes after the interview layer in the
+navigation, but the home page and lesson 0.2 recommend reading it after Part II and again at the end.

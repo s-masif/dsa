@@ -125,4 +125,15 @@ to add two-way roads in both directions halves the graph. And using Dijkstra wit
 ??? question "Why does Cheapest Flights Within K Stops need the `prev` copy?"
     Without it, an edge relaxed early in a round can be used again later in the same round, so one round can add several flights and break the limit.
 
+## Follow-ups interviewers ask
+
+??? question "How do you detect a negative cycle with Bellman–Ford?"
+    Run one more round after V − 1 rounds. If any distance still improves, a negative cycle can be reached.
+
+??? question "Why does Cheapest Flights copy the distances before each round?"
+    So each round uses only paths with one more edge than the last. Without the copy, a round can chain several edges and break the 'at most k stops'
+    limit.
+
+??? question "When is Floyd–Warshall a good choice?"
+    For all-pairs distances on a small graph, roughly up to a few hundred nodes, since it's O(V³) but very short to write.
 <div class="done-box" data-lesson="24.3"></div>

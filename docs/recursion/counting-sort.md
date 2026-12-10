@@ -129,4 +129,14 @@ forgetting to cap large counts at n makes the list as big as the largest citatio
 ??? question "Why can the H-Index solution put every count above n into one slot?"
     The h-index is at most n, so any paper with n or more citations counts the same way for every possible h.
 
+## Follow-ups interviewers ask
+
+??? question "When is counting sort a bad idea?"
+    When the range of values is much larger than the number of items, such as 10 values between 0 and 10⁹. The count list would be enormous.
+
+??? question "Is counting sort stable?"
+    The version that places items using prefix sums of the counts, walking the input from the end, is stable. That's what radix sort relies on.
+
+??? question "How does radix sort use counting sort?"
+    It sorts by one digit at a time, from the least significant to the most, with a stable counting sort for each digit.
 <div class="done-box" data-lesson="15.4"></div>

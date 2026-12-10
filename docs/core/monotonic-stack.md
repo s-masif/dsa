@@ -199,4 +199,17 @@ O(n) solution. Count the pushes and pops.
     Every item already waited during the first lap. The second lap only gives the items still waiting a chance to
     find a larger value near the start.
 
+## Follow-ups interviewers ask
+
+??? question "How do you find the previous smaller element instead of the next greater?"
+    Flip the comparison and record the answer when an item is pushed rather than when it's popped: after popping everything that's larger or equal, the
+    top of the stack is the previous smaller element.
+
+??? question "Next Greater Element in a circular array?"
+    Walk the array twice (indices 0 to 2n − 1, using i mod n), pushing indices only on the first pass. The second pass lets elements near the end find
+    greater ones near the start.
+
+??? question "Why is Largest Rectangle in Histogram O(n)?"
+    Each bar is pushed once and popped once. When a bar is popped, its widest rectangle is known: it extends to the new top on the left and the current
+    index on the right.
 <div class="done-box" data-lesson="10.3"></div>

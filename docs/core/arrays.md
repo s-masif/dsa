@@ -195,6 +195,21 @@ matrix would end up unchanged. Each cell is touched a constant number of times: 
 input, and O(1) extra memory. For an anticlockwise turn, transpose and then reverse each column, or reverse each row first
 and then transpose.
 
+### LeetCode 73 · Set Matrix Zeroes (Medium)
+
+If a cell is 0, set its whole row and its whole column to 0. Do it in place.
+
+The trap is changing cells while you're still looking for zeros. Set the first zero's row to 0 straight away, and the scan later finds those new zeros and
+wipes out rows and columns that should have stayed. So split the work in two: first *record* which rows and which columns contain a zero, then make all the changes.
+
+```python
+--8<-- "dsa/worked/l04_1.py:lc73"
+```
+
+O(rows × cols) time and O(rows + cols) extra memory for the two sets. LeetCode's follow-up asks for O(1) extra memory. The known trick is to use the first row and
+first column of the matrix itself as the two records, with one extra flag for whether the first column itself needs clearing, but it's fiddly; give the two-set answer
+first and describe the trick if asked. The tests compare it with a version that reads from an untouched copy of the matrix.
+
 ## Mistakes people make
 
 Shifting in the wrong direction is the classic hand-written array bug: copy right to left when inserting, left to
@@ -224,4 +239,16 @@ shift can be larger than the list.
 ??? question "How would you rotate a square matrix anticlockwise in place?"
     Transpose it, then reverse each column (or reverse each row first, then transpose).
 
+## Follow-ups interviewers ask
+
+??? question "Can you rotate the array in O(1) extra memory?"
+    Yes, with three reversals: reverse the whole list, then reverse the first k items and the remaining n − k items separately. Each item moves a constant
+    number of times, so it's O(n) time and O(1) memory. Remember to reduce k modulo n first.
+
+??? question "What changes if the matrix in Rotate Image isn't square?"
+    It can't be rotated in place, because an m × n matrix becomes n × m. Build a new matrix where new[c][m − 1 − r] = old[r][c].
+
+??? question "Why is appending to a Python list O(1) if it sometimes has to copy everything?"
+    The list grows its storage by a constant factor when it's full, so copies get rarer as it grows. Spread over many appends, the total copying is O(n),
+    which is O(1) per append on average (amortized, lesson 2.3).
 <div class="done-box" data-lesson="4.1"></div>

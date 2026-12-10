@@ -29,9 +29,12 @@ with the open-source TheAlgorithms collection.
 | V. Graphs | BFS, DFS, ordering tasks, grouping with Union-Find, shortest routes |
 | VI. Greedy and DP | When the locally best choice is safe, and dynamic programming step by step |
 | VIII. Interview layer | Run your approach against the clock, and explain and defend it |
-| VII. Extended topics | Harder material for tougher rounds: bits, string matching, range queries, advanced graphs, caches |
+| VII. Extended topics | Harder material for tougher rounds: bits, string matching, range queries, advanced graphs, caches, games, geometry |
+| IX. Recognising patterns | Read a problem for clues, map it to one of a few dozen patterns, and match it to problems you've already solved |
 
-Do Part VIII before Part VII: the interview lessons only need Parts II to VI, and Part VII is for later.
+Do Part VIII before Part VII: the interview lessons only need Parts II to VI, and Part VII is for later. Part IX can be read any time after Part II,
+and it's worth reading again once you've finished Part VI: its [pattern catalogue](patterns/catalogue.md) and [pattern drill](patterns/pattern-drill.md)
+are the quickest way to train recognising which technique a problem needs.
 
 The lessons come in tiers. *Core* lessons cover what most coding interviews expect. *Extended* lessons are for harder rounds, once
 you're comfortable with Core. *Reference* notes briefly describe topics that rarely come up.

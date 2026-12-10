@@ -208,4 +208,15 @@ searching for the wrong boundary.
     With fewer than k parts you can split a part further without raising the largest sum, as long as there are at
     least k items, which the problem guarantees.
 
+## Follow-ups interviewers ask
+
+??? question "How do you know binary search on the answer applies?"
+    The yes/no test must flip exactly once as the guess grows: all 'no' then all 'yes' (or the reverse). If larger speeds always work when a smaller one
+    does, that holds.
+
+??? question "What are the search bounds for Koko?"
+    Speed 1 always fits as a lower bound, and the largest pile is enough as an upper bound, since then every pile takes one hour.
+
+??? question "What's the cost of Split Array Largest Sum this way?"
+    O(n log S), where S is the sum of the values: one greedy O(n) check per step of a binary search over the range from the largest value to the total.
 <div class="done-box" data-lesson="12.3"></div>

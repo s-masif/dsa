@@ -234,3 +234,28 @@ def _straights_brute(hand, groupSize):  # noqa: N803
 lc(846, brute=_straights_brute,
    gen=lambda rng: {"hand": [rng.randint(1, 6) for _ in range(rng.randint(1, 9))],
                     "groupSize": rng.randint(1, 3)})(is_n_straight_hand)
+
+
+# --8<-- [start:lc1899]
+def merge_triplets(triplets: list[list[int]], target: list[int]) -> bool:
+    reached = [False, False, False]
+    for t in triplets:
+        if all(t[i] <= target[i] for i in range(3)):   # safe to use: it can't push any value past the target
+            for i in range(3):
+                if t[i] == target[i]:
+                    reached[i] = True
+    return all(reached)
+# --8<-- [end:lc1899]
+
+
+def _triplets_brute(triplets, target):
+    for r in range(1, len(triplets) + 1):
+        for chosen in itertools.combinations(triplets, r):
+            if [max(t[i] for t in chosen) for i in range(3)] == target:
+                return True
+    return False
+
+
+lc(1899, brute=_triplets_brute,
+   gen=lambda rng: {"triplets": [[rng.randint(1, 4) for _ in range(3)] for _ in range(rng.randint(1, 6))],
+                    "target": [rng.randint(1, 4) for _ in range(3)]})(merge_triplets)

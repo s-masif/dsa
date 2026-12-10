@@ -181,4 +181,16 @@ accident is easy here: `sorted` copies the outer list, but the inner interval li
     The other list's next interval starts after its current interval ends, which is after this one ends, so the
     interval that ends first can't meet anything else.
 
+## Follow-ups interviewers ask
+
+??? question "Insert Interval if the input list were very long and you inserted many times?"
+    Keep the intervals in a balanced sorted structure (a sorted list or tree) so that finding the overlapping ones is O(log n) plus the number merged,
+    instead of rebuilding the list each time.
+
+??? question "How many meeting rooms are needed, without a heap?"
+    Sort all starts and all ends separately and sweep with two pointers: a start before the next end needs a new room, otherwise a room frees up. The
+    largest count is the answer.
+
+??? question "Do intervals that touch (one ends at 5, the next starts at 5) overlap?"
+    It depends on the problem, so ask. Merge Intervals treats them as overlapping; meeting rooms usually don't. The answer changes a < into a ≤.
 <div class="done-box" data-lesson="13.2"></div>

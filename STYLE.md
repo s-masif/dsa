@@ -36,11 +36,13 @@ paragraphs that follow on from each other. It should never read like a form, a s
 7. **Worked problems**: two or three LeetCode problems from this lesson's list, each solved in full: what it asks in
    our own words, the first idea and where it breaks, the idea that works, the code, its cost, and the edge cases.
 8. **Mistakes people make**, **Practice** (generated list) and **Check yourself** (questions with hidden answers).
+9. **Follow-ups interviewers ask**: two or three likely next questions, with short answers hidden until opened.
 
 ## Rules that never bend
 
 - Every line of code shown comes from `src/` through `--8<--` and is tested. Worked LeetCode solutions live in
   `src/dsa/worked/` and are checked against the problem's own examples and, where possible, a brute force.
-- Problem numbers come only from `data/problems.yaml`, which is verified against two independent sources.
+- Problem numbers come only from `data/problems.yaml`, which is verified against two independent sources. In prose, link a
+  problem as `[Title (number)](../lesson-page.md)`; `tests/test_problem_refs.py` checks every such link.
 - Before writing a solution, read an established one (`python tools/ref_solution.py <id>`), then write our own and
   note the check in SOURCES.md. Never copy.

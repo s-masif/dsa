@@ -143,4 +143,15 @@ minimum behind.
     Pop from the back while the back's value is greater than or equal to the new value, so the values increase from
     front to back and the front is the minimum.
 
+## Follow-ups interviewers ask
+
+??? question "Why does the deque store indices, not values?"
+    To know when the front has left the window. With values alone, you couldn't tell whether the maximum is still inside.
+
+??? question "How would you get both the window maximum and minimum?"
+    Keep two deques, one decreasing for the maximum and one increasing for the minimum. That's what the absolute-difference problem in this lesson does.
+
+??? question "Can a heap replace the deque?"
+    Yes, with lazy deletion: push (value, index) pairs and pop the top while its index is outside the window. That's O(n log n) instead of O(n), and it's
+    a fine first answer.
 <div class="done-box" data-lesson="10.4"></div>

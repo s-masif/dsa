@@ -138,4 +138,16 @@ limit for n around 1,000 or more; the table form of the next lesson avoids that.
 ??? question "What should a state contain?"
     Exactly what you need to know about the past to decide the rest optimally, and nothing more.
 
+## Follow-ups interviewers ask
+
+??? question "How do you choose the state for a DP?"
+    Ask what you need to know to finish the problem from this point on, and nothing more. If two situations with the same state can need different
+    answers, the state is missing something.
+
+??? question "Memoization or a table?"
+    Memoization is quicker to write and computes only the states you need. A table avoids recursion limits and makes it possible to keep only the last row
+    or two, saving memory.
+
+??? question "What's the cost of a memoized solution?"
+    Number of states times the work per state (not counting the recursive calls themselves). For House Robber, n states with O(1) work each: O(n).
 <div class="done-box" data-lesson="27.1"></div>

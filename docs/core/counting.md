@@ -199,4 +199,16 @@ sorting to find "the most frequent" when a single `max` would do costs O(n log n
     When at most one letter has an odd count. In a palindrome every letter is paired with its mirror, except possibly
     one in the middle.
 
+## Follow-ups interviewers ask
+
+??? question "Top K Frequent Elements in better than O(n log n)?"
+    Bucket the values by count: a list where index c holds the values seen c times. Counts are at most n, so filling and reading the buckets from the top
+    is O(n).
+
+??? question "Group Anagrams with very long words: is sorting each word the best key?"
+    Sorting costs O(L log L) per word. A tuple of 26 letter counts is O(L) to build and works as a key, so for long words it's faster.
+
+??? question "What if the input is a stream and you can't keep every item?"
+    Exact counts need memory for every distinct item. If that's too much, interviewers usually want you to mention approximate counting, such as keeping
+    only k candidates (the Misra–Gries idea) or a count-min sketch, without implementing them.
 <div class="done-box" data-lesson="5.2"></div>

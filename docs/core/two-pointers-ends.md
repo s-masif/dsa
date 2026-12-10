@@ -249,4 +249,17 @@ loses triples like `[-1, -1, 2]`.
     Somewhere at or to the right of `right` there is a bar at least as tall as `left_max`, so the lower of the two
     walls for position `left` is `left_max` itself.
 
+## Follow-ups interviewers ask
+
+??? question "How do you avoid duplicate triples in 3Sum without a set?"
+    Sort first. Skip a fixed value if it equals the previous one, and after recording a triple, move both pointers past any equal values. Then each
+    distinct triple is found exactly once.
+
+??? question "Why is moving the shorter line correct in Container With Most Water?"
+    The area with the shorter line is limited by its height, and moving the taller line inward can only shrink the width while the height stays capped. So
+    no pair using the shorter line can beat the current one, and it's safe to discard it.
+
+??? question "Can Trapping Rain Water be done in O(1) extra memory?"
+    Yes, with two pointers: keep the highest bar seen from the left and from the right, and always move the side with the lower maximum, because its water
+    level is already decided.
 <div class="done-box" data-lesson="6.1"></div>

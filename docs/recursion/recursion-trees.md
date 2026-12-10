@@ -163,4 +163,15 @@ tree.
 ??? question "Why doesn't a cache speed up merge sort?"
     Each call works on a different part of the list, so no subproblem is ever asked for twice.
 
+## Follow-ups interviewers ask
+
+??? question "How do you find the cost of a recursion from its tree?"
+    Add the work done at each level of the tree. If every level does about the same work, multiply by the number of levels; if levels shrink or grow
+    geometrically, the biggest level dominates.
+
+??? question "Why is plain recursive Fibonacci exponential?"
+    Each call makes two more, and the same values are recomputed again and again, so the tree has about φⁿ nodes. Memoizing (lesson 27.1) makes it O(n).
+
+??? question "How much memory does a recursion use?"
+    Its maximum depth times the memory of one call, not the total number of calls, because only one path of the tree is on the stack at a time.
 <div class="done-box" data-lesson="14.2"></div>

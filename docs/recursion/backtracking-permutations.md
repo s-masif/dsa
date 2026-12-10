@@ -175,4 +175,14 @@ each choice as it's made.
 ??? question "In Palindrome Partitioning, what is the choice made at each level of the tree?"
     Where the next piece ends. Each palindromic choice of end position leads to a different branch.
 
+## Follow-ups interviewers ask
+
+??? question "How do you generate permutations without the 'used' list?"
+    Swap each candidate into position i, recurse on i + 1, then swap it back. The items before i are the ones fixed so far.
+
+??? question "How would you speed up N-Queens?"
+    Keep sets (or bitmasks) of used columns and both diagonals (row − col and row + col), so checking a square is O(1).
+
+??? question "Word Search on a big board with many words?"
+    Build a trie of the words and run one search from every cell, following the trie (Word Search II, lesson 20.1), instead of one search per word.
 <div class="done-box" data-lesson="16.2"></div>

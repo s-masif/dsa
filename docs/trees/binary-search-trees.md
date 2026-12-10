@@ -153,4 +153,14 @@ deleting the successor from the whole tree instead of from the right subtree can
     It's the leftmost node of the right subtree, so if it had a left child, that child would be further left and would be the successor
     instead.
 
+## Follow-ups interviewers ask
+
+??? question "Kth Smallest in a BST if the tree changes often and you ask often?"
+    Store the size of each subtree in its node. Then at each node you know how many values are on the left and can go straight down: O(height) per query.
+
+??? question "Why is checking each node against only its children not enough to validate a BST?"
+    Every value in the left subtree must be smaller than the node, not just the left child. Pass down the allowed range (low, high) instead.
+
+??? question "What happens to BST operations on sorted input?"
+    Inserting sorted values makes a chain, so every operation becomes O(n). Balanced trees (red-black, AVL) rotate to keep the height O(log n).
 <div class="done-box" data-lesson="18.1"></div>

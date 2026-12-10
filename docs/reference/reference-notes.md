@@ -2,7 +2,7 @@
 
 *Reference · read when needed*
 
-These topics appear rarely in typical coding interviews. Each note says what the idea is, when it's used, and where to
+These topics appear rarely in typical coding interviews. Three of them (digit DP, binary lifting, meet in the middle) now have full lessons. Each note says what the idea is, when it's used, and where to
 read more. There's no code here; learn them only after the Core and Extended lessons.
 
 ## Suffix arrays and suffix automata
@@ -29,7 +29,8 @@ special case, and the max-flow equals the minimum cut. Further reading: CLRS cha
 ## Digit DP
 
 Count numbers up to N with a digit property ("no two equal adjacent digits", "digit sum k") with states (position,
-tight bound flag, extra info). It's an application of lesson 27.1's state design to the digits of N.
+tight bound flag, extra info). It's an application of lesson 27.1's state design to the digits of N. Now a full lesson:
+[29.3](../dp/digit-dp.md).
 
 ## Manacher's algorithm
 
@@ -39,7 +40,7 @@ Finds the longest palindrome centred at every position in O(n) total, reusing in
 ## Binary lifting
 
 Precompute each node's 2ᵏ-th ancestor in a tree, so that k-th ancestor and lowest common ancestor queries take
-O(log n). Useful when there are many LCA queries on a fixed tree.
+O(log n). Useful when there are many LCA queries on a fixed tree. Now a full lesson: [33.2](../extended/binary-lifting.md).
 
 ## Offline queries
 
@@ -50,7 +51,7 @@ range are ≤ x".
 ## Meet in the middle
 
 Split a set of n ≤ 40 items into halves, enumerate the 2^(n/2) subsets of each half, sort one list, and combine with
-binary search or two pointers. Turns 2⁴⁰ into about 2 × 2²⁰.
+binary search or two pointers. Turns 2⁴⁰ into about 2 × 2²⁰. Now a full lesson: [16.3](../recursion/meet-in-the-middle.md).
 
 ## Coordinate compression
 

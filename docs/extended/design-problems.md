@@ -149,4 +149,15 @@ storing every event when only totals are needed wastes memory and time.
 ??? question "How does Insert Delete GetRandom remove a value from the middle of the list in O(1)?"
     It moves the last value into the removed value's slot, updates that value's stored position, and pops the end of the list.
 
+## Follow-ups interviewers ask
+
+??? question "Why does the LRU cache need a doubly linked list, not a singly linked one?"
+    To remove a node from the middle in O(1) you need its previous node. A doubly linked list gives that; a singly linked one would need a search.
+
+??? question "Can Python's OrderedDict replace your linked list?"
+    Yes: move_to_end on access and popitem(last=False) to evict give an LRU cache in a few lines. Interviewers often want the hand-built version, so
+    mention both.
+
+??? question "How would you make the cache safe for several threads?"
+    Protect every operation with a lock, since even a 'get' changes the recency order. Finer locking or sharding by key helps under heavy load.
 <div class="done-box" data-lesson="35.1"></div>

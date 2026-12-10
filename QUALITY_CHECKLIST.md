@@ -17,3 +17,7 @@
 - [ ] Builds with `zensical build --strict`; visuals load and step; no broken links (render check).
 - [ ] Code lines short enough to read on a phone.
 - [ ] Reads in the plain, friendly voice described in `STYLE.md`.
+- [ ] Ends with 'Follow-ups interviewers ask', answers hidden until opened.
+- [ ] Problem references in prose use `[Title (number)](lesson page)` and pass `tests/test_problem_refs.py`.
+- [ ] New worked problems: `python tools/leetcode_signatures.py`, then `python tools/make_judge_ready.py`, and
+      `tests/test_judge_ready.py` passes.

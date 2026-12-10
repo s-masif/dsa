@@ -200,4 +200,15 @@ Interleaving String, accepts wrong inputs. And grid DPs only work when moves go 
 ??? question "How many centres does a string of length n have for the expand-around-centre method?"
     2n − 1: one on each of the n letters and one in each of the n − 1 gaps.
 
+## Follow-ups interviewers ask
+
+??? question "Can Edit Distance use less memory than the full table?"
+    Yes: each row needs only the row above, so keep two rows (or one row plus a saved diagonal value). O(min(m, n)) memory.
+
+??? question "How do you print the longest common subsequence itself?"
+    Fill the full table, then walk back from the bottom-right corner: when the characters match, take it and go diagonally; otherwise move toward the
+    larger neighbour.
+
+??? question "Longest Palindromic Substring: DP or expand around centres?"
+    Both are O(n²) time, but expanding from each of the 2n − 1 centres needs only O(1) memory, so it's usually the better interview answer.
 <div class="done-box" data-lesson="28.1"></div>

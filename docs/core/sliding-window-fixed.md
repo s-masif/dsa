@@ -204,4 +204,15 @@ it out, but read them, and in an interview, ask.
     `wrong` counts letters whose entry isn't 0. Going from 2 to 1, or from −1 to −2, leaves a wrong letter still
     wrong, so the count doesn't change.
 
+## Follow-ups interviewers ask
+
+??? question "How would you handle a window over a stream that never ends?"
+    Keep the window's items in a deque and its running summary (a sum or a Counter). Each new item is added and the oldest removed, so each step is O(1)
+    whatever the stream's length.
+
+??? question "Permutation in String with a large alphabet?"
+    Compare Counters, but track how many characters currently have matching counts instead of comparing whole Counters each step. Then each slide is O(1).
+
+??? question "What if the question is the maximum of each window, not the sum?"
+    A sum can be updated by subtraction, a maximum can't. Use a monotonic deque (lesson 10.4) to get O(n) overall.
 <div class="done-box" data-lesson="7.1"></div>

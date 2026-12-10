@@ -185,6 +185,51 @@ that an ordinary unlink, because `trail` stays at the dummy. If the list has one
 list, `dummy.next` is `None`, and that's what we return. The time is O(L) with O(1) extra memory. The tests compare the
 function with deleting from a Python list, over every valid n for random lists.
 
+### LeetCode 202 · Happy Number (Easy)
+
+Replace a number by the sum of the squares of its digits, and repeat. If you reach 1, the number is happy; otherwise the sequence goes round a cycle forever. Is n happy?
+
+There's no linked list in sight, but there is one in disguise: each number points to exactly one "next" number. Either the chain reaches 1 (which points to itself)
+or it enters a cycle, which is exactly the situation fast and slow pointers handle. A set of seen numbers works too and is just as good an answer; the pointer
+version uses O(1) memory.
+
+```python
+--8<-- "dsa/worked/l11_2.py:lc202"
+```
+
+Why can't the sequence grow forever? A number with d digits has a digit-square sum of at most 81d, which is smaller than the number itself once it has four or more
+digits, so the values soon fall below 1,000 and stay there. The tests compare it with the set version for random n up to a million.
+
+### LeetCode 138 · Copy List with Random Pointer (Medium)
+
+Each node has a `next` pointer and a `random` pointer that can point to any node in the list or to `None`. Return a deep copy: new nodes, with the same shape of
+pointers among the copies.
+
+The straightforward answer uses a dictionary from each old node to its copy: one pass to make the copies, a second to set `next` and `random` through the dictionary.
+That's O(n) memory and perfectly fine. The answer below avoids the dictionary by interleaving: put each copy right after its original, A → A′ → B → B′. Then the copy of
+`node.random` is simply `node.random.next`, and a last pass separates the two lists, restoring the original.
+
+```python
+--8<-- "dsa/worked/l11_2.py:lc138"
+```
+
+O(n) time and O(1) extra memory beyond the copies. LeetCode writes the lists as [value, random index] pairs; the tests build lists from those pairs, run the copy, and check
+that the copy has the same shape, that every copied node is new, and that the original list is unchanged afterwards. They replay the statement's examples and random lists.
+
+### LeetCode 25 · Reverse Nodes in k-Group (Hard)
+
+Reverse the list k nodes at a time. If fewer than k nodes are left at the end, leave them as they are. Change the links, not the values.
+
+This is the reversal from the start of the lesson, applied to one group at a time, with careful reconnection. Keep `before`, the node just before the next group
+(a dummy at first). Check that k nodes exist; if not, stop. Reverse the group so that its first node points to whatever came after the group; then the old last node
+is the group's new front, `before.next` should point to it, and the old first node (now the group's tail) becomes the next `before`.
+
+```python
+--8<-- "dsa/worked/l11_2.py:lc25"
+```
+
+Each node is visited twice (once to check the group exists, once to reverse it): O(n) time and O(1) memory. The tests compare it with reversing slices of a Python list.
+
 ## Mistakes people make
 
 Writing `while fast.next and fast:` crashes when `fast` is `None`; check `fast` first. Forgetting to save `current.next`
@@ -208,4 +253,16 @@ node your loop returns for even lengths breaks the problems that split a list in
 ??? question "In Reorder List, why must the first half be cut off before weaving?"
     Otherwise the last node of the first half still points into the second half, and the weave creates a loop.
 
+## Follow-ups interviewers ask
+
+??? question "Can you reverse a linked list recursively? What does it cost?"
+    Yes: reverse the rest, then make the next node point back to this one. It's O(n) time but also O(n) stack depth, so a long list can hit Python's
+    recursion limit; the loop version uses O(1) memory.
+
+??? question "Prove that fast and slow pointers meet if there's a cycle."
+    Once both are in the cycle, the gap between them shrinks by one each step (fast gains one node per step), so it reaches zero within one lap.
+
+??? question "Palindrome Linked List without changing the list?"
+    The O(1)-memory method reverses the second half, so restore it afterwards by reversing it again. Without changing it at all, you need O(n) memory,
+    such as copying the values into a list.
 <div class="done-box" data-lesson="11.2"></div>

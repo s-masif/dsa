@@ -161,4 +161,17 @@ inclusive (`t − 3000` itself counts) gives answers that are off by one at the 
     O(1). Each item is pushed to the inbox once, moved to the outbox once and popped once, so n operations do O(n) work
     in total.
 
+## Follow-ups interviewers ask
+
+??? question "Why is your queue built from two stacks amortized O(1)?"
+    Each item is pushed onto the input stack once, moved to the output stack once, and popped once. That's a constant amount of work per item over its
+    lifetime.
+
+??? question "What if you need a fixed-size queue that overwrites the oldest item?"
+    A circular buffer: a list of size k and a head index, with positions taken modulo k. Every operation is O(1) and no memory is allocated after the
+    start.
+
+??? question "How would you make a queue safe to use from several threads?"
+    Use queue.Queue in Python, which handles the locking. In an interview it's enough to say that pushes and pops must be protected by a lock or use a
+    lock-free structure.
 <div class="done-box" data-lesson="10.2"></div>

@@ -173,4 +173,14 @@ every call costs O(n) per level, which keeps the total at O(n log n) but uses mo
     The write position is always i + j + 1, where i and j are the last unmerged positions of the two lists. While the loop
     runs, j is at least 0, so the write position is always after position i.
 
+## Follow-ups interviewers ask
+
+??? question "Can merge sort work in O(1) extra memory?"
+    On arrays, not easily: in-place merging exists but is complicated and slow. On linked lists it does, because merging only relinks nodes.
+
+??? question "Is merge sort stable?"
+    Yes, if the merge takes from the left half when the two values are equal.
+
+??? question "How would you sort data too big for memory?"
+    External merge sort: sort chunks that fit in memory, write them out, then merge all the sorted chunks with a heap (a k-way merge, lesson 19.2).
 <div class="done-box" data-lesson="15.1"></div>

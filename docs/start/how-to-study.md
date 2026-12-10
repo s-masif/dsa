@@ -58,7 +58,9 @@ the rest during review.
 
 Forgetting is normal, and planned review is the fix. The day after a lesson, re-solve one of its worked problems from memory, without the lesson open. A week
 later, re-solve a practice or variation problem. At the end of each part, do the part review. Its problems don't say which technique to use, which is exactly
-the skill interviews test: recognising the idea when nobody names it.
+the skill interviews test: recognising the idea when nobody names it. Part IX trains that skill directly, with a
+[pattern drill](../patterns/pattern-drill.md) you can do a round of at any time, and a simple [pattern journal](../patterns/matching.md#how-to-practise-so-matching-gets-easier)
+that makes each review faster.
 
 ## A realistic pace
 

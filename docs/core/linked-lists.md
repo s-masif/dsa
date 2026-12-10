@@ -178,4 +178,15 @@ design problems, using the wrong bound for valid indexes (`<` versus `<=`) break
 ??? question "Why does Remove Duplicates from Sorted List not need a dummy node?"
     The first node of each run of equal values is kept, so the head is never removed.
 
+## Follow-ups interviewers ask
+
+??? question "When would you choose a linked list over a Python list?"
+    When you insert or remove in the middle often and already hold a reference to the spot, since that's O(1) for a linked list and O(n) for an array. For
+    most other uses, a Python list is faster because its items sit next to each other in memory.
+
+??? question "How do you delete a node when you're given only that node, not the head?"
+    Copy the next node's value into it and unlink the next node. It doesn't work for the last node, which is worth saying.
+
+??? question "Why use a dummy node?"
+    So the head isn't special. Removing or inserting at the front becomes the same code as anywhere else, and the answer is dummy.next.
 <div class="done-box" data-lesson="11.1"></div>

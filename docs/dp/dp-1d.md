@@ -153,4 +153,14 @@ instead of every possible last word, misses splits.
 ??? question "How many ways are there to decode '226'?"
     Three: 2-2-6 (BBF), 22-6 (VF) and 2-26 (BZ).
 
+## Follow-ups interviewers ask
+
+??? question "Coin Change: why not take the largest coin first?"
+    Greedy fails for some coin systems. With coins 1, 3, 4 and amount 6, greedy takes 4 + 1 + 1 (three coins) while 3 + 3 uses two.
+
+??? question "Word Break for a very large dictionary of short words?"
+    Only try word lengths that exist in the dictionary, up to the longest word, instead of every possible split point. A trie of the words also works.
+
+??? question "Decode Ways if the string is extremely long?"
+    Each step uses only the last two results, so keep two variables: O(n) time and O(1) memory.
 <div class="done-box" data-lesson="27.3"></div>

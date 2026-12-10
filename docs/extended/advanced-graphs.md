@@ -148,4 +148,16 @@ Python's recursion limit on large inputs.
 ??? question "Where must an Eulerian path in a directed graph start?"
     At the node with one more outgoing than incoming edge, if there is one; otherwise anywhere, since the path is then a cycle.
 
+## Follow-ups interviewers ask
+
+??? question "What's the difference between a bridge and an articulation point?"
+    A bridge is an edge whose removal disconnects the graph; an articulation point is a node whose removal does. Both are found with the same
+    discovery-time DFS, with slightly different conditions.
+
+??? question "When does a graph have an Euler path?"
+    For a connected undirected graph, when zero or two nodes have odd degree. For a directed graph, when at most one node has one more out-edge than
+    in-edges, at most one has one more in-edge, and all others balance.
+
+??? question "Why does Hierholzer's algorithm add nodes to the path when it backtracks?"
+    A node is only finished when all its edges are used. Adding it on the way back builds the path in reverse, correctly splicing in any detours.
 <div class="done-box" data-lesson="33.1"></div>

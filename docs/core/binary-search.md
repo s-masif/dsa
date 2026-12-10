@@ -179,4 +179,15 @@ overflow.
 ??? question "In Search a 2D Matrix with 4 columns, which cell is number 9?"
     Row 9 // 4 = 2 and column 9 % 4 = 1.
 
+## Follow-ups interviewers ask
+
+??? question "Why write mid = lo + (hi − lo) // 2?"
+    In languages with fixed-size integers, lo + hi can overflow. Python's integers don't overflow, but writing it this way shows you know the issue.
+
+??? question "Search a 2D matrix where each row and column is sorted, but rows don't continue each other."
+    Start at the top-right corner: if the value is too big, move left; if too small, move down. Each step removes a row or a column, so it's O(rows +
+    cols).
+
+??? question "How would you search a sorted list whose length you don't know?"
+    Double an upper bound (1, 2, 4, 8, ...) until it's past the target or the end, then binary search inside the last range. That's O(log n).
 <div class="done-box" data-lesson="12.1"></div>

@@ -113,4 +113,14 @@ all; check that n − 1 edges were taken.
 ??? question "Why does a cheapest network never contain a cycle?"
     Removing the most expensive edge of a cycle keeps everything connected and lowers the cost.
 
+## Follow-ups interviewers ask
+
+??? question "Prim or Kruskal for a complete graph of points?"
+    Prim without a heap, O(V²), because there are about V² edges anyway. Kruskal would have to sort all V² edges.
+
+??? question "Is the minimum spanning tree unique?"
+    It is if all edge weights are different. With equal weights there can be several, all with the same total.
+
+??? question "Is the path between two nodes in the MST the shortest path between them?"
+    No. The MST minimises the total weight of all edges together, not the distance between any particular pair.
 <div class="done-box" data-lesson="25.1"></div>
