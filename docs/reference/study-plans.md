@@ -14,7 +14,9 @@ you are short of time, do the tagged problems first in each practice list.
 Whatever plan you choose, keep two habits from the start:
 
 1. a few lines in a pattern journal after each problem (lesson [37.6](../patterns/matching.md));
-2. one round of the [pattern drill](../patterns/pattern-drill.md) each week, from week 3 onwards.
+2. one round of the [pattern drill](../patterns/pattern-drill.md) each week, from week 3 onwards;
+3. the daily revision of [Part X](../memory/how-to-remember.md) from week 1: add every problem to the [tracker](../memory/revision.md), and
+   recite two [templates](../memory/templates.md) a day as soon as you have met them in a lesson.
 
 ## The 12-week plan (about 8 to 10 hours a week)
 

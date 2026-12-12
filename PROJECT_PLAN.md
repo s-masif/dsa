@@ -22,6 +22,13 @@ lesson with a practice list now solves several of its problems in full. Worked s
 statements' examples and brute forces (`tests/test_worked.py`). Delivered as one update rather than part by part, at
 the user's request.
 
+## Decision, 12 Dec 2026: Part X, Remember it
+
+The user wants to master DSA the way a hafiz memorises the Qur'an, and asked for templates to recite and a revision
+tracker, each template checked against two or three open-source implementations, plus every useful memory technique.
+Added Part X (38.1 to 38.3). The tracker lives in the site (no account, no server), because the user moves between a
+laptop and an office PC: export and merge handle that. Templates are reused from tested lesson code, not rewritten.
+
 ## Decision, 12 Dec 2026: Simplified Technical English
 
 The user asked for the whole handbook to be rewritten with about 80% adherence to ASD-STE100: simple vocabulary, short

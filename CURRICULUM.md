@@ -178,6 +178,14 @@ Digit DP, binary lifting and meet in the middle were reference notes and now hav
 | 37.6 Matching a new problem to one you've seen | Use eight standard reductions; keep a pattern journal; drill recognition | 37.1-37.5 |
 | Pattern drill | Sixty problems, mixed, to name the pattern before solving | 37.3 |
 
+### Part X. Remember it (Core, start in week 1)
+
+| Lesson | Outcome | Needs |
+| --- | --- | --- |
+| 38.1 How to remember what you learn | Use retrieval, spacing and mixing; follow the hifz structure (sabaq, sabqi, manzil) every day | 0.1 |
+| 38.2 Templates to recite | Write 28 core and 4 advanced templates from memory, each with its cue and its trap | the lesson of each template |
+| 38.3 Your daily revision | Keep a spaced revision list in the browser, and move it between computers | 38.1 |
+
 ### Reference pages
 
 Cheat sheet, glossary, study plans (12, 8 and 4 weeks), problem index (with Blind 75 and NeetCode 150 tags), and judge-ready

@@ -250,6 +250,8 @@ def generate() -> int:
         rows.append(f"| {p['id']} | [{p['title']}]({url(p)}) | {p['difficulty']} | {p['lesson']} | {p['rung']} | {tags} |")
     (GEN / "problem-index.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
     (GEN / "pattern-drill.md").write_text(pattern_drill(problems, lesson_pages()) + "\n", encoding="utf-8")
+    from memory_pages import generate as generate_memory_pages  # Part X: templates and revision tracker
+    generate_memory_pages()
     print(f"generated practice lists for {len(by_lesson)} lessons")
     return 0
 

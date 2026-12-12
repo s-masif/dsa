@@ -13,6 +13,19 @@ All explanations are original. No text or code is copied from the sources below;
 | Joshua Bloch, "Extra, Extra - Read All About It: Nearly All Binary Searches and Mergesorts are Broken", Google Research blog, 2 June 2006 (https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/), checked 12 Dec 2026 | Historical claims in lesson 12.1: the overflow bug in Java's binary search went unnoticed for about nine years; Bentley's account that most programmers he asked wrote a broken binary search | Facts only, paraphrased |
 | leetcode.com problem pages for 981 and 1235 (via web search, 7 Dec 2026) | Input limits quoted in lesson 36.4 (at most 2 x 10^5 calls; up to 5 x 10^4 jobs with times up to 10^9) | Constraints only |
 
+## Part X: memory research and template cross-checks
+
+| Source | Used for |
+| --- | --- |
+| Dunlosky et al. (2013), *Psychological Science in the Public Interest* 14(1); summaries at kent.edu and pubmed.gov/26173288 | Lesson 38.1: practice testing and distributed practice rated highest; rereading and highlighting weak |
+| Roediger and Karpicke (2006), *Psychological Science* 17(3), 249-255 (pubmed.ncbi.nlm.nih.gov/16507066) | Lesson 38.1: restudy better after 5 minutes, testing better after 2 days and 1 week |
+| Roediger and Karpicke (2006), *Perspectives on Psychological Science* 1(3) | Lesson 38.1: evidence on growing versus equal gaps is mixed |
+| Cepeda et al. (2006), *Psychological Bulletin* 132(3), 354-380 (pubmed.ncbi.nlm.nih.gov/16719566) | Lesson 38.1: spacing meta-analysis (317 experiments) |
+| Rohrer and Taylor (2007), *Instructional Science*; Rohrer, Dedrick and Burgess (2014), *Psychonomic Bulletin & Review* 21(5) | Lesson 38.1: interleaved practice (72% against 38% in the 2014 study) |
+| Chase and Simon (1973), *Cognitive Psychology* 4(1) | Lesson 38.1: chunking in chess experts (cited from general knowledge, not re-checked online) |
+| Hifz teaching articles (Medium "How to memorise the Qur'an"; Quran Sheikh Institute revision schedule; My Tijarah daily routine) | Lesson 38.1: sabaq, sabqi and manzil, and revising before new material |
+| doocs/leetcode, TheAlgorithms/Python, NetworkX 3.7 source, CPython 3.13 `bisect.py` and `heapq.py` | Lesson 38.2: at least two published implementations read (not run) per template; listed per template in `data/templates.yaml` |
+
 ## Independent references used only for testing
 
 No code from these is used in the lessons; they are what our code is compared against.

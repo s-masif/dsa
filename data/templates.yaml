@@ -1,0 +1,330 @@
+# Templates to recite (lesson 38.2) and the revision tracker (lesson 38.3).
+# Each entry points at tested code in src/ (file:section), the lesson that teaches it, and one LeetCode problem
+# (from data/problems.yaml) to practise it on.
+# cue  = a short memory hook, written from our own code.
+# trap = the one mistake that breaks this template most often.
+# read = published implementations that were read (not run) and agree with ours; tests/test_templates.py also
+#        compares each template's behaviour with an independent reference (Python's standard library, NetworkX,
+#        or a brute force).
+# tier = core (recite in rotation) or advanced (recite after the core set is solid).
+
+- id: binary-search
+  name: Binary search for an exact value
+  snippet: dsa/u12_binary_search.py:search
+  page: core/binary-search.md
+  lesson: "12.1"
+  problem: 704
+  tier: core
+  cue: "Closed range [lo, hi]. while lo <= hi. Found: return. Too small: lo = mid + 1. Too big: hi = mid - 1."
+  trap: "Writing while lo < hi with these updates misses the last candidate."
+  read: ["doocs/leetcode 704 (lower-bound style)", "TheAlgorithms searches/binary_search.py (returns the leftmost copy; ours returns any copy)"]
+- id: lower-bound
+  name: Lower bound (first position >= target)
+  snippet: dsa/u12_binary_search.py:lower-bound
+  page: core/bounds.md
+  lesson: "12.2"
+  problem: 35
+  tier: core
+  cue: "Half-open [lo, hi). while lo < hi. Too small: lo = mid + 1. Otherwise: hi = mid. Return lo."
+  trap: "Writing lo = mid makes the loop run forever when hi = lo + 1."
+  read: ["CPython Lib/bisect.py bisect_left (same lines)", "doocs/leetcode 35 (same lines)"]
+- id: first-true
+  name: Binary search on the answer
+  snippet: dsa/u12_binary_search.py:first-true
+  page: core/binary-search-answer.md
+  lesson: "12.3"
+  problem: 875
+  tier: core
+  cue: "Lower bound over numbers. hi + 1 means none. ok(mid): hi = mid, else lo = mid + 1."
+  trap: "A check that is not monotonic gives wrong answers without any warning."
+  read: ["doocs/leetcode 875 (bisect_left with a key)", "doocs/leetcode 278 (same loop)"]
+- id: two-pointers
+  name: Two pointers from both ends
+  snippet: dsa/u06_two_pointers.py:pair-sum
+  page: core/two-pointers-ends.md
+  lesson: "6.1"
+  problem: 167
+  tier: core
+  cue: "Ends walk inwards. Sum too small: left += 1. Too big: right -= 1."
+  trap: "It needs sorted input; on unsorted input it skips pairs."
+  read: ["doocs/leetcode 167, solution 2 (same loop)", "doocs/leetcode 15 (same inner loop inside 3Sum)"]
+- id: sliding-window
+  name: Variable sliding window (grow, then shrink)
+  snippet: dsa/u07_sliding_window.py:longest-unique-shrink
+  page: core/sliding-window-variable.md
+  lesson: "7.2"
+  problem: 3
+  tier: core
+  cue: "Grow right every step. While the window is broken, shrink from the left. Then record."
+  trap: "Recording before the window is valid again."
+  read: ["doocs/leetcode 3 (same grow-then-shrink loop, with a Counter)", "doocs/leetcode 209, solution 2 (same loop for a sum)"]
+- id: prefix-hash
+  name: Prefix sums with a hash map
+  snippet: dsa/u08_prefix.py:subarray-sum-k
+  page: core/prefix-sums-hash-map.md
+  lesson: "8.2"
+  problem: 560
+  tier: core
+  cue: "seen = {0: 1}. Add x to total. Count seen[total - k]. Then store total."
+  trap: "Storing total before counting lets a subarray of length 0 count when k = 0."
+  read: ["doocs/leetcode 560 (same lines)", "doocs/leetcode 525 (first-position map; same idea)"]
+- id: monotonic-stack
+  name: Monotonic stack (next greater value)
+  snippet: dsa/u10_stacks.py:next-greater
+  page: core/monotonic-stack.md
+  lesson: "10.3"
+  problem: 739
+  tier: core
+  cue: "Stack of waiting indices, values going down. A bigger value answers everyone smaller on top."
+  trap: "Storing values instead of indices, so you cannot write the answer back."
+  read: ["TheAlgorithms data_structures/stacks/next_greater_element.py (walks right to left; same answers)", "doocs/leetcode 739 (walks right to left)"]
+- id: monotonic-deque
+  name: Monotonic deque (sliding window maximum)
+  snippet: dsa/u10_stacks.py:window-max
+  page: core/monotonic-deque.md
+  lesson: "10.4"
+  problem: 239
+  tier: core
+  cue: "Deque of indices, values going down. Pop back while <= x. Pop front if it left the window. Record from i = k - 1."
+  trap: "Checking the front against i - k + 1 instead of i - k."
+  read: ["doocs/leetcode 239, solution 2 (same deque)", "TheAlgorithms other/sliding_window_maximum.py (pops on < instead of <=; same answers)"]
+- id: reverse-list
+  name: Reverse a linked list
+  snippet: dsa/u11_linked_lists.py:reverse
+  page: core/linked-lists.md
+  lesson: "11.1"
+  problem: 206
+  tier: core
+  cue: "Four beats: save next, point back, move prev, move current. Return prev."
+  trap: "Overwriting current.next before saving it."
+  read: ["TheAlgorithms data_structures/linked_list/singly_linked_list.py reverse (same four lines)", "doocs/leetcode 206 (head insertion; same result)"]
+- id: fast-slow
+  name: Fast and slow pointers (cycle check)
+  snippet: dsa/u11_linked_lists.py:has-cycle
+  page: core/linked-list-techniques.md
+  lesson: "11.2"
+  problem: 141
+  tier: core
+  cue: "Slow moves 1, fast moves 2. while fast and fast.next. They meet: cycle."
+  trap: "Testing only fast, so fast.next.next crashes at the end."
+  read: ["doocs/leetcode 141, solution 2 (same loop)", "doocs/leetcode 142 (same loop, then finds the cycle start)"]
+- id: merge-intervals
+  name: Merge intervals
+  snippet: dsa/u13_intervals.py:merge
+  page: core/intervals.md
+  lesson: "13.2"
+  problem: 56
+  tier: core
+  cue: "Sort by start. Overlaps the last merged: extend with max. Otherwise: append."
+  trap: "Setting the end without max shrinks an interval that contains the next one."
+  read: ["doocs/leetcode 56 (same rule)", "doocs/leetcode 57 (same merge helper)"]
+- id: subsets
+  name: Backtracking, include or exclude (subsets)
+  snippet: dsa/u16_backtracking.py:subsets
+  page: recursion/backtracking-subsets.md
+  lesson: "16.1"
+  problem: 78
+  tier: core
+  cue: "At the end: save a copy. Skip, take, recurse, pop."
+  trap: "Saving path instead of path[:], so every answer is the same empty list."
+  read: ["doocs/leetcode 78 (same two-branch recursion)", "TheAlgorithms backtracking/all_subsequences.py (same two branches)"]
+- id: combinations
+  name: Backtracking, choose the next item (combinations)
+  snippet: dsa/u16_backtracking.py:combinations
+  page: recursion/backtracking-subsets.md
+  lesson: "16.1"
+  problem: 77
+  tier: core
+  cue: "Loop x from start, leaving room for the rest. Push, recurse with x + 1, pop."
+  trap: "Starting the loop at 0 instead of start, which gives [1, 2] and [2, 1]."
+  read: ["TheAlgorithms backtracking/all_combinations.py (same loop limit, n - need + 2)", "doocs/leetcode 77 (include/exclude form)"]
+- id: permutations
+  name: Backtracking with used flags (permutations)
+  snippet: dsa/u16_backtracking.py:permutations
+  page: recursion/backtracking-permutations.md
+  lesson: "16.2"
+  problem: 46
+  tier: core
+  cue: "For each unused item: mark, push, recurse, pop, unmark."
+  trap: "Forgetting to clear the used flag after the recursive call."
+  read: ["doocs/leetcode 46 (same used flags)", "TheAlgorithms backtracking/all_permutations.py (same used flags)"]
+- id: tree-dfs
+  name: Tree DFS that returns one value and records another
+  snippet: dsa/u17_trees.py:diameter
+  page: trees/tree-recursion.md
+  lesson: "17.3"
+  problem: 543
+  tier: core
+  cue: "Return what the parent can extend (one side). Record what bends here (both sides)."
+  trap: "Returning left + right, which the parent cannot extend."
+  read: ["doocs/leetcode 543 (same shape)", "doocs/leetcode 124 (same shape with values and max(0, ...))", "TheAlgorithms data_structures/binary_tree/diameter_of_binary_tree.py DIFFERS: counts nodes and only measures the path through the root"]
+- id: tree-bfs
+  name: Tree BFS, level by level
+  snippet: dsa/u17_trees.py:bfs
+  page: trees/breadth-first.md
+  lesson: "17.2"
+  problem: 102
+  tier: core
+  cue: "for _ in range(len(queue)) is exactly one level."
+  trap: "Calculating the queue length again inside the loop, which mixes levels."
+  read: ["doocs/leetcode 102 (same loop)", "TheAlgorithms data_structures/binary_tree/binary_tree_traversals.py level_order (one flat list; ours groups by level)"]
+- id: heap-top-k
+  name: Heap of size k (k largest)
+  snippet: dsa/u19_heaps.py:top-k
+  page: trees/heap-patterns.md
+  lesson: "19.2"
+  problem: 215
+  tier: core
+  cue: "Min-heap of size k. Push; if it holds more than k, pop the smallest."
+  trap: "Using a max-heap of everything: O(n log n) time and O(n) memory."
+  read: ["CPython Lib/heapq.py nlargest (keeps a min-heap of size k)", "doocs/leetcode 215, solution 2 (calls nlargest)"]
+- id: trie
+  name: Trie
+  snippet: dsa/u19_heaps.py:trie
+  page: trees/tries.md
+  lesson: "20.1"
+  problem: 208
+  tier: core
+  cue: "Dict of dicts. '$' marks a word end. search checks '$'; starts_with does not."
+  trap: "Treating 'the path exists' as 'the word exists'. (Also note: starts_with('') is True even for an empty trie; LeetCode never asks it.)"
+  read: ["doocs/leetcode 208 (26-slot arrays instead of dicts)", "TheAlgorithms data_structures/trie/trie.py (dict children and an is_leaf flag)"]
+- id: graph-bfs
+  name: Graph BFS (fewest edges)
+  snippet: dsa/u21_graphs.py:bfs
+  page: graphs/bfs-dfs.md
+  lesson: "21.2"
+  problem: 1971
+  tier: core
+  cue: "dist = -1 means unseen. Set dist when you push, not when you pop."
+  trap: "Marking when popping, so a node is queued many times."
+  read: ["NetworkX _single_shortest_path_length (marks a node when it is first seen, as ours does)", "doocs/leetcode 1971 (DFS; same reachability)"]
+- id: grid-dfs
+  name: Grid search (count islands)
+  snippet: dsa/u21_graphs.py:islands
+  page: graphs/bfs-dfs.md
+  lesson: "21.2"
+  problem: 200
+  tier: core
+  cue: "For each unseen land cell: count it, mark it, walk four neighbours with a stack."
+  trap: "Forgetting the bounds check before reading grid[ni][nj]."
+  read: ["doocs/leetcode 200 (recursive DFS; same count)", "TheAlgorithms matrix/count_islands_in_matrix.py (same outer loop; it also joins diagonal neighbours)"]
+- id: topo-sort
+  name: Topological sort (Kahn)
+  snippet: dsa/u21_graphs.py:kahn
+  page: graphs/topological-sort.md
+  lesson: "22.1"
+  problem: 210
+  tier: core
+  cue: "Count in-degrees. Queue the zeros. Pop, append, decrement, queue new zeros. Short order: cycle."
+  trap: "Reversing the edge direction, which gives an order that is exactly backwards."
+  read: ["doocs/leetcode 210 (same algorithm)", "NetworkX topological_generations (same in-degree counting)", "TheAlgorithms graphs/kahns_algorithm_topo.py (same algorithm)"]
+- id: union-find
+  name: Union-Find
+  snippet: dsa/u21_graphs.py:dsu
+  page: graphs/union-find.md
+  lesson: "23.1"
+  problem: 684
+  tier: core
+  cue: "find: walk to the root, then point the path at it. union: two roots, small under big, False if equal."
+  trap: "Linking a to b instead of root to root."
+  read: ["NetworkX utils/union_find.py UnionFind (union by weight, path compression)", "doocs/leetcode 684 (path compression only)", "TheAlgorithms data_structures/disjoint_set/disjoint_set.py (union by rank)"]
+- id: dijkstra
+  name: Dijkstra with a heap
+  snippet: dsa/u21_graphs.py:dijkstra
+  page: graphs/dijkstra.md
+  lesson: "24.1"
+  problem: 743
+  tier: core
+  cue: "Heap of (dist, node). Popped entry larger than dist[u]: skip. Relax if d + w < dist[v]."
+  trap: "Using it with negative weights, which gives wrong answers without an error."
+  read: ["NetworkX _dijkstra_multisource (skips settled nodes the same way)", "TheAlgorithms graphs/dijkstra.py (same skip with a visited set)", "doocs/leetcode 743 (O(n^2) version without a heap)"]
+- id: memo
+  name: Memoized recursion
+  snippet: dsa/u26_greedy_dp.py:rob-memo
+  page: dp/memoization.md
+  lesson: "27.1"
+  problem: 198
+  tier: core
+  cue: "State = index. Choice = skip or take. Cache it."
+  trap: "Caching a function that reads something outside its arguments."
+  read: ["doocs/leetcode 198 (same recurrence with @cache)", "doocs/leetcode 213 (same recurrence as a loop)"]
+- id: dp-1d
+  name: One-dimensional table (fewest coins)
+  snippet: dsa/u26_greedy_dp.py:coin-change
+  page: dp/dp-1d.md
+  lesson: "27.3"
+  problem: 322
+  tier: core
+  cue: "need[0] = 0, the rest infinity. For each amount, try each last coin."
+  trap: "Returning infinity instead of -1 for amounts that cannot be made."
+  read: ["doocs/leetcode 322 (2D table; same values)", "doocs/leetcode 279 (same recurrence with squares as coins)"]
+- id: dp-2d
+  name: Two-dimensional table (longest common subsequence)
+  snippet: dsa/u26_greedy_dp.py:lcs
+  page: dp/dp-2d.md
+  lesson: "28.1"
+  problem: 1143
+  tier: core
+  cue: "Extra row and column of zeros. Match: diagonal + 1. Otherwise: max(up, left)."
+  trap: "Forgetting the extra row and column, which forces special cases."
+  read: ["doocs/leetcode 1143 (same lines)", "TheAlgorithms dynamic_programming/longest_common_subsequence.py (same table)"]
+- id: knapsack
+  name: 0/1 knapsack in one row
+  snippet: dsa/u26_greedy_dp.py:knapsack-1d
+  page: dp/knapsack.md
+  lesson: "28.2"
+  problem: 416
+  tier: core
+  cue: "One row. Capacities downwards for 0/1. Upwards means unlimited use."
+  trap: "Looping upwards in a 0/1 knapsack, so items are used again."
+  read: ["doocs/leetcode 416 (2D table of the same choice)", "TheAlgorithms knapsack/knapsack.py (memoized recursion of the same choice)"]
+- id: lis
+  name: Longest increasing subsequence (tails)
+  snippet: dsa/u26_greedy_dp.py:lis-fast
+  page: dp/lis.md
+  lesson: "28.3"
+  problem: 300
+  tier: core
+  cue: "tails. bisect_left. Append or replace. Answer = len(tails)."
+  trap: "Using bisect_right, which allows equal values."
+  read: ["TheAlgorithms dynamic_programming/longest_increasing_subsequence_o_nlogn.py (same tails idea)", "doocs/leetcode 300 (the O(n^2) version)"]
+- id: kmp
+  name: KMP prefix function
+  snippet: dsa/u30_extended.py:kmp
+  page: extended/string-matching.md
+  lesson: "31.1"
+  problem: 28
+  tier: advanced
+  cue: "While mismatch: k = pi[k - 1]. If match: k += 1. Never move back in the text."
+  trap: "Resetting k to 0 instead of falling back to the border."
+  read: ["doocs/leetcode 28, solution 3 (same lines: while mismatch, j = nxt[j - 1])", "TheAlgorithms strings/knuth_morris_pratt.py get_failure_array (same fallback rule)"]
+- id: fenwick
+  name: Fenwick tree
+  snippet: dsa/u30_extended.py:fenwick
+  page: extended/range-queries.md
+  lesson: "32.1"
+  problem: 307
+  tier: advanced
+  cue: "Add: i += i & -i. Sum: i -= i & -i. Inside, positions start at 1."
+  trap: "Mixing 0-based and 1-based positions."
+  read: ["doocs/leetcode 307 (same two loops)", "TheAlgorithms data_structures/binary_tree/fenwick_tree.py (same i & -i steps)"]
+- id: lru
+  name: LRU cache (hash map + doubly linked list)
+  snippet: dsa/u30_extended.py:lru-manual
+  page: extended/design-problems.md
+  lesson: "35.1"
+  problem: 146
+  tier: advanced
+  cue: "Dict to node. Dummy head and tail. get = unlink + append. put evicts head.next."
+  trap: "Updating the list but not the dict, or the other way round."
+  read: ["doocs/leetcode 146 (same structure)", "TheAlgorithms other/lru_cache.py (same structure; evicts head.next)"]
+- id: kruskal
+  name: Kruskal's minimum spanning tree
+  snippet: dsa/u21_graphs.py:kruskal
+  page: graphs/minimum-spanning-trees.md
+  lesson: "25.1"
+  problem: 1584
+  tier: advanced
+  cue: "Sort edges by weight. Take an edge if union succeeds. Stop at n - 1 edges."
+  trap: "Forgetting to skip edges whose ends are already connected."
+  read: ["NetworkX kruskal_mst_edges (sorted edges plus UnionFind)", "doocs/leetcode 1584 (Prim; same total)"]

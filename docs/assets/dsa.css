@@ -86,3 +86,15 @@
   .md-typeset code { font-size: 8pt; }
   a { text-decoration: none !important; }
 }
+
+/* Revision tracker (lesson 38.3) */
+.rev .rev-row { margin: 0.4em 0; }
+.rev .rev-meta { color: var(--md-default-fg-color--light); font-size: 0.85em; }
+.rev .rev-buttons { display: inline-flex; gap: 0.4em; margin-left: 0.6em; flex-wrap: wrap; }
+.rev button { border: 1px solid currentColor; background: transparent; color: inherit; padding: 0.15em 0.6em;
+  border-radius: 3px; cursor: pointer; font: inherit; font-size: 0.85em; }
+.rev button:hover { background: var(--md-default-fg-color--lightest); }
+.rev input, .rev select, .rev textarea { border: 1px solid var(--md-default-fg-color--light); background: transparent;
+  color: inherit; font: inherit; padding: 0.15em 0.3em; max-width: 100%; }
+.rev .rev-warning { border-left: 3px solid currentColor; padding-left: 0.6em; }
+.rev .rev-message:empty { display: none; }

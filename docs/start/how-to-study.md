@@ -103,6 +103,9 @@ Forgetting is normal. Planned review is the fix:
 Part IX trains that skill directly. It has a [pattern drill](../patterns/pattern-drill.md), where you can do one round at any time, and a simple
 [pattern journal](../patterns/matching.md#how-to-practise-so-matching-gets-easier) that makes each review faster.
 
+Part X makes sure that you keep what you learn. Lesson [38.1](../memory/how-to-remember.md) explains the daily method, and the
+[revision tracker](../memory/revision.md) tells you what to solve again each day.
+
 ## A realistic pace
 
 At one lesson every day or two, plus practice, the core path takes a few months. Going faster rarely helps. The goal is not to see every technique.

@@ -11,6 +11,7 @@ extra_css = ["assets/dsa.css"]
 extra_javascript = [
   "assets/stepper.js",
   "assets/progress.js",
+  "assets/revision.js",
   "assets/mathjax.js",
   "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js",
 ]
@@ -133,6 +134,11 @@ nav = [
     "patterns/look-alikes.md",
     "patterns/matching.md",
     "patterns/pattern-drill.md",
+  ] },
+  { "X. Remember it" = [
+    "memory/how-to-remember.md",
+    "memory/templates.md",
+    "memory/revision.md",
   ] },
   { "Cheat sheet" = "reference/cheat-sheet.md" },
   { "Glossary" = "reference/glossary.md" },

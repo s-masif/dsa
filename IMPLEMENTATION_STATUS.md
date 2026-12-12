@@ -1,6 +1,17 @@
 # Implementation status
 
-Last updated: 12 Dec 2026. All 103 pages are written, plus a printable cheat sheet.
+Last updated: 12 Dec 2026. All 106 pages are written, plus a printable cheat sheet.
+
+Part X, Remember it (12 Dec 2026): three new pages. 38.1 explains a daily revision method based on hifz (sabaq, sabqi,
+manzil) and on memory research (retrieval practice, spacing, interleaving). 38.2 lists 32 templates to recite, generated
+from `data/templates.yaml`; each shows tested code from `src/`, a memory cue and its most common trap. For every template,
+at least two published implementations were read (not run): doocs/leetcode, TheAlgorithms/Python, NetworkX and the
+CPython standard library; the differences found are recorded in the data file (for example, TheAlgorithms' 'diameter'
+counts nodes through the root only). `tests/test_templates.py` compares each template's behaviour with an independent
+reference (bisect, heapq, itertools, OrderedDict, NetworkX or a brute force) and shows that two of the listed traps are
+real bugs. 38.3 is a revision tracker (`docs/assets/revision.js`) that stores progress only in the browser and can export
+and merge backups between computers; its scheduling rules are tested under Node (`tests/test_revision_js.py`), and the
+page was clicked through in headless Chrome (add, review, export, merge into a second profile, reject a bad backup).
 
 Simplified Technical English rewrite (12 Dec 2026): all 103 pages were rewritten by hand to follow ASD-STE100 principles
 at about 80% (short sentences, one idea at a time, active voice, terms defined at first use, no contractions in prose,
@@ -48,7 +59,7 @@ grew from about 46,000 to about 124,000 words in round 2.
    `data/problems.yaml` exactly and point at a lesson that lists that problem.
 9. **Traces** (`tests/test_traces_extra.py`): the new step-through traces must end with the tested solution's answer.
 
-Total: 1,573 tests (5 skipped by design). Numbers quoted in the lesson text that no other test covers are
+Total: 1,612 tests (5 skipped by design; the Node test skips if Node.js is not installed). Numbers quoted in the lesson text that no other test covers are
 checked in `tests/test_lesson_claims.py`. Not done: submitting solutions to LeetCode's own judge.
 
 ## Lessons

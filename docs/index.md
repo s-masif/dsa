@@ -40,11 +40,14 @@ TheAlgorithms, an open-source collection of algorithms.
 | VIII. Interview layer | Solve a problem against the clock, and explain and defend your approach |
 | VII. Extended topics | Harder material for harder rounds: bits, string matching, range queries, advanced graphs, caches, games, geometry |
 | IX. Recognising patterns | Read a problem for clues, connect it to one of a few dozen patterns, and match it to problems that you already solved |
+| X. Remember it | Keep what you learn: a daily revision method based on hifz (sabaq, sabqi, manzil), 32 templates to recite, and a tracker that tells you what to revise each day |
 
 Do Part VIII before Part VII. The interview lessons need only Parts II to VI, and Part VII is for later.
 
 You can read Part IX at any time after Part II. Read it again when you finish Part VI. Its [pattern catalogue](patterns/catalogue.md) and
 [pattern drill](patterns/pattern-drill.md) are the quickest way to practise one skill: seeing which technique a problem needs.
+
+Start Part X in your first week, not at the end. Its [revision tracker](memory/revision.md) only helps if you add each problem on the day you solve it.
 
 The lessons come in three tiers:
 
