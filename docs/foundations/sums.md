@@ -2,13 +2,17 @@
 
 *Core · about 25 minutes · builds on [2.1](counting-steps.md)*
 
-When the inner loop of a program runs a different number of times on each pass of the outer loop, the total work is a sum: 1 + 2 + 3 + …,
-or 1 + 2 + 4 + 8 + …, or something similar. Three sums cover almost every loop you'll analyse in this handbook. This lesson shows each one, why
-it's true (with a picture rather than a formula to memorise), and the kind of code that produces it.
+Sometimes an inner loop runs a different number of times on each pass of the outer loop. Then the total work is a sum: 1 + 2 + 3 + …, or
+1 + 2 + 4 + 8 + …, or something similar.
+
+Three sums cover almost every loop that you will analyse in this handbook. For each one, this lesson shows:
+
+- why it is true, with a picture instead of a formula to memorise;
+- the kind of code that produces it.
 
 ## Sum 1: 1 + 2 + … + n = n(n + 1)/2
 
-Write the sum forwards and backwards, then add the two rows column by column:
+Write the sum forwards. Under it, write the same sum backwards. Then add the two rows column by column:
 
 ```text
   1   +   2   + ... + (n-1) +   n
@@ -17,9 +21,9 @@ Write the sum forwards and backwards, then add the two rows column by column:
 (n+1) + (n+1) + ... + (n+1) + (n+1)     <- n columns
 ```
 
-The two rows together make n(n + 1), so one row is **n(n + 1)/2**. This is Θ(n²).
+Every column adds up to n + 1, and there are n columns. So the two rows together make n(n + 1), and one row is **n(n + 1)/2**. This is Θ(n²).
 
-Shifted by one, 0 + 1 + … + (n − 1) = n(n − 1)/2: the "every pair i < j" count from lesson 2.1.
+If you shift the sum by one, you get 0 + 1 + … + (n − 1) = n(n − 1)/2. This is the "every pair i < j" count from lesson 2.1.
 
 ```pycon
 >>> n = 100
@@ -29,14 +33,19 @@ Shifted by one, 0 + 1 + … + (n − 1) = n(n − 1)/2: the "every pair i < j" c
 
 ## Sum 2: 1 + 2 + 4 + … + 2ᵏ = 2^(k+1) − 1
 
-Each term is bigger than all the previous terms put together. Check small cases: 1 = 2 − 1, 1 + 2 = 4 − 1,
-1 + 2 + 4 = 8 − 1. Adding the next power 2^(k+1) to 2^(k+1) − 1 gives 2^(k+2) − 1, so the pattern continues forever
-(lesson 3.3 calls this argument *induction*).
+Each term is bigger than all the earlier terms added together. Check the small cases:
 
-Consequence: **a doubling sum is less than twice its last term.** If the last term is at most n, the whole sum is
-below 2n, which is why doubling arrays have O(1) amortized appends (lesson 2.3).
+- 1 = 2 − 1
+- 1 + 2 = 4 − 1
+- 1 + 2 + 4 = 8 − 1
 
-The same holds for halving: n + n/2 + n/4 + … < 2n.
+Why the pattern always continues: suppose the sum up to 2ᵏ is 2^(k+1) − 1. Add the next power, 2^(k+1). You get 2^(k+1) − 1 + 2^(k+1) = 2^(k+2) − 1,
+which is the same pattern one step further. So the pattern never stops. (Lesson 3.3 calls this kind of argument *induction*.)
+
+The result: **a doubling sum is less than twice its last term.** If the last term is at most n, the whole sum is less than 2n. That is why doubling arrays
+have O(1) amortized appends (lesson 2.3).
+
+The same is true for halving: n + n/2 + n/4 + … < 2n.
 
 ```pycon
 >>> k = 10
@@ -46,8 +55,10 @@ The same holds for halving: n + n/2 + n/4 + … < 2n.
 
 ## Sum 3: 1 + 1/2 + 1/3 + … + 1/n ≈ ln n
 
-This *harmonic* sum grows like the natural logarithm, so it's Θ(log n). It appears when a loop does n/1 + n/2 + n/3
-+ … + n/n work, for example visiting every multiple of every number up to n, which totals about n ln n (Θ(n log n)).
+This sum is called the *harmonic* sum. It grows like the natural logarithm, ln n, so it is Θ(log n).
+
+It appears when a loop does n/1 + n/2 + n/3 + … + n/n work. An example is a loop that visits every multiple of every number up to n. That is n × (1 + 1/2 + …
++ 1/n), so the total is about n ln n, which is Θ(n log n).
 
 ```pycon
 >>> import math
@@ -56,7 +67,7 @@ This *harmonic* sum grows like the natural logarithm, so it's Θ(log n). It appe
 (14.393, 13.816)
 ```
 
-The difference approaches a constant (about 0.577), so the growth is logarithmic.
+The difference between the two values gets closer and closer to a constant (about 0.577). So the growth is logarithmic.
 
 ## Reading a loop as a sum
 

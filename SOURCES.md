@@ -10,6 +10,7 @@ All explanations are original. No text or code is copied from the sources below;
 | LeetCode (https://leetcode.com) | Problem links | Links only |
 | Measured in CPython 3.13 with `sys.getsizeof` | List growth factor of about 1.125 (lesson 2.3) | Checked by a test |
 | leetcode.com problem page for 785 (via web search, 7 Dec 2026) | Exact title "Is Graph Bipartite?", where the reference index omits the question mark | Title only |
+| Joshua Bloch, "Extra, Extra - Read All About It: Nearly All Binary Searches and Mergesorts are Broken", Google Research blog, 2 June 2006 (https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/), checked 12 Dec 2026 | Historical claims in lesson 12.1: the overflow bug in Java's binary search went unnoticed for about nine years; Bentley's account that most programmers he asked wrote a broken binary search | Facts only, paraphrased |
 | leetcode.com problem pages for 981 and 1235 (via web search, 7 Dec 2026) | Input limits quoted in lesson 36.4 (at most 2 x 10^5 calls; up to 5 x 10^4 jobs with times up to 10^9) | Constraints only |
 
 ## Independent references used only for testing

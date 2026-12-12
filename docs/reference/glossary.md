@@ -2,8 +2,9 @@
 
 *Reference · look things up as you need them*
 
-Short, plain definitions of the terms used across the handbook, in alphabetical order. Each entry links to the lesson where the idea is
-explained properly. If a word in a lesson stops you, look here first.
+Short, plain definitions of the terms used in the handbook, in alphabetical order. Each entry links to the lesson where the idea is explained properly.
+
+If a word in a lesson stops you, look here first.
 
 **Adjacency list.** A way to store a graph: for each node, a list of its neighbours. The usual choice for interviews. [21.1](../graphs/graphs.md)
 
@@ -28,7 +29,7 @@ Python list is amortized O(1). [2.3](../foundations/cases-and-amortized.md)
 
 **BST (binary search tree).** A binary tree where every node's left subtree holds smaller values and right subtree larger ones. [18.1](../trees/binary-search-trees.md)
 
-**Call stack.** The stack of function calls that haven't finished yet. Recursion depth is limited by it. [14.1](../recursion/recursion.md)
+**Call stack.** The stack of function calls that have not finished yet. Recursion depth is limited by it. [14.1](../recursion/recursion.md)
 
 **Cycle.** A path in a graph that returns to where it started. [22.1](../graphs/topological-sort.md), [23.1](../graphs/union-find.md)
 
@@ -90,7 +91,7 @@ Python list is amortized O(1). [2.3](../foundations/cases-and-amortized.md)
 
 **Priority queue.** A collection where you can always remove the item with the highest priority next. Usually built with a heap. [19.1](../trees/heaps.md)
 
-**Pruning.** Stopping a branch of a search early because it can't lead to a valid or better answer. [16.2](../recursion/backtracking-permutations.md)
+**Pruning.** Stopping a branch of a search early because it cannot lead to a valid or better answer. [16.2](../recursion/backtracking-permutations.md)
 
 **Quickselect.** Finding the k-th smallest item by partitioning around a pivot and recursing into one side. O(n) on average. [15.3](../recursion/quicksort.md)
 

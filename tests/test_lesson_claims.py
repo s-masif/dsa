@@ -163,3 +163,39 @@ def test_fenwick_linear_build_matches_repeated_adds():
             if parent <= n:
                 fast[parent] += fast[i]
         assert fast == slow
+
+
+def test_sort_colors_bug_example():
+    """6.2: moving `mid` after the swap with `high` leaves [1, 2, 0] unsorted; the real solution sorts it."""
+    from dsa.worked.l06_2 import sort_colors
+
+    def buggy(nums):
+        low = mid = 0
+        high = len(nums) - 1
+        while mid <= high:
+            if nums[mid] == 0:
+                nums[low], nums[mid] = nums[mid], nums[low]
+                low += 1
+                mid += 1
+            elif nums[mid] == 1:
+                mid += 1
+            else:
+                nums[mid], nums[high] = nums[high], nums[mid]
+                high -= 1
+                mid += 1                     # the bug
+        return nums
+    assert buggy([1, 2, 0]) == [1, 0, 2]
+    good = [1, 2, 0]
+    sort_colors(good)
+    assert good == [0, 1, 2]
+
+
+def test_python_bitwise_precedence_claims():
+    """Lessons 3.4 and 30.1: in Python, & binds tighter than ==, and - binds tighter than <<."""
+    import ast
+    tree = ast.parse("x & 1 == 0", mode="eval").body
+    assert isinstance(tree, ast.Compare) and isinstance(tree.left, ast.BinOp)
+    x = 4
+    assert (x & 1 == 0) is True
+    n = 3
+    assert (1 << n - 1) == 4 and ((1 << n) - 1) == 7

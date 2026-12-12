@@ -2,10 +2,14 @@
 
 *Patterns · about 40 minutes · builds on [37.3](../patterns/catalogue.md)*
 
-The most common recognition mistake isn't failing to see a pattern. It's seeing the *wrong* one: two problems share a story or a keyword, you reach for the
-method that solved the first, and it quietly fails on the second. This lesson collects the pairs that catch people most often. For each pair, the useful part
-is the **deciding detail**: the one fact in the statement that sends you one way or the other. Learning those details is what turns "I've seen something like
-this" into "I know exactly which one this is".
+The most common recognition mistake is not failing to see a pattern. It is seeing the *wrong* one:
+
+1. Two problems share a story or a keyword.
+2. You use the method that solved the first.
+3. It fails on the second, without any warning.
+
+This lesson collects the pairs that catch people most often. For each pair, the useful part is the **deciding detail**: the one fact in the statement that sends you
+one way or the other. Learning those details changes "I have seen something like this" into "I know exactly which one this is".
 
 ## Sums of subarrays: window or prefix sums?
 
@@ -53,7 +57,7 @@ edges form a cycle when an edge joins two nodes already connected, found with Un
 
 [Subsets (78)](../recursion/backtracking-subsets.md), [Combinations (77)](../recursion/backtracking-subsets.md), [Permutations (46)](../recursion/backtracking-permutations.md).
 
-*Deciding detail:* does order matter, and is the size fixed? Subsets: any size, order doesn't matter. Combinations: fixed size k, order doesn't matter (start each
+*Deciding detail:* does order matter, and is the size fixed? Subsets: any size, order does not matter. Combinations: fixed size k, order does not matter (start each
 level after the last chosen index). Permutations: order matters (track which items are used). All three are backtracking ([16.1](../recursion/backtracking-subsets.md), [16.2](../recursion/backtracking-permutations.md)).
 
 ## Duplicates in backtracking
@@ -75,14 +79,14 @@ level after the last chosen index). Permutations: order matters (track which ite
 [Coin Change II (518)](../dp/dp-1d.md) and [Combination Sum IV (377)](../dp/dp-1d.md).
 
 *Deciding detail:* are 1 + 2 and 2 + 1 the same way? In Coin Change II they are (combinations): loop over coins outside, amounts inside. In Combination Sum IV
-they're different (sequences): amounts outside, coins inside ([27.3](../dp/dp-1d.md)).
+they are different (sequences): amounts outside, coins inside ([27.3](../dp/dp-1d.md)).
 
 ## Intervals: merge or remove?
 
 [Merge Intervals (56)](../core/intervals.md) and [Non-overlapping Intervals (435)](../dp/greedy.md).
 
 *Deciding detail:* do you combine overlapping intervals, or throw some away? Merging → sort by start and extend ([13.2](../core/intervals.md)). Removing the fewest so that the rest
-don't overlap → greedy by *end* time, keep the interval that finishes first ([26.1](../dp/greedy.md)).
+do not overlap → greedy by *end* time, keep the interval that finishes first ([26.1](../dp/greedy.md)).
 
 ## Top k: heap or sort or quickselect?
 

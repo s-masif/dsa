@@ -1,6 +1,15 @@
 # Implementation status
 
-Last updated: 10 Dec 2026. All 103 pages are written, plus a printable cheat sheet.
+Last updated: 12 Dec 2026. All 103 pages are written, plus a printable cheat sheet.
+
+Simplified Technical English rewrite (12 Dec 2026): all 103 pages were rewritten by hand to follow ASD-STE100 principles
+at about 80% (short sentences, one idea at a time, active voice, terms defined at first use, no contractions in prose,
+numbered steps, tables for kinds and choices, "why" before "how"), in the "clear but warm" voice the user chose. No
+content was removed: `ste_check.py` (kept outside the repository) compared every page with the pre-rewrite version and
+confirmed that every code include, stepper, done-box, problem link and code block is unchanged, that no heading was
+renamed and no maths or `???` block was lost. Pages grew by 0 to 26% (about 172,000 words in total). Ten errors or
+ambiguities found in the original text were corrected and listed for the user (see the round-4 errata in the delivery
+notes); two of them now have tests in `tests/test_lesson_claims.py`.
 
 Round 3 (10 Dec 2026): seven new lessons (6.3 cyclic sort, 16.3 meet in the middle, 29.2 games and minimax, 29.3 digit DP,
 32.2 lazy propagation, 33.2 binary lifting, 34.2 geometry), a new Part IX on recognising patterns (37.1 to 37.6 and a
@@ -39,7 +48,7 @@ grew from about 46,000 to about 124,000 words in round 2.
    `data/problems.yaml` exactly and point at a lesson that lists that problem.
 9. **Traces** (`tests/test_traces_extra.py`): the new step-through traces must end with the tested solution's answer.
 
-Total: 1,571 tests (5 skipped by design). Numbers quoted in the lesson text that no other test covers are
+Total: 1,573 tests (5 skipped by design). Numbers quoted in the lesson text that no other test covers are
 checked in `tests/test_lesson_claims.py`. Not done: submitting solutions to LeetCode's own judge.
 
 ## Lessons

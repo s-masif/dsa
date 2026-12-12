@@ -2,15 +2,19 @@
 
 *Reference · pick one plan and follow it*
 
-The handbook is written to be read in order, but you probably have a date in mind. These three plans fit the same material into 12, 8 or 4 weeks. Each week
-lists lessons to read, and the plans assume you do the lesson's worked problems yourself before reading the solutions, then a few practice problems. The hours
-are rough guides, not rules.
+The handbook is written to be read in order. But you probably have a date in mind. These three plans fit the same material into 12, 8 or 4 weeks.
 
-Every practice list marks problems that appear on two popular public lists, `Blind 75` and `NeetCode 150`. All 75 and all 150 of them are somewhere in this
-handbook. If you're short of time, do the tagged problems first in each practice list.
+- Each week lists lessons to read.
+- The plans assume that you do each lesson's worked problems yourself before you read the solutions, and then a few practice problems.
+- The hours are rough guides, not rules.
 
-Whatever plan you choose, keep two habits from the start: a few lines in a pattern journal after each problem (lesson [37.6](../patterns/matching.md)), and one round of the
-[pattern drill](../patterns/pattern-drill.md) each week from week 3 on.
+Every practice list marks problems that appear on two popular public lists, `Blind 75` and `NeetCode 150`. All 75 and all 150 of them are somewhere in this handbook. If
+you are short of time, do the tagged problems first in each practice list.
+
+Whatever plan you choose, keep two habits from the start:
+
+1. a few lines in a pattern journal after each problem (lesson [37.6](../patterns/matching.md));
+2. one round of the [pattern drill](../patterns/pattern-drill.md) each week, from week 3 onwards.
 
 ## The 12-week plan (about 8 to 10 hours a week)
 
@@ -19,7 +23,7 @@ For someone starting from basic Python, or who wants to really own the material.
 | Week | Read | Focus |
 | --- | --- | --- |
 | 1 | [0.1](../start/how-to-study.md), [0.2](../start/solving-unseen-problems.md), [1.1](../foundations/python-references.md), [1.2](../foundations/python-containers.md), [1.3](../foundations/python-toolkit.md), [2.1](../foundations/counting-steps.md), [2.2](../foundations/big-o.md), [2.3](../foundations/cases-and-amortized.md) | Python habits, counting steps, big-O |
-| 2 | [3.1](../foundations/logs-and-powers.md) to [3.5](../foundations/modular-arithmetic.md), [4.1](../core/arrays.md), [4.2](../core/strings.md) | the maths you'll need, arrays and strings |
+| 2 | [3.1](../foundations/logs-and-powers.md) to [3.5](../foundations/modular-arithmetic.md), [4.1](../core/arrays.md), [4.2](../core/strings.md) | the maths you will need, arrays and strings |
 | 3 | [5.1](../core/hash-maps.md), [5.2](../core/counting.md), [6.1](../core/two-pointers-ends.md), [6.2](../core/two-pointers-same-direction.md), [6.3](../core/cyclic-sort.md) | hashing, two pointers |
 | 4 | [7.1](../core/sliding-window-fixed.md), [7.2](../core/sliding-window-variable.md), [8.1](../core/prefix-sums.md), [8.2](../core/prefix-sums-hash-map.md), [8.3](../core/difference-arrays.md), [9.1](../core/kadane.md) | windows, prefix sums, running state |
 | 5 | [10.1](../core/stacks.md) to [10.4](../core/monotonic-deque.md), [11.1](../core/linked-lists.md), [11.2](../core/linked-list-techniques.md) | stacks, queues, linked lists |
@@ -48,7 +52,7 @@ For someone comfortable with Python who has met some of these ideas before. Foun
 
 ## The 4-week plan (about 20 hours a week)
 
-For an interview that's close. This plan covers every lesson that holds a Blind 75 problem, plus the Python toolkit, the pattern catalogue and
+For an interview that is close. This plan covers every lesson that holds a Blind 75 problem, plus the Python toolkit, the pattern catalogue and
 the look-alikes, and the interview routine with timed mocks. Everything else waits. In each practice list, do the `Blind 75` problems
 first and the `NeetCode 150` ones if time allows.
 
@@ -61,7 +65,7 @@ first and the `NeetCode 150` ones if time allows.
 
 ## After the plan
 
-Interviews test recognising patterns in problems you haven't seen, so the last weeks matter more than the first. When you finish a plan, keep doing one mock
+Interviews test recognising patterns in problems you have not seen, so the last weeks matter more than the first. When you finish a plan, keep doing one mock
 interview ([36.5](../interview/more-mocks.md)) and one pattern-drill round every few days, and revisit your journal's weakest patterns. The Extended lessons in Part VII are for harder
 rounds; add them once the Core feels comfortable.
 

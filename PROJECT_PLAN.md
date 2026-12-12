@@ -22,6 +22,13 @@ lesson with a practice list now solves several of its problems in full. Worked s
 statements' examples and brute forces (`tests/test_worked.py`). Delivered as one update rather than part by part, at
 the user's request.
 
+## Decision, 12 Dec 2026: Simplified Technical English
+
+The user asked for the whole handbook to be rewritten with about 80% adherence to ASD-STE100: simple vocabulary, short
+sentences, one idea at a time, terms defined at first use, why before how, and all technical content kept. After a
+sample (lesson 7.2 before and after), the user chose the "clear but warm" voice and asked for the current text to be
+replaced. Errors found in the original were corrected and reported separately. Delivered as one update.
+
 ## Decision, 10 Dec 2026: from beginner to mastery
 
 The user asked to make the handbook more complete, more in-depth, clearer for beginners and stronger for FAANG-level

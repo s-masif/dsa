@@ -2,25 +2,43 @@
 
 *Patterns · reference · read a family at a time*
 
-This page lists every pattern in the handbook in one place, in plain words. For each one you get four things: the **clues** that usually point
-to it, the **idea** in a sentence or two, the **lesson** that teaches it, and a few **classic problems** to recognise it by. Use it in two ways.
-While learning, read one family after you finish its lessons, and see how the patterns relate. While practising, when a problem feels unfamiliar,
-skim the clues here until one fits.
+This page lists every pattern in the handbook in one place, in plain words. For each one, you get four things:
 
-If you remember only a dozen patterns, make it these, because they cover most interview questions: hashing, two pointers, sliding window, prefix sums,
-binary search (including on the answer), monotonic stack, BFS/DFS, tree DFS that returns a value, heap for top k, backtracking, topological sort and
-one-dimensional DP.
+- the **clues** that usually point to it;
+- the **idea**, in a sentence or two;
+- the **lesson** that teaches it;
+- a few **classic problems** to recognise it by.
+
+Use it in two ways:
+
+- **While learning:** read one family after you finish its lessons, and see how the patterns relate.
+- **While practising:** when a problem feels unfamiliar, read the clues here quickly until one fits.
+
+If you remember only a dozen patterns, make it these, because they cover most interview questions:
+
+1. hashing;
+2. two pointers;
+3. sliding window;
+4. prefix sums;
+5. binary search (including on the answer);
+6. monotonic stack;
+7. BFS/DFS;
+8. tree DFS that returns a value;
+9. heap for top k;
+10. backtracking;
+11. topological sort;
+12. one-dimensional DP.
 
 ## Arrays and strings
 
-**Hash map lookup.** *Clues:* "find a pair", "seen before", "first repeated", any time you'd search a list inside a loop. *Idea:* store what you've seen
+**Hash map lookup.** *Clues:* "find a pair", "seen before", "first repeated", any time you would search a list inside a loop. *Idea:* store what you have seen
 in a dict or set so each lookup is O(1) instead of O(n). *Lesson:* [5.1](../core/hash-maps.md). *Classic:* [Two Sum (1)](../core/hash-maps.md), [Contains Duplicate (217)](../core/hash-maps.md), [Longest Consecutive Sequence (128)](../core/hash-maps.md).
 
 **Counting.** *Clues:* anagrams, "same letters", frequencies, "most common". *Idea:* a `Counter` (or a list of 26) summarises a string or list; equal
 summaries mean equal contents up to order. *Lesson:* [5.2](../core/counting.md). *Classic:* [Valid Anagram (242)](../core/counting.md), [Group Anagrams (49)](../core/counting.md), [Top K Frequent Elements (347)](../core/counting.md).
 
 **Two pointers from both ends.** *Clues:* a sorted array, a pair or triple with a target sum, palindromes, "container". *Idea:* start at both ends and move
-the pointer that can't be part of a better answer. *Lesson:* [6.1](../core/two-pointers-ends.md). *Classic:* [Two Sum II - Input Array Is Sorted (167)](../core/two-pointers-ends.md), [3Sum (15)](../core/two-pointers-ends.md), [Container With Most Water (11)](../core/two-pointers-ends.md), [Trapping Rain Water (42)](../core/two-pointers-ends.md).
+the pointer that cannot be part of a better answer. *Lesson:* [6.1](../core/two-pointers-ends.md). *Classic:* [Two Sum II - Input Array Is Sorted (167)](../core/two-pointers-ends.md), [3Sum (15)](../core/two-pointers-ends.md), [Container With Most Water (11)](../core/two-pointers-ends.md), [Trapping Rain Water (42)](../core/two-pointers-ends.md).
 
 **Two pointers in the same direction.** *Clues:* "in place", remove or move items while keeping order. *Idea:* a read pointer scans everything, a write
 pointer marks where the next kept item goes. *Lesson:* [6.2](../core/two-pointers-same-direction.md). *Classic:* [Remove Duplicates from Sorted Array (26)](../core/two-pointers-same-direction.md), [Move Zeroes (283)](../core/two-pointers-same-direction.md), [Sort Colors (75)](../core/two-pointers-same-direction.md).
@@ -32,7 +50,7 @@ put it there, or mark that seat. *Lesson:* [6.3](../core/cyclic-sort.md). *Class
 old one, instead of recomputing. *Lesson:* [7.1](../core/sliding-window-fixed.md). *Classic:* [Maximum Average Subarray I (643)](../core/sliding-window-fixed.md), [Permutation in String (567)](../core/sliding-window-fixed.md), [Find All Anagrams in a String (438)](../core/sliding-window-fixed.md).
 
 **Variable-size sliding window.** *Clues:* "longest/shortest substring or subarray such that ...", and the condition gets worse as the window grows.
-*Idea:* grow the right end; when the window breaks the rule, shrink from the left until it's valid. *Lesson:* [7.2](../core/sliding-window-variable.md). *Classic:* [Longest Substring Without Repeating Characters (3)](../core/sliding-window-variable.md), [Minimum Size Subarray Sum (209)](../core/sliding-window-variable.md), [Longest Repeating Character Replacement (424)](../core/sliding-window-variable.md), [Minimum Window Substring (76)](../core/sliding-window-variable.md).
+*Idea:* grow the right end; when the window breaks the rule, shrink from the left until it is valid. *Lesson:* [7.2](../core/sliding-window-variable.md). *Classic:* [Longest Substring Without Repeating Characters (3)](../core/sliding-window-variable.md), [Minimum Size Subarray Sum (209)](../core/sliding-window-variable.md), [Longest Repeating Character Replacement (424)](../core/sliding-window-variable.md), [Minimum Window Substring (76)](../core/sliding-window-variable.md).
 
 **Prefix sums.** *Clues:* many range-sum questions, "sum of positions i to j", "product except self". *Idea:* precompute running totals; any range is a
 difference of two. *Lesson:* [8.1](../core/prefix-sums.md). *Classic:* [Range Sum Query - Immutable (303)](../core/prefix-sums.md), [Find Pivot Index (724)](../core/prefix-sums.md), [Product of Array Except Self (238)](../core/prefix-sums.md).
@@ -49,7 +67,7 @@ O(1). *Lesson:* [9.1](../core/kadane.md). *Classic:* [Maximum Subarray (53)](../
 **Index arithmetic on grids.** *Clues:* rotate, spiral, transpose a matrix. *Idea:* work out where cell (r, c) goes, or split the move into simple steps.
 *Lesson:* [4.1](../core/arrays.md). *Classic:* [Spiral Matrix (54)](../core/arrays.md), [Rotate Image (48)](../core/arrays.md), [Set Matrix Zeroes (73)](../core/arrays.md).
 
-**Sorting as a tool.** *Clues:* order doesn't matter in the input, "closest", "group", "greedy by deadline". *Idea:* sort first so neighbours are related, then do one
+**Sorting as a tool.** *Clues:* order does not matter in the input, "closest", "group", "greedy by deadline". *Idea:* sort first so neighbours are related, then do one
 pass. *Lesson:* [13.1](../core/sorting-as-a-tool.md). *Classic:* [Minimum Absolute Difference (1200)](../core/sorting-as-a-tool.md), [Sort Characters By Frequency (451)](../core/sorting-as-a-tool.md), [Car Fleet (853)](../core/part-2-review.md).
 
 **Intervals.** *Clues:* [start, end] pairs, overlapping, merging, meeting rooms. *Idea:* sort by start and merge or compare with the last kept interval; count
@@ -130,7 +148,7 @@ built on the way back up. *Lesson:* [17.3](../trees/tree-recursion.md). *Classic
 **Two heaps.** *Clues:* a running median, balancing a lower and an upper half. *Idea:* a max-heap for the lower half and a min-heap for the upper half.
 *Lesson:* [19.2](../trees/heap-patterns.md). *Classic:* [Find Median from Data Stream (295)](../trees/heap-patterns.md).
 
-**Most urgent first (scheduling).** *Clues:* tasks with cooldowns, choose the best available item repeatedly, offline queries. *Idea:* a heap of what's available
+**Most urgent first (scheduling).** *Clues:* tasks with cooldowns, choose the best available item repeatedly, offline queries. *Idea:* a heap of what is available
 now, sorted inputs to add things as they become available. *Lesson:* [19.2](../trees/heap-patterns.md). *Classic:* [Task Scheduler (621)](../trees/heap-patterns.md), [Minimum Interval to Include Each Query (1851)](../trees/heap-patterns.md), [IPO (502)](../trees/part-4-review.md).
 
 ## Graphs
@@ -155,7 +173,7 @@ merges, find follows parents. *Lesson:* [23.1](../graphs/union-find.md). *Classi
 **Bellman–Ford and Floyd–Warshall.** *Clues:* at most k edges, negative weights, all-pairs distances on a small graph. *Idea:* relax every edge, round by round, or
 try every middle node. *Lesson:* [24.3](../graphs/bellman-ford-floyd.md). *Classic:* [Cheapest Flights Within K Stops (787)](../graphs/bellman-ford-floyd.md), [Find the City With the Smallest Number of Neighbors at a Threshold Distance (1334)](../graphs/bellman-ford-floyd.md).
 
-**Minimum spanning tree.** *Clues:* connect all points with minimum total cost. *Idea:* add the cheapest edge that doesn't make a cycle (Kruskal) or grow from one
+**Minimum spanning tree.** *Clues:* connect all points with minimum total cost. *Idea:* add the cheapest edge that does not make a cycle (Kruskal) or grow from one
 node (Prim). *Lesson:* [25.1](../graphs/minimum-spanning-trees.md). *Classic:* [Min Cost to Connect All Points (1584)](../graphs/minimum-spanning-trees.md).
 
 **Bridges and Euler paths.** *Clues:* critical connections, use every edge exactly once, itineraries. *Idea:* DFS with discovery times; Hierholzer's algorithm.

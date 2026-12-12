@@ -2,12 +2,15 @@
 
 *Patterns · about 30 minutes · builds on [37.1](../patterns/reading-clues.md), [37.3](../patterns/catalogue.md)*
 
-The catalogue in lesson 37.3 is organised by topic. In an interview you start from the other end: you have a problem, not a topic. This lesson
-turns the catalogue round into a series of questions. Start at the input, follow the branch that matches, and you'll usually reach two or three
-candidate patterns in under a minute. Then check each candidate's conditions against the problem (lesson [37.5](../patterns/look-alikes.md) shows why that check matters).
+The catalogue in lesson 37.3 is organised by topic. In an interview, you start from the other end: you have a problem, not a topic. This lesson turns the catalogue
+round into a series of questions:
 
-The guide is a starting point, not a machine. Some problems combine two patterns (a heap inside a BFS, binary search over a greedy check), and those
-show up as two branches that both seem to fit.
+1. Start at the input.
+2. Follow the branch that matches. You will usually reach two or three candidate patterns in under a minute.
+3. Then check each candidate's conditions against the problem. (Lesson [37.5](../patterns/look-alikes.md) shows why that check matters.)
+
+The guide is a starting point, not a machine. Some problems combine two patterns (a heap inside a BFS, binary search over a greedy check). Those show up as two
+branches that both seem to fit.
 
 ## The first question: what goes in?
 
@@ -98,13 +101,13 @@ Random choice with O(1) removal → a list plus an index map ([35.1](../extended
 ## Check yourself
 
 ??? question "Input: an array with negative numbers. Question: how many subarrays sum to k? Walk the guide."
-    Array → contiguous → a count with negative numbers → prefix sums with a hash map (lesson 8.2). That's Subarray Sum Equals K (560).
+    Array → contiguous → a count with negative numbers → prefix sums with a hash map (lesson 8.2). That is Subarray Sum Equals K (560).
 
 ??? question "Input: a grid of 0s and 1s, where moving into a 1 costs one removal. Question: fewest removals to reach the corner?"
-    Grid → fewest steps, but some moves are free and some cost 1 → 0-1 BFS (lesson 24.2). That's Minimum Obstacle Removal to Reach Corner (2290).
+    Grid → fewest steps, but some moves are free and some cost 1 → 0-1 BFS (lesson 24.2). That is Minimum Obstacle Removal to Reach Corner (2290).
 
 ??? question "Input: a list of words in an alien language's sorted order. Question: the order of its letters."
-    Pairs of adjacent words give 'letter a comes before letter b' edges → an order that respects dependencies → topological sort (lesson 22.1). That's Alien
+    Pairs of adjacent words give 'letter a comes before letter b' edges → an order that respects dependencies → topological sort (lesson 22.1). That is Alien
     Dictionary (269).
 
 <div class="done-box" data-lesson="37.4"></div>
