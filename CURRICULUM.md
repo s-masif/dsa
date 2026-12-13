@@ -39,6 +39,7 @@ Status values: `planned`, `drafted`, `code-tested`, `reviewed`, `verified` (see 
 | --- | --- | --- |
 | 1.1 Python values, names and references | Predict aliasing and mutation; know which types are mutable | - |
 | 1.2 Python's built-in containers and their costs | Choose list, dict, set, deque, heapq for an operation and state its cost | 1.1 |
+| 1.3 The Python toolkit for interviews | Use enumerate, sorted keys, Counter, defaultdict, deque, heapq, bisect, itertools, cache; avoid // and string traps | 1.2 |
 | 2.1 Counting steps | Count how many basic steps a loop or nested loop does as a function of n | 1.2 |
 | 2.2 Big-O, Big-Omega, Big-Theta | Describe growth with O, Omega, Theta; drop constants and lower terms correctly | 2.1 |
 | 2.3 Best, worst, average and amortized cost | Explain why list.append is O(1) amortized | 2.2 |
@@ -58,6 +59,7 @@ Status values: `planned`, `drafted`, `code-tested`, `reviewed`, `verified` (see 
 | 5.2 Counting with hash maps | Use Counter / dict counts for frequency problems (anagrams, duplicates, top-k by counting) | 5.1 |
 | 6.1 Two pointers from both ends | Use left/right pointers on sorted arrays and palindromes; argue why no pair is missed | 3.3, 4.1 |
 | 6.2 Two pointers in the same direction | Read/write pointers for in-place filtering; fast/slow on arrays | 6.1 |
+| 6.3 Index as a hash: cyclic sort | Seat value v at index v − 1, or mark seats with a sign, to find missing and repeated values in O(1) memory | 6.2, 5.1 |
 | 7.1 Fixed-size sliding window | Turn O(nk) window sums into O(n) by add-one/remove-one updates | 6.2 |
 | 7.2 Variable-size sliding window | Grow and shrink a window under a condition; know when the condition must be monotonic | 7.1, 5.2 |
 | 8.1 Prefix sums | Answer range-sum queries in O(1) after O(n) setup | 4.1, 3.2 |
@@ -89,6 +91,7 @@ Status values: `planned`, `drafted`, `code-tested`, `reviewed`, `verified` (see 
 | 15.4 Counting sort | Sort small-range integers in O(n + k) | 15.1 |
 | 16.1 Backtracking: subsets and combinations | Build choices step by step; undo after each try | 14.2 |
 | 16.2 Backtracking: permutations and constraints | Permutations, duplicates handling, pruning, N-Queens | 16.1 |
+| 16.3 Meet in the middle (Extended) | Split n ≤ 40 items in two halves, list subset sums, combine with sorting and binary search | 16.1, 12.2 |
 | III.R Part III review | Mixed problems | Parts II-III |
 
 ### Part IV. Trees and heaps (Core)
@@ -130,6 +133,8 @@ Status values: `planned`, `drafted`, `code-tested`, `reviewed`, `verified` (see 
 | 28.2 Knapsack | 0/1 and unbounded; subset sum | 28.1 |
 | 28.3 Longest increasing subsequence | O(n^2) DP and O(n log n) with binary search | 27.3, 12.2 |
 | 29.1 Advanced DP (Extended) | State machines (stock problems), interval DP, tree DP, bitmask DP | 28.x, 17.3, 3.4 |
+| 29.2 Two-player games and minimax (Extended) | Winning/losing positions; best-margin recurrence; game DP over intervals and bitmasks | 27.1, 28.1 |
+| 29.3 Digit DP (Extended) | Count numbers up to N digit by digit with a tight flag and a started flag | 27.1, 3.4 |
 | VI.R Part VI review | Mixed problems | Parts II-VI |
 
 ### Part VII. Extended topics (Extended)
@@ -139,14 +144,17 @@ Status values: `planned`, `drafted`, `code-tested`, `reviewed`, `verified` (see 
 | 30.1 Bit manipulation patterns | XOR tricks, masks, counting bits | 3.4 |
 | 31.1 String matching | Rolling hash, KMP prefix function, Z-function | 4.2, 3.5 |
 | 32.1 Range queries | Fenwick tree, segment tree, sparse table | 8.1, 17.1 |
+| 32.2 Lazy propagation | Range set and range add with range max/min; trees that grow as needed | 32.1, 8.3 |
 | 33.1 Advanced graphs | Strongly connected components, bridges, Eulerian paths, bipartite matching | 21.2 |
+| 33.2 Binary lifting and LCA | k-th ancestor and LCA in O(log n); path queries with root-to-node counts | 17.3, 21.2, 3.4 |
 | 34.1 Number theory and randomness | gcd, fast power, sieve, reservoir sampling, weighted random | 3.5 |
+| 34.2 Geometry basics | Cross products, rectangle overlap, squared distances, reduced slopes; integers only | 5.1, 34.1 |
 | 35.1 Design problems | LRU and LFU caches, iterators, time-based stores | 5.1, 11.2, 19.1 |
 
 ### Reference notes (Reference)
 
-Suffix arrays and automata, persistent data structures, max-flow, digit DP, Manacher, binary lifting, offline
-queries, meet in the middle, coordinate compression.
+Suffix arrays and automata, persistent data structures, max-flow, Manacher, offline queries, coordinate compression.
+Digit DP, binary lifting and meet in the middle were reference notes and now have full lessons (29.3, 33.2, 16.3).
 
 ### Part VIII. Interview layer (Core)
 
@@ -156,3 +164,21 @@ queries, meet in the middle, coordinate compression.
 | 36.2 Explaining and defending a solution | State invariant, complexity and trade-offs clearly | 36.1 |
 | 36.3 Hints, changed constraints, getting unstuck | Use a hint well; adapt when constraints change | 36.1 |
 | 36.4 Worked mock interviews | Full walkthroughs of unseen problems | Parts II-VI |
+| 36.5 Twelve more timed mock interviews | Practise the routine on twelve problems across the main patterns, with tested code | Parts II-VI, 36.4 |
+
+### Part IX. Recognising patterns (Core)
+
+| Lesson | Objective | Needs |
+| --- | --- | --- |
+| 37.1 Reading a problem for clues | Strip the story; answer five questions (input, output, words, size, promises) | 0.2, Part II |
+| 37.2 What the constraints tell you | Turn n and value limits into a time budget and a short list of patterns | 2.2, 37.1 |
+| 37.3 The pattern catalogue | Name every pattern in the handbook with its clues, idea, lesson and classic problems | Parts II-VI |
+| 37.4 A decision guide | Walk from the input type to two or three candidate patterns | 37.1, 37.3 |
+| 37.5 Look-alike problems | Tell apart pairs that share a story but need different methods, by their deciding detail | 37.3 |
+| 37.6 Matching a new problem to one you've seen | Use eight standard reductions; keep a pattern journal; drill recognition | 37.1-37.5 |
+| Pattern drill | Sixty problems, mixed, to name the pattern before solving | 37.3 |
+
+### Reference pages
+
+Cheat sheet, glossary, study plans (12, 8 and 4 weeks), problem index (with Blind 75 and NeetCode 150 tags), and judge-ready
+solutions for every worked problem in the `leetcode/` folder of the repository.

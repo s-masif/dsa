@@ -2,19 +2,24 @@
 
 *Core · about 30 minutes · builds on [1.2](python-containers.md)*
 
-Before you can say whether a solution is fast enough, you need a way to measure it that doesn't depend on your laptop, your
-Python version or the weather. The measure this handbook uses is simple: count how many times the innermost line of the code runs, as a
-formula in n, the size of the input. This lesson teaches that counting on the handful of loop shapes that make up nearly all algorithm
-code. The next lesson turns the formulas into the O(...) notation you'll see everywhere.
+Before you can say whether a solution is fast enough, you need a way to measure it. The measure must not depend on your laptop, on your Python
+version, or on chance.
+
+This handbook uses a simple measure: count how many times the innermost line of the code runs. Write the count as a formula in n, where n is the
+size of the input.
+
+This lesson teaches that counting on a small number of loop shapes. These shapes make up almost all algorithm code. The next lesson changes the
+formulas into the O(...) notation that you will see everywhere.
 
 ## Where it starts
 
-Two solutions to the same task both pass your three test cases. Which one should you submit? Timing them on your laptop
-is unreliable: the answer changes with the machine and the input you happened to try. Instead we ask a question that
-doesn't depend on the machine: **how does the number of basic steps grow as the input grows?**
+Two solutions to the same task both pass your three test cases. Which one should you submit?
 
-A *basic step* is anything whose cost doesn't depend on *n*: an addition, a comparison, reading `a[i]`, a dict lookup
-(on average). We count how many of these happen, as a function of *n*.
+You could time them on your laptop. But that is not reliable: the answer changes with the machine, and with the input that you happened to try.
+So we ask a question that does not depend on the machine: **how does the number of basic steps grow when the input grows?**
+
+A *basic step* is any operation whose cost does not depend on *n*. Examples: an addition, a comparison, reading `a[i]`, a dict lookup (on average).
+We count how many basic steps happen, as a function of *n*.
 
 ## Pattern 1: one loop
 
@@ -22,7 +27,7 @@ A *basic step* is anything whose cost doesn't depend on *n*: an addition, a comp
 --8<-- "dsa/u02_counting.py:single"
 ```
 
-The body runs once for each `i` in `range(n)`: exactly **n** times.
+The body runs once for each `i` in `range(n)`. So it runs exactly **n** times.
 
 ## Pattern 2: a loop inside a loop
 
@@ -30,23 +35,25 @@ The body runs once for each `i` in `range(n)`: exactly **n** times.
 --8<-- "dsa/u02_counting.py:nested"
 ```
 
-For each of the *n* values of `i`, the inner loop runs *n* times, so the body runs **n × n = n²** times. Doubling *n*
-makes the work four times larger.
+The outer loop takes *n* values of `i`. For each one, the inner loop runs *n* times. So the body runs **n × n = n²** times.
+
+What this means in practice: if you double *n*, the work becomes four times larger.
 
 ## Pattern 3: the inner loop depends on the outer one
 
-Very common: compare every item with every *later* item.
+This shape is very common. It compares every item with every *later* item.
 
 ```python
 --8<-- "dsa/u02_counting.py:triangle"
 ```
 
 ??? question "Try it first: count the steps for n = 4"
-    `i = 0`: j runs over 1, 2, 3 (3 steps). `i = 1`: j over 2, 3 (2 steps). `i = 2`: j = 3 (1 step). `i = 3`: none.
+    `i = 0`: j takes 1, 2, 3 (3 steps). `i = 1`: j takes 2, 3 (2 steps). `i = 2`: j takes 3 (1 step). `i = 3`: no steps.
     Total 3 + 2 + 1 + 0 = 6.
 
-In general the total is (n − 1) + (n − 2) + … + 1 + 0. This sum equals **n(n − 1) / 2** (lesson 3.2 shows why).
-For n = 1000 that's 499,500. It's about half of n², but it still grows like n²: doubling n roughly quadruples it.
+In general, the total is (n − 1) + (n − 2) + … + 1 + 0. This sum equals **n(n − 1) / 2** (lesson 3.2 shows why).
+
+For n = 1000, that is 499,500. This is about half of n², but it still grows like n²: if you double n, the count becomes approximately four times larger.
 
 ## Pattern 4: halving
 
@@ -54,9 +61,12 @@ For n = 1000 that's 499,500. It's about half of n², but it still grows like n²
 --8<-- "dsa/u02_counting.py:halving"
 ```
 
-Each step cuts `n` in half (rounding down) until it reaches 0. Starting from 1,000,000 that takes only **20** steps,
-because 2²⁰ is just over a million. The number of halvings is about log₂ n (lesson 3.1 explains logarithms). This is
-why binary search (lesson 12.1) is so fast.
+Each step divides `n` by 2 (rounding down), until `n` is 0. How many steps is that?
+
+- From 1,000,000, it takes only **20** steps, because 2²⁰ is a little more than a million.
+- In general, the number of halvings is about log₂ n (lesson 3.1 explains logarithms).
+
+This is why binary search (lesson 12.1) is so fast.
 
 ## Pattern 5: loops one after another
 
@@ -64,8 +74,12 @@ why binary search (lesson 12.1) is so fast.
 --8<-- "dsa/u02_counting.py:sequential"
 ```
 
-Loops in sequence **add**: n + n². Loops inside each other **multiply**. When *n* is large the n² part dominates
-completely: for n = 1000, it's 1,000,000 against 1,000.
+Two rules:
+
+- Loops **one after another add**: here, n + n².
+- Loops **inside each other multiply**.
+
+When *n* is large, the n² part is much bigger than the n part. For n = 1000, it is 1,000,000 against 1,000.
 
 ## Pattern 6: a nested loop that's cheaper than it looks
 
@@ -73,10 +87,16 @@ completely: for n = 1000, it's 1,000,000 against 1,000.
 --8<-- "dsa/u02_counting.py:doubling-inner"
 ```
 
-There are two loops, but the inner one runs 1, then 2, then 4, … times, and `size` only doubles about log₂ n times.
-The total is 1 + 2 + 4 + … up to the largest power of two that's at most n, which is **less than 2n**. So this is
-linear, not quadratic. **Two nested loops don't automatically mean n².** Always count what the inner loop actually
-does. You'll meet this again when a pointer only ever moves forward (lesson 7.2).
+There are two loops. But look at what the inner loop really does:
+
+- It runs 1 time, then 2 times, then 4 times, and so on, because `size` doubles each time.
+- `size` can double only about log₂ n times before it passes n.
+
+So the total is 1 + 2 + 4 + …, up to the largest power of two that is at most n. This total is **less than 2n**. (Each power of two is larger than all the
+smaller powers together, so the whole sum is less than twice the last term.) So this code is linear, not quadratic.
+
+**Two nested loops do not automatically mean n².** Always count what the inner loop really does. You will see this again in lesson 7.2, where a pointer only
+moves forward.
 
 ## Summary of the counts
 
@@ -93,7 +113,7 @@ Our tests check every one of these counts exactly.
 
 ## Hidden loops
 
-A single line can hide a loop. In each of these, the line itself costs about n steps (lesson 1.2):
+A single line can hide a loop. Each of these lines costs about n steps by itself (lesson 1.2):
 
 ```python
 if x in some_list:   # scans the list
@@ -102,7 +122,7 @@ copy = items[:]      # copies every item
 items.pop(0)         # shifts every item
 ```
 
-So this innocent-looking function does about n² steps, not n:
+So this function looks simple, but it does about n² steps, not n:
 
 ```python
 def has_duplicate(items):
@@ -112,14 +132,17 @@ def has_duplicate(items):
     return False
 ```
 
+Why: the loop runs n times. In each pass, `items[i + 1:]` copies the rest of the list, and `in` scans that copy. That is about n − i steps in pass i. Added over
+all passes, this is the same sum as Pattern 3, which grows like n².
+
 ## Check yourself
 
 ??? question "How many times does the body run? `for i in range(n): for j in range(i): ...`"
-    0 + 1 + 2 + … + (n − 1) = n(n − 1)/2. Same as pattern 3, counted from the other side.
+    0 + 1 + 2 + … + (n − 1) = n(n − 1)/2. This is the same as pattern 3, counted from the other side.
 
 ??? question "A loop runs `while n > 1: n = n // 3`. Roughly how many steps for n = 1,000,000?"
-    About log₃ 1,000,000, which is between 12 and 13 (3¹² = 531,441 and 3¹³ = 1,594,323). The loop runs 12 times.
-    Dividing by any constant larger than 1 gives a logarithmic count.
+    About log₃ 1,000,000, which is between 12 and 13 (3¹² = 531,441 and 3¹³ = 1,594,323). The loop runs 12 times. Division by any constant larger than 1 gives
+    a logarithmic count.
 
 ```pycon
 >>> n, steps = 1_000_000, 0

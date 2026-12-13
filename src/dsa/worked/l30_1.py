@@ -79,3 +79,35 @@ def single_number_ii(nums: list[int]) -> int:
 
 lc(137, brute=lambda nums: next(v for v, c in Counter(nums).items() if c == 1),
    gen=lambda rng: _gen_pairs(rng, times=3))(single_number_ii)
+
+
+# --8<-- [start:lc7]
+def reverse_integer(x: int) -> int:
+    limit = 2**31 - 1 if x >= 0 else 2**31     # the largest size the result may have, by sign
+    rest, result = abs(x), 0
+    while rest:
+        rest, digit = divmod(rest, 10)
+        # Check BEFORE growing: result * 10 + digit <= limit  <=>  result <= (limit - digit) // 10.
+        # This never builds a number outside the 32-bit range, as the problem asks.
+        if result > (limit - digit) // 10:
+            return 0
+        result = result * 10 + digit
+    return result if x >= 0 else -result
+# --8<-- [end:lc7]
+
+
+def _reverse_brute(x):
+    digits, n = [], abs(x)
+    while n:
+        digits.append(n % 10)
+        n //= 10
+    r = 0
+    for d in digits:
+        r = r * 10 + d
+    r = -r if x < 0 else r
+    return r if -(1 << 31) <= r < (1 << 31) else 0
+
+
+lc(7, brute=_reverse_brute,
+   gen=lambda rng: {"x": rng.choice([rng.randint(-2**31, 2**31 - 1), rng.randint(-999, 999), 1534236469,
+                                     rng.choice([1463847412, 1563847412, -1463847412, -1563847412, 8463847412 // 10, -2**31, 2**31 - 1])])})(reverse_integer)

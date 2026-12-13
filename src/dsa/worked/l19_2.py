@@ -156,3 +156,30 @@ def _gen_median_ops(rng):
 
 lc(295, compare="design", brute=_MedianBrute, gen=_gen_median_ops)(MedianFinder)
 
+
+
+# --8<-- [start:lc1851]
+def min_interval(intervals: list[list[int]], queries: list[int]) -> list[int]:
+    intervals = sorted(intervals)                     # by left end
+    answer = [-1] * len(queries)
+    heap, i = [], 0                                   # (size, right end) of intervals that have started
+    for q, idx in sorted((q, idx) for idx, q in enumerate(queries)):   # answer queries from left to right
+        while i < len(intervals) and intervals[i][0] <= q:
+            left, right = intervals[i]
+            heapq.heappush(heap, (right - left + 1, right))
+            i += 1
+        while heap and heap[0][1] < q:
+            heapq.heappop(heap)                       # ended before q: useless now and for every later query
+        if heap:
+            answer[idx] = heap[0][0]
+    return answer
+# --8<-- [end:lc1851]
+
+
+def _min_interval_brute(intervals, queries):
+    return [min([b - a + 1 for a, b in intervals if a <= q <= b] or [-1]) for q in queries]
+
+
+lc(1851, brute=_min_interval_brute,
+   gen=lambda rng: {"intervals": [(lambda a: [a, a + rng.randint(0, 5)])(rng.randint(1, 10)) for _ in range(rng.randint(1, 6))],
+                    "queries": [rng.randint(0, 16) for _ in range(rng.randint(1, 6))]})(min_interval)

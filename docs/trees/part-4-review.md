@@ -2,8 +2,11 @@
 
 *Core · several sessions · builds on Parts II to IV*
 
-This review mixes tree and heap problems, without saying which shape or pattern each one needs. Work as in the
-[Part II review](../core/part-2-review.md): the routine first, then the technique and the reason it fits, and only then the hint.
+This review mixes tree and heap problems. It does not say which shape or pattern each one needs. Work as in the [Part II review](../core/part-2-review.md):
+
+1. the routine first;
+2. then the technique, and the reason why it fits;
+3. only then the hint.
 
 ## From clues to techniques
 
@@ -21,9 +24,10 @@ This review mixes tree and heap problems, without saying which shape or pattern 
 
 ### Questions that separate look-alikes
 
-- *Heap or sort?* Do items keep arriving, or do you need only k of them? Heap. Is everything known up front and the
-  full order needed? Sort.
-- *DFS or BFS on a tree?* Anything about levels or the shallowest node: BFS. Otherwise DFS is shorter to write.
+- *Heap, or sort?*
+    - Do items keep arriving, or do you need only k of them? Use a heap.
+    - Is everything known at the start, and is the full order needed? Sort.
+- *DFS, or BFS on a tree?* For anything about levels or the shallowest node, use BFS. Otherwise, DFS is shorter to write.
 
 ## Mixed practice
 

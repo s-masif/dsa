@@ -26,6 +26,7 @@ DATA = ROOT / "data" / "problems.yaml"
 CHECKS = ROOT / "data" / "problem_checks.json"
 GEN = ROOT / "generated"
 DIFFICULTIES = {"Easy", "Medium", "Hard"}
+LISTS = ROOT / "data" / "public_lists.json"
 RUNGS = ["foundation", "practice", "variation", "combine", "stretch", "interview"]
 REQUIRED = ["id", "slug", "title", "difficulty", "lesson", "rung", "summary", "teaches"]
 RAW = "https://raw.githubusercontent.com/doocs/leetcode/main/"
@@ -134,7 +135,16 @@ def verify() -> int:
         print("\n".join(errs))
         return 1
     CHECKS.write_text(json.dumps(checks, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    print(f"verified {len(checks)} problems")
+    # Which of our problems are on the public Blind 75 / NeetCode 150 lists (NeetCode's own site data).
+    lists = {}
+    if nc_path.exists():
+        for e in json.loads(nc_path.read_text(encoding="utf-8")):
+            slug = e["link"].strip("/")
+            tags = [name for key, name in (("blind75", "Blind 75"), ("neetcode150", "NeetCode 150")) if e.get(key)]
+            if tags and slug in checks:
+                lists[slug] = tags
+        LISTS.write_text(json.dumps(lists, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"verified {len(checks)} problems ({len(lists)} on Blind 75 / NeetCode 150)")
     return 0
 
 
@@ -155,6 +165,42 @@ def check() -> int:
     return 0
 
 
+def lesson_pages() -> dict[str, tuple[str, str]]:
+    """Lesson number -> (page path inside docs/, lesson title), read from each page's first heading."""
+    out = {}
+    for f in sorted((ROOT / "docs").glob("*/*.md")):
+        first = f.read_text(encoding="utf-8").split("\n", 1)[0]
+        m = re.match(r"# (\d+\.\d+) (.+)", first)
+        r = re.match(r"# Part ([IVX]+) review", first)
+        if m:
+            out[m.group(1)] = (f.relative_to(ROOT / "docs").as_posix(), m.group(2))
+        elif r:
+            out[f"{r.group(1)}.R"] = (f.relative_to(ROOT / "docs").as_posix(), f"Part {r.group(1)} review")
+    return out
+
+
+def pattern_drill(problems: list[dict], pages: dict) -> str:
+    """A mixed list of problems to name the pattern for, built only from problems.yaml (fixed order, no randomness)."""
+    import random
+    pool = [p for p in problems if not str(p["lesson"]).endswith(".R") and not p.get("premium")
+            and p["rung"] in ("practice", "variation", "combine", "interview")]
+    rng = random.Random(37)                     # fixed seed: the drill is the same on every build
+    rng.shuffle(pool)
+    rounds = [pool[i:i + 10] for i in range(0, min(len(pool), 60), 10)]
+    out = []
+    for r, chunk in enumerate(rounds, 1):
+        out += [f"### Round {r}", ""]
+        for n, p in enumerate(chunk, 1):
+            path, title = pages[str(p["lesson"])]
+            out.append(f"{n}. **{p['title']}** ({p['id']}) · {p['difficulty']}  ")
+            out.append(f"    *What it asks:* {p['summary']}")
+            out.append("")
+            out.append('    ??? note "Which pattern?"')
+            out.append(f"        Lesson [{p['lesson']} {title}](../{path}): {p['teaches']}")
+            out.append("")
+    return "\n".join(out)
+
+
 def worked_ids() -> dict[str, set[int]]:
     """Lesson -> problem numbers solved in full in that lesson (src/dsa/worked/lXX_Y.py, @lc(NNN ...))."""
     out: dict[str, set[int]] = {}
@@ -167,6 +213,7 @@ def worked_ids() -> dict[str, set[int]]:
 def generate() -> int:
     problems = load()
     worked = worked_ids()
+    public = json.loads(LISTS.read_text(encoding="utf-8")) if LISTS.exists() else {}
     GEN.mkdir(exist_ok=True)
     by_lesson: dict[str, list[dict]] = {}
     for p in problems:
@@ -177,7 +224,8 @@ def generate() -> int:
         for n, p in enumerate(items, 1):
             lock = " (LeetCode Premium)" if p.get("premium") else ""
             done = " · *solved in full above*" if p["id"] in worked.get(lesson, ()) else ""
-            lines.append(f"{n}. **[{p['id']}. {p['title']}]({url(p)})** · {p['difficulty']}{lock}{done}  ")
+            tags = "".join(f" · `{t}`" for t in public.get(p["slug"], []))
+            lines.append(f"{n}. **[{p['id']}. {p['title']}]({url(p)})** · {p['difficulty']}{lock}{tags}{done}  ")
             if lesson.endswith(".R"):  # review: the technique stays hidden until the reader asks
                 lines.append(f"    *What it asks:* {p['summary']}")
                 lines.append("")
@@ -189,7 +237,7 @@ def generate() -> int:
             lines.append("")
         (GEN / f"practice-{lesson}.md").write_text("\n".join(lines), encoding="utf-8")
     # index of all problems, ordered by lesson
-    rows = ["| # | Problem | Level | Lesson | Step |", "| --- | --- | --- | --- | --- |"]
+    rows = ["| # | Problem | Level | Lesson | Step | Lists |", "| --- | --- | --- | --- | --- | --- |"]
     review_after = {"II": 13, "III": 16, "IV": 20, "V": 25, "VI": 29}  # a part's review follows its last unit
 
     def lesson_key(s: str):
@@ -198,8 +246,10 @@ def generate() -> int:
         unit, lesson = s.split(".")
         return (int(unit), int(lesson))
     for p in sorted(problems, key=lambda p: (lesson_key(str(p["lesson"])), RUNGS.index(p["rung"]))):
-        rows.append(f"| {p['id']} | [{p['title']}]({url(p)}) | {p['difficulty']} | {p['lesson']} | {p['rung']} |")
+        tags = ", ".join(public.get(p["slug"], []))
+        rows.append(f"| {p['id']} | [{p['title']}]({url(p)}) | {p['difficulty']} | {p['lesson']} | {p['rung']} | {tags} |")
     (GEN / "problem-index.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    (GEN / "pattern-drill.md").write_text(pattern_drill(problems, lesson_pages()) + "\n", encoding="utf-8")
     print(f"generated practice lists for {len(by_lesson)} lessons")
     return 0
 

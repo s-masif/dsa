@@ -98,3 +98,31 @@ def _gen_square(rng):
 
 
 lc(48, result="arg:matrix", brute=_rotate_image_brute, gen=_gen_square)(rotate_image)
+
+
+# --8<-- [start:lc73]
+def set_zeroes(matrix: list[list[int]]) -> None:
+    rows, cols = len(matrix), len(matrix[0])
+    zero_rows = {r for r in range(rows) for c in range(cols) if matrix[r][c] == 0}
+    zero_cols = {c for r in range(rows) for c in range(cols) if matrix[r][c] == 0}
+    for r in range(rows):                 # only now change anything, so new zeros can't spread
+        for c in range(cols):
+            if r in zero_rows or c in zero_cols:
+                matrix[r][c] = 0
+# --8<-- [end:lc73]
+
+
+def _zeroes_brute(matrix):
+    original = [row[:] for row in matrix]
+    for r, row in enumerate(original):
+        for c, v in enumerate(row):
+            if v == 0:
+                for k in range(len(row)):
+                    matrix[r][k] = 0
+                for k in range(len(original)):
+                    matrix[k][c] = 0
+
+
+lc(73, result="arg:matrix", brute=_zeroes_brute,
+   gen=lambda rng: (lambda r, c: {"matrix": [[rng.choice([0, 1, 2, 3]) for _ in range(c)] for _ in range(r)]})(
+       rng.randint(1, 5), rng.randint(1, 5)))(set_zeroes)

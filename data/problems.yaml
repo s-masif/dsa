@@ -2525,3 +2525,313 @@
   rung: stretch
   summary: Build a cache that evicts the least frequently used key, ties by least recent use.
   teaches: Per-frequency ordered lists plus the minimum frequency.
+
+# Added 10 Dec 2026: new lessons and public-list coverage
+- id: 448
+  slug: find-all-numbers-disappeared-in-an-array
+  title: Find All Numbers Disappeared in an Array
+  difficulty: Easy
+  lesson: '6.3'
+  rung: foundation
+  summary: Numbers 1..n fill a list of length n with some repeats; list the values that never appear.
+  teaches: Place each value at its own index, then read off the gaps.
+- id: 645
+  slug: set-mismatch
+  title: Set Mismatch
+  difficulty: Easy
+  lesson: '6.3'
+  rung: practice
+  summary: One number in 1..n was replaced by a copy of another; find the repeated one and the missing one.
+  teaches: Index-as-a-hash finds both in one pass with no extra memory.
+- id: 442
+  slug: find-all-duplicates-in-an-array
+  title: Find All Duplicates in an Array
+  difficulty: Medium
+  lesson: '6.3'
+  rung: variation
+  summary: In a list of 1..n where values appear once or twice, list every value that appears twice.
+  teaches: Mark a value as seen by flipping the sign at its index.
+- id: 41
+  slug: first-missing-positive
+  title: First Missing Positive
+  difficulty: Hard
+  lesson: '6.3'
+  rung: stretch
+  summary: Find the smallest positive integer missing from an unsorted list, in O(n) time and O(1) extra memory.
+  teaches: Cyclic sort restricted to the useful range 1..n.
+- id: 1755
+  slug: closest-subsequence-sum
+  title: Closest Subsequence Sum
+  difficulty: Hard
+  lesson: '16.3'
+  rung: foundation
+  summary: Choose any subsequence so that its sum is as close as possible to a goal; return the smallest distance.
+  teaches: Split the list in two, list each half's subset sums, then two pointers or binary search.
+- id: 2035
+  slug: partition-array-into-two-arrays-to-minimize-sum-difference
+  title: Partition Array Into Two Arrays to Minimize Sum Difference
+  difficulty: Hard
+  lesson: '16.3'
+  rung: stretch
+  summary: Split 2n numbers into two halves of n each to make the difference of their sums as small as possible.
+  teaches: Meet in the middle, grouped by how many items each side takes.
+- id: 292
+  slug: nim-game
+  title: Nim Game
+  difficulty: Easy
+  lesson: '29.2'
+  rung: foundation
+  summary: Players remove 1 to 3 stones in turn; whoever takes the last stone wins. Can the first player win?
+  teaches: Small cases reveal winning and losing positions.
+- id: 877
+  slug: stone-game
+  title: Stone Game
+  difficulty: Medium
+  lesson: '29.2'
+  rung: practice
+  summary: Two players take a pile from either end of a row; decide whether the first player can win.
+  teaches: 'Minimax over intervals: my score minus the opponent''s best reply.'
+- id: 486
+  slug: predict-the-winner
+  title: Predict the Winner
+  difficulty: Medium
+  lesson: '29.2'
+  rung: variation
+  summary: Players take numbers from either end of an array; can player 1 end with a score at least as high?
+  teaches: The same interval DP without the special structure that makes the answer always yes.
+- id: 1140
+  slug: stone-game-ii
+  title: Stone Game II
+  difficulty: Medium
+  lesson: '29.2'
+  rung: combine
+  summary: Players take the first X piles with 1 <= X <= 2M, then M grows; maximise the first player's stones.
+  teaches: Game DP with an extra parameter in the state and suffix sums.
+- id: 464
+  slug: can-i-win
+  title: Can I Win
+  difficulty: Medium
+  lesson: '29.2'
+  rung: stretch
+  summary: Players pick unused numbers from 1..max adding to a running total; whoever reaches the target first wins.
+  teaches: Game DP over a bitmask of used numbers.
+- id: 357
+  slug: count-numbers-with-unique-digits
+  title: Count Numbers with Unique Digits
+  difficulty: Medium
+  lesson: '29.3'
+  rung: foundation
+  summary: Count the numbers with all distinct digits below 10 to the power n.
+  teaches: Counting digit by digit, the warm-up for digit DP.
+- id: 902
+  slug: numbers-at-most-n-given-digit-set
+  title: Numbers At Most N Given Digit Set
+  difficulty: Hard
+  lesson: '29.3'
+  rung: practice
+  summary: Count the positive numbers up to n that can be written using only digits from a given set.
+  teaches: Shorter numbers freely, same length with a 'still tight' flag.
+- id: 233
+  slug: number-of-digit-one
+  title: Number of Digit One
+  difficulty: Hard
+  lesson: '29.3'
+  rung: variation
+  summary: Count how many times the digit 1 appears in all numbers from 0 to n.
+  teaches: Digit DP or per-position counting of a digit.
+- id: 600
+  slug: non-negative-integers-without-consecutive-ones
+  title: Non-negative Integers without Consecutive Ones
+  difficulty: Hard
+  lesson: '29.3'
+  rung: stretch
+  summary: Count the integers from 0 to n whose binary form has no two consecutive 1s.
+  teaches: Digit DP in base 2 with the previous bit in the state.
+- id: 732
+  slug: my-calendar-iii
+  title: My Calendar III
+  difficulty: Hard
+  lesson: '32.2'
+  rung: foundation
+  summary: After each booking, report the largest number of bookings that overlap at one moment.
+  teaches: 'Range add with range maximum: a lazy segment tree, or a sweep.'
+- id: 699
+  slug: falling-squares
+  title: Falling Squares
+  difficulty: Hard
+  lesson: '32.2'
+  rung: practice
+  summary: Squares fall one at a time onto a line; after each, report the height of the tallest stack.
+  teaches: Range assign and range maximum over compressed coordinates.
+- id: 715
+  slug: range-module
+  title: Range Module
+  difficulty: Hard
+  lesson: '32.2'
+  rung: stretch
+  summary: Track ranges of numbers with add, remove and 'is this whole range tracked?' queries.
+  teaches: Range assignment with lazy propagation, or a sorted list of intervals.
+- id: 1483
+  slug: kth-ancestor-of-a-tree-node
+  title: Kth Ancestor of a Tree Node
+  difficulty: Hard
+  lesson: '33.2'
+  rung: foundation
+  summary: Given each node's parent, answer many queries for the k-th ancestor of a node.
+  teaches: 'Binary lifting: jump tables of 1, 2, 4, 8 ... steps.'
+- id: 1123
+  slug: lowest-common-ancestor-of-deepest-leaves
+  title: Lowest Common Ancestor of Deepest Leaves
+  difficulty: Medium
+  lesson: '33.2'
+  rung: practice
+  summary: Return the lowest common ancestor of the deepest leaves of a binary tree.
+  teaches: LCA by returning (depth, candidate) from each subtree.
+- id: 2846
+  slug: minimum-edge-weight-equilibrium-queries-in-a-tree
+  title: Minimum Edge Weight Equilibrium Queries in a Tree
+  difficulty: Hard
+  lesson: '33.2'
+  rung: stretch
+  summary: For many paths in a weighted tree, find the fewest edge changes to make every edge on the path equal.
+  teaches: LCA with binary lifting plus per-weight counts along root paths.
+- id: 1232
+  slug: check-if-it-is-a-straight-line
+  title: Check If It Is a Straight Line
+  difficulty: Easy
+  lesson: '34.2'
+  rung: foundation
+  summary: Decide whether all given points lie on one straight line.
+  teaches: Cross products compare slopes without division.
+- id: 836
+  slug: rectangle-overlap
+  title: Rectangle Overlap
+  difficulty: Easy
+  lesson: '34.2'
+  rung: practice
+  summary: Decide whether two axis-aligned rectangles overlap with positive area.
+  teaches: Overlap on both axes, with careful edges.
+- id: 223
+  slug: rectangle-area
+  title: Rectangle Area
+  difficulty: Medium
+  lesson: '34.2'
+  rung: practice
+  summary: Compute the total area covered by two axis-aligned rectangles.
+  teaches: 'Inclusion and exclusion: add both areas, subtract the overlap.'
+- id: 593
+  slug: valid-square
+  title: Valid Square
+  difficulty: Medium
+  lesson: '34.2'
+  rung: variation
+  summary: Decide whether four points, given in any order, form a square.
+  teaches: 'Squared distances: four equal sides and two equal diagonals.'
+- id: 2013
+  slug: detect-squares
+  title: Detect Squares
+  difficulty: Medium
+  lesson: '34.2'
+  rung: combine
+  summary: Add points and count the axis-aligned squares that can be formed with a query point.
+  teaches: Counting with a hash map of point counts, fixing the diagonal.
+- id: 149
+  slug: max-points-on-a-line
+  title: Max Points on a Line
+  difficulty: Hard
+  lesson: '34.2'
+  rung: stretch
+  summary: Find the largest number of given points that lie on a single straight line.
+  teaches: Slopes as reduced fractions (with gcd) in a hash map per anchor point.
+- id: 271
+  slug: encode-and-decode-strings
+  title: Encode and Decode Strings
+  difficulty: Medium
+  lesson: '4.2'
+  rung: interview
+  summary: Design encode and decode functions that turn a list of strings into one string and back.
+  teaches: Length prefixes make any character safe inside the strings.
+  premium: true
+- id: 73
+  slug: set-matrix-zeroes
+  title: Set Matrix Zeroes
+  difficulty: Medium
+  lesson: '4.1'
+  rung: practice
+  summary: If a cell is 0, set its whole row and column to 0, in place.
+  teaches: Record which rows and columns to clear before clearing anything.
+- id: 138
+  slug: copy-list-with-random-pointer
+  title: Copy List with Random Pointer
+  difficulty: Medium
+  lesson: '11.2'
+  rung: combine
+  summary: Deep-copy a linked list where each node also has a pointer to any node or None.
+  teaches: A map from old node to new node, or interleaving copies.
+- id: 25
+  slug: reverse-nodes-in-k-group
+  title: Reverse Nodes in k-Group
+  difficulty: Hard
+  lesson: '11.2'
+  rung: stretch
+  summary: Reverse the nodes of a linked list k at a time; leave a shorter last group as it is.
+  teaches: Reversal of a sublist with careful reconnection, repeated.
+- id: 202
+  slug: happy-number
+  title: Happy Number
+  difficulty: Easy
+  lesson: '11.2'
+  rung: variation
+  summary: Repeatedly replace a number by the sum of the squares of its digits; does it reach 1?
+  teaches: Fast and slow pointers on a sequence of numbers instead of nodes.
+- id: 286
+  slug: walls-and-gates
+  title: Walls and Gates
+  difficulty: Medium
+  lesson: '21.2'
+  rung: interview
+  summary: Fill each empty room with the distance to its nearest gate.
+  teaches: Multi-source BFS from every gate at once.
+  premium: true
+- id: 261
+  slug: graph-valid-tree
+  title: Graph Valid Tree
+  difficulty: Medium
+  lesson: '23.1'
+  rung: interview
+  summary: Decide whether n nodes and a list of undirected edges form a valid tree.
+  teaches: n - 1 edges and no cycle, checked with Union-Find.
+  premium: true
+- id: 252
+  slug: meeting-rooms
+  title: Meeting Rooms
+  difficulty: Easy
+  lesson: '13.2'
+  rung: interview
+  summary: Decide whether a person could attend all meetings without any overlap.
+  teaches: Sort by start and compare neighbours.
+  premium: true
+- id: 1851
+  slug: minimum-interval-to-include-each-query
+  title: Minimum Interval to Include Each Query
+  difficulty: Hard
+  lesson: '19.2'
+  rung: stretch
+  summary: For each query point, find the size of the smallest interval that contains it.
+  teaches: 'Offline: sort queries and intervals, keep candidates in a heap.'
+- id: 1899
+  slug: merge-triplets-to-form-target-triplet
+  title: Merge Triplets to Form Target Triplet
+  difficulty: Medium
+  lesson: '26.1'
+  rung: practice
+  summary: Choose some of the triplets and take their elementwise maximum to make exactly a target triplet.
+  teaches: 'Greedy: keep only triplets that never exceed the target.'
+- id: 7
+  slug: reverse-integer
+  title: Reverse Integer
+  difficulty: Medium
+  lesson: '30.1'
+  rung: practice
+  summary: Reverse the digits of a 32-bit signed integer, returning 0 if the result would overflow.
+  teaches: Digit arithmetic with an overflow check against 32-bit limits.

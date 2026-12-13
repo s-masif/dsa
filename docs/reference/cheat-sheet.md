@@ -1,14 +1,14 @@
 # Cheat sheet
 
-Everything from the course on a few printed pages: what to look for, which tool to grab, and what it costs. Use your
-browser's **Print** (or "Save as PDF"); the menus and buttons are left out of the printout.
+Everything from the course on a few printed pages: what to look for, which tool to use, and what it costs.
 
-It's a reminder, not a replacement for the lessons. If a line here doesn't make sense, the lesson number next to it's
-where to look.
+To print it, use your browser's **Print** (or "Save as PDF"). The menus and buttons are left out of the printout.
+
+It is a reminder, not a replacement for the lessons. If a line here does not make sense, look at the lesson whose number is next to it.
 
 ## 1. Read the limits first
 
-The size of the input tells you how fast your solution has to be (lesson [2.2](../foundations/big-o.md)).
+The size of the input tells you how fast your solution must be (lesson [2.2](../foundations/big-o.md)).
 
 | Largest input | You can afford about | Typical approach |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ The size of the input tells you how fast your solution has to be (lesson [2.2](.
 | max of every window | monotonic deque | [10.4](../core/monotonic-deque.md) |
 | linked list: middle, cycle, k-th from end | fast and slow pointers | [11.2](../core/linked-list-techniques.md) |
 | sorted data, find a position | binary search, `bisect` | [12.2](../core/bounds.md) |
-| "smallest value that's enough" | binary search on the answer | [12.3](../core/binary-search-answer.md) |
+| "smallest value that is enough" | binary search on the answer | [12.3](../core/binary-search-answer.md) |
 | meetings, ranges, overlaps | sort by start, then sweep | [13.2](../core/intervals.md) |
 | "list all" subsets / orders / placements | backtracking | [16.1](../recursion/backtracking-subsets.md) |
 | k-th smallest without sorting everything | quickselect or heap | [15.3](../recursion/quicksort.md) |
@@ -119,7 +119,7 @@ All of these are copied from the tested code behind the lessons.
 **Dynamic programming in four questions** (lesson 27.3):
 
 1. What does `dp[i]` mean, in one sentence?
-2. What's the last decision that leads to it?
+2. What is the last decision that leads to it?
 3. What are the smallest cases?
 4. In what order can I fill the table so everything I need is ready?
 
