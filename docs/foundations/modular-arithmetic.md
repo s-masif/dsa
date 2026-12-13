@@ -2,18 +2,14 @@
 
 *Core · about 20 minutes · builds on [3.4](binary-and-bits.md)*
 
-The remainder operator `%` does three jobs in algorithm code:
-
-1. It moves an index from the end of a list back to the start ("wrap-around").
-2. It gets the digits of a number.
-3. It keeps very large answers small, as in problems that say "return the answer modulo 10⁹ + 7".
-
-This lesson covers all three. It also gives the rules that let you take remainders at every step of a calculation, not only at the end.
+The remainder operator `%` does three jobs in algorithm code. It wraps an index around the end of a list, it picks out the digits of a number,
+and it keeps enormous answers small, as in problems that say "return the answer modulo 10⁹ + 7". This lesson covers all three, and the rules that let
+you take remainders at every step of a calculation instead of only at the end.
 
 ## The idea: remainders
 
-`a % m` is the remainder when you divide a by m. For m > 0, Python always returns a value from 0 to m − 1, even when a is negative. (Some other
-languages do not.)
+`a % m` is the remainder when a is divided by m. For m > 0, Python always returns a value from 0 to m − 1, even for
+negative a (some other languages don't):
 
 ```pycon
 >>> 17 % 5, -3 % 5
@@ -22,11 +18,11 @@ languages do not.)
 (3, 2)
 ```
 
-Think of a clock. On a 12-hour clock, 17 hours after midnight shows 5, because 17 % 12 = 5.
+Think of a clock: 17 hours after midnight on a 12-hour clock shows 5, because 17 % 12 = 5.
 
 ## Use 1: wrap-around indexing
 
-In a *circular* array of length n, the item after the last item is the first item again. To move around it, use `(i + step) % n`.
+To move around a circular array of length n, use `(i + step) % n`.
 
 ```pycon
 >>> n = 5
@@ -36,7 +32,7 @@ In a *circular* array of length n, the item after the last item is the first ite
 
 ## Use 2: digits of a number
 
-`x % 10` is the last digit of x, and `x // 10` removes that digit. Repeat both until x is 0:
+`x % 10` is the last digit and `x // 10` drops it.
 
 ```pycon
 >>> x, digits = 4071, []
@@ -48,12 +44,12 @@ In a *circular* array of length n, the item after the last item is the first ite
 [1, 7, 0, 4]
 ```
 
-The loop runs once for each digit, so it runs about log₁₀ x times.
+The loop runs once per digit, about log₁₀ x times.
 
 ## Use 3: keeping big answers small
 
-Counting problems often ask for the answer "modulo 10⁹ + 7", because the true count is very large. Remainders obey the rules below. Because of them,
-you can take `% MOD` after **every** addition or multiplication, not only at the end, and still get the same result:
+Counting problems often ask for the answer "modulo 10⁹ + 7" because the true count is huge. Remainders follow these
+rules, so you can take `% MOD` after **every** addition or multiplication instead of only at the end:
 
 \[
 (a + b) \bmod m = ((a \bmod m) + (b \bmod m)) \bmod m
@@ -70,29 +66,24 @@ you can take `% MOD` after **every** addition or multiplication, not only at the
 True
 ```
 
-Why take the remainder early?
+Python integers never overflow, so in Python taking the remainder early is about **speed** (small numbers are faster)
+rather than correctness. In Java or C++ it's also needed to avoid overflow.
 
-- In Python, integers never overflow. So taking the remainder early is about **speed**: small numbers are faster to work with. It is not needed for
-  correctness.
-- In Java or C++, numbers have a fixed size. There, taking the remainder early is also necessary to avoid overflow.
-
-Subtraction also works: `(a - b) % MOD`. Python's `%` already returns a result that is not negative.
-
-Division does **not** obey these rules. It needs a *modular inverse* (lesson 34.1).
+Subtraction works too, and Python's `%` already returns a non-negative result: `(a - b) % MOD`. Division does
+**not** follow these rules; it needs a modular inverse (lesson 34.1).
 
 ## Use 4: even, odd, divisible
 
-- `x % 2 == 0` tests whether x is even. `(x & 1) == 0` does the same with a bit (lesson 3.4). The parentheses are necessary.
-- `x % k == 0` tests whether x is divisible by k.
+`x % 2 == 0` tests evenness (`(x & 1) == 0` does the same with a bit; the parentheses are required). `x % k == 0` tests divisibility by k.
 
 ## Check yourself
 
 ??? question "In Python, what's `-7 % 3`? Why might another language disagree?"
-    2. Python's result has the same sign as the divisor, so it is always in 0..m − 1 for m > 0. C, C++ and Java return −1 for `-7 % 3`, because their
-    remainder has the same sign as the dividend (the number that is divided).
+    2, because Python's result takes the sign of the divisor, so it's always in 0..m − 1 for m > 0. C, C++ and Java
+    return −1 for `-7 % 3`, because their remainder takes the sign of the dividend.
 
 ??? question "You add up a million numbers, each below 10⁹, and must return the sum modulo 10⁹ + 7. When should you apply `%`?"
-    In Python, both places are correct. If you apply it after each addition, every value on the way stays small. If you apply it once at the end, you get
-    the same result.
+    Anywhere is correct in Python. Applying it after each addition keeps every intermediate value small; applying
+    it once at the end gives the same result.
 
 <div class="done-box" data-lesson="3.5"></div>
